@@ -288,6 +288,39 @@
   },
   {
    "historyRead": true,
+   "lang": "ar",
+   "language": "Arabic",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://ar.wikipedia.org/w/index.php?diff=74262869&oldid=74262080",
+       "kind": "diff",
+       "text": "2026-04-13, إسلام, 50 references: الرجوع عن 19 تعديلا معلقا من Sapientia Sigvísa، Mr.Ibrahembot و ~2026-22758-41 إلى نسخة 74219270 من Serfezi."
+      },
+      {
+       "href": "https://ar.wikipedia.org/w/index.php?diff=78179059&oldid=78178952",
+       "kind": "diff",
+       "text": "2026-11-28, Mohammad Hijjawi, 17 references: حذف الاستدلال المكرر"
+      }
+     ],
+     "group": "history",
+     "points": 16,
+     "text": "Sourced material removed and not restored: 2 removals taking out 67 references."
+    },
+    {
+     "evidence": [],
+     "group": "history",
+     "points": 8,
+     "text": "17% of its latest 250 edits undo others."
+    }
+   ],
+   "score": 24,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
    "lang": "ru",
    "language": "Russian",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -438,34 +471,6 @@
      "group": "history",
      "points": 16,
      "text": "Sourced material removed and not restored: 3 removals taking out 102 references."
-    }
-   ],
-   "score": 16,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
-   "lang": "ar",
-   "language": "Arabic",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [],
-     "group": "history",
-     "points": 8,
-     "text": "19% of its latest 250 edits undo others."
-    },
-    {
-     "evidence": [
-      {
-       "href": "https://ar.wikipedia.org/w/index.php?diff=74262869&oldid=74262080",
-       "kind": "diff",
-       "text": "2026-04-13, إسلام, 50 references: الرجوع عن 19 تعديلا معلقا من Sapientia Sigvísa، Mr.Ibrahembot و ~2026-22758-41 إلى نسخة 74219270 من Serfezi."
-      }
-     ],
-     "group": "history",
-     "points": 8,
-     "text": "Sourced material removed and not restored: 1 removal taking out 50 references."
     }
    ],
    "score": 16,
