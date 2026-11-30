@@ -166,6 +166,28 @@
   },
   {
    "historyRead": true,
+   "lang": "ja",
+   "language": "Japanese",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://ja.wikipedia.org/w/index.php?diff=111732932&oldid=111488844",
+       "kind": "diff",
+       "text": "2026-11-11, CoupeWiki889587, 18 references: 日本における受容と病因をめぐる議論を学術的出典で新設、逸話の正確化と命日の誤りを訂正"
+      }
+     ],
+     "group": "history",
+     "points": 5,
+     "text": "Sourced additions turned away: 1 edit adding references, reverted."
+    }
+   ],
+   "score": 5,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
    "lang": "pl",
    "language": "Polish",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -184,15 +206,6 @@
     }
    ],
    "score": 5,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
-   "lang": "ja",
-   "language": "Japanese",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [],
-   "score": 0,
    "tier": "calm"
   },
   {

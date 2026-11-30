@@ -249,7 +249,7 @@
      "evidence": [
       {
        "kind": "war",
-       "text": "2026-05-26: 4 reverts by ~2026-29913-46, Automoderador, SeroBOT, R2d21024"
+       "text": "2026-05-26: 3 reverts by ~2026-29913-46, Automoderador, SeroBOT"
       },
       {
        "kind": "war",
@@ -268,7 +268,7 @@
      "evidence": [],
      "group": "history",
      "points": 8,
-     "text": "36% of its latest 250 edits undo others."
+     "text": "35% of its latest 250 edits undo others."
     },
     {
      "evidence": [
@@ -313,7 +313,7 @@
      "evidence": [],
      "group": "history",
      "points": 8,
-     "text": "17% of its latest 250 edits undo others."
+     "text": "16% of its latest 250 edits undo others."
     }
    ],
    "score": 24,
@@ -466,14 +466,31 @@
        "href": "https://it.wikipedia.org/w/index.php?diff=152732737&oldid=152732734",
        "kind": "diff",
        "text": "2026-10-03, S.vecchiato, 16 references: Spostam ◇"
+      },
+      {
+       "href": "https://it.wikipedia.org/w/index.php?diff=152732763&oldid=152732755",
+       "kind": "diff",
+       "text": "2026-10-03, S.vecchiato, 9 references: no summary"
       }
      ],
      "group": "history",
      "points": 16,
-     "text": "Sourced material removed and not restored: 3 removals taking out 102 references."
+     "text": "Sourced material removed and not restored: 4 removals taking out 111 references."
+    },
+    {
+     "evidence": [
+      {
+       "href": "https://it.wikipedia.org/w/index.php?diff=153473518&oldid=153392216",
+       "kind": "diff",
+       "text": "2026-11-21, ~2026-61399-57, 1 references: /* Etica dell'intelligenza artificiale */"
+      }
+     ],
+     "group": "history",
+     "points": 5,
+     "text": "Sourced additions turned away: 1 edit adding references, reverted."
     }
    ],
-   "score": 16,
+   "score": 21,
    "tier": "calm"
   },
   {
