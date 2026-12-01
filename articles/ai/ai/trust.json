@@ -131,61 +131,6 @@
   },
   {
    "historyRead": true,
-   "lang": "fr",
-   "language": "French",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "href": "https://fr.wikipedia.org/w/index.php?diff=240524306&oldid=240506311",
-       "kind": "diff",
-       "text": "2026-10-19, Heimdaller, 9 references: Neutralité et sourçage : retrait de références commerciales peu pertinentes, remplacement par des sources scientifiques et institutionnelles, correction du passage sur l'Estonie concernant \"l'IA capable de rendre des décisions de justice\"(info démentie en 2022 par le ministère estonien de la justice"
-      },
-      {
-       "href": "https://fr.wikipedia.org/w/index.php?diff=240207444&oldid=240197552",
-       "kind": "diff",
-       "text": "2026-10-09, AnnoyedUnicorn, 4 references: Annulation de l'ajout de Utilisateur:WikiBackbone : sources primaires (interview + MinDef), soupçons de rédaction en IAG, et le sujet principal est le rachat d'une boite. À réécrire complètement donc pour parler uniquement de ce qui se fait."
-      }
-     ],
-     "group": "history",
-     "points": 16,
-     "text": "Sourced material removed and not restored: 2 removals taking out 13 references."
-    },
-    {
-     "evidence": [
-      {
-       "href": "https://fr.wikipedia.org/w/index.php?diff=231072596&oldid=231072370",
-       "kind": "diff",
-       "text": "2025-11-30, Marwa Hussein 1212, 1 references: LeCun, Bengio, Hinton (2015) — revue sur le deep learning"
-      },
-      {
-       "href": "https://fr.wikipedia.org/w/index.php?diff=231072370&oldid=231004643",
-       "kind": "diff",
-       "text": "2025-11-30, Marwa Hussein 1212, 1 references: le titre"
-      }
-     ],
-     "group": "history",
-     "points": 10,
-     "text": "Sourced additions turned away: 2 edits adding references, reverted."
-    },
-    {
-     "evidence": [
-      {
-       "kind": "war",
-       "text": "2025-12-11: 5 reverts by Jules*, Jmh2o, Salebot, Csar62"
-      }
-     ],
-     "group": "history",
-     "points": 8,
-     "text": "1 edit war in the last year (three reverts or more within a day)."
-    }
-   ],
-   "score": 34,
-   "tier": "watch"
-  },
-  {
-   "historyRead": true,
    "lang": "pt",
    "language": "Portuguese",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -249,20 +194,20 @@
      "evidence": [
       {
        "kind": "war",
-       "text": "2026-05-26: 3 reverts by ~2026-29913-46, Automoderador, SeroBOT"
-      },
-      {
-       "kind": "war",
        "text": "2026-06-03: 6 reverts by SeroBOT, Leoncastro, Alainpepri, Renamed user 792640219528496a9159cdde15306982"
       },
       {
        "kind": "war",
        "text": "2026-07-17: 7 reverts by Christii, Dinamino, Leoncastro, Der-Wir-Ing, SeroBOT"
+      },
+      {
+       "kind": "war",
+       "text": "2026-07-21: 4 reverts by Automoderador, SeroBOT, Nuria, the witch, Jh38"
       }
      ],
      "group": "history",
      "points": 16,
-     "text": "9 edit wars in the last year (three reverts or more within a day)."
+     "text": "8 edit wars in the last year (three reverts or more within a day)."
     },
     {
      "evidence": [],
@@ -285,6 +230,44 @@
    ],
    "score": 29,
    "tier": "watch"
+  },
+  {
+   "historyRead": true,
+   "lang": "fr",
+   "language": "French",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://fr.wikipedia.org/w/index.php?diff=240524306&oldid=240506311",
+       "kind": "diff",
+       "text": "2026-10-19, Heimdaller, 9 references: Neutralité et sourçage : retrait de références commerciales peu pertinentes, remplacement par des sources scientifiques et institutionnelles, correction du passage sur l'Estonie concernant \"l'IA capable de rendre des décisions de justice\"(info démentie en 2022 par le ministère estonien de la justice"
+      },
+      {
+       "href": "https://fr.wikipedia.org/w/index.php?diff=240207444&oldid=240197552",
+       "kind": "diff",
+       "text": "2026-10-09, AnnoyedUnicorn, 4 references: Annulation de l'ajout de Utilisateur:WikiBackbone : sources primaires (interview + MinDef), soupçons de rédaction en IAG, et le sujet principal est le rachat d'une boite. À réécrire complètement donc pour parler uniquement de ce qui se fait."
+      }
+     ],
+     "group": "history",
+     "points": 16,
+     "text": "Sourced material removed and not restored: 2 removals taking out 13 references."
+    },
+    {
+     "evidence": [
+      {
+       "kind": "war",
+       "text": "2025-12-11: 5 reverts by Jules*, Jmh2o, Salebot, Csar62"
+      }
+     ],
+     "group": "history",
+     "points": 8,
+     "text": "1 edit war in the last year (three reverts or more within a day)."
+    }
+   ],
+   "score": 24,
+   "tier": "calm"
   },
   {
    "historyRead": true,

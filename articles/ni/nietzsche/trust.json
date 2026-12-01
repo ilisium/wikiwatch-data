@@ -64,28 +64,6 @@
   },
   {
    "historyRead": true,
-   "lang": "en",
-   "language": "English",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1368753573&oldid=1368406596",
-       "kind": "diff",
-       "text": "2026-08-10, Kongcubed, 8 references: Reverting recent edits to the long-standing lead, especially https://en.wikipedia.org/w/index.php?title=Friedrich_Nietzsche&diff=prev&oldid=1364960216 by User:Partyclams. Opposition to antisemitism and nationalism is cited in the body."
-      }
-     ],
-     "group": "history",
-     "points": 8,
-     "text": "Sourced material removed and not restored: 1 removal taking out 8 references."
-    }
-   ],
-   "score": 8,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
    "lang": "de",
    "language": "German",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -206,6 +184,15 @@
     }
    ],
    "score": 5,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
+   "lang": "en",
+   "language": "English",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [],
+   "score": 0,
    "tier": "calm"
   },
   {
