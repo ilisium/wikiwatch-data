@@ -2,45 +2,6 @@
  "versions": [
   {
    "historyRead": true,
-   "lang": "en",
-   "language": "English",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1344353326&oldid=1344304974",
-       "kind": "diff",
-       "text": "2026-03-19, EasternShah, 14 references: Belongs in Background and causes of the Iranian Revolution, article is very big and this is very tangentially related"
-      },
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1372232253&oldid=1372201093",
-       "kind": "diff",
-       "text": "2026-08-30, Sickerboi, 8 references: Early life section: cleaned up for better prose size"
-      }
-     ],
-     "group": "history",
-     "points": 16,
-     "text": "Sourced material removed and not restored: 2 removals taking out 22 references."
-    },
-    {
-     "evidence": [
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1342954782&oldid=1342941277",
-       "kind": "diff",
-       "text": "2026-03-11, ~2026-15525-95, 1 references: Undoing this edit because it removed a fully supported and accurate statement from the lead. The removal weakens the article’s neutrality and omits well-sourced information about the subject. Undid revision 1342941277 by Chattenoir (talk)."
-      }
-     ],
-     "group": "history",
-     "points": 5,
-     "text": "Sourced additions turned away: 1 edit adding references, reverted."
-    }
-   ],
-   "score": 21,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
    "lang": "de",
    "language": "German",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -75,6 +36,33 @@
     }
    ],
    "score": 18,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
+   "lang": "en",
+   "language": "English",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1344353326&oldid=1344304974",
+       "kind": "diff",
+       "text": "2026-03-19, EasternShah, 14 references: Belongs in Background and causes of the Iranian Revolution, article is very big and this is very tangentially related"
+      },
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1372232253&oldid=1372201093",
+       "kind": "diff",
+       "text": "2026-08-30, Sickerboi, 8 references: Early life section: cleaned up for better prose size"
+      }
+     ],
+     "group": "history",
+     "points": 16,
+     "text": "Sourced material removed and not restored: 2 removals taking out 22 references."
+    }
+   ],
+   "score": 16,
    "tier": "calm"
   },
   {
