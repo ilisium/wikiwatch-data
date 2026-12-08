@@ -277,50 +277,6 @@
   },
   {
    "historyRead": true,
-   "lang": "ar",
-   "language": "Arabic",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "href": "https://ar.wikipedia.org/w/index.php?diff=74262869&oldid=74262080",
-       "kind": "diff",
-       "text": "2026-04-13, إسلام, 50 references: الرجوع عن 19 تعديلا معلقا من Sapientia Sigvísa، Mr.Ibrahembot و ~2026-22758-41 إلى نسخة 74219270 من Serfezi."
-      },
-      {
-       "href": "https://ar.wikipedia.org/w/index.php?diff=78179059&oldid=78178952",
-       "kind": "diff",
-       "text": "2026-11-28, Mohammad Hijjawi, 17 references: حذف الاستدلال المكرر"
-      }
-     ],
-     "group": "history",
-     "points": 16,
-     "text": "Sourced material removed and not restored: 2 removals taking out 67 references."
-    },
-    {
-     "evidence": [
-      {
-       "href": "https://ar.wikipedia.org/w/index.php?diff=77620345&oldid=77421399",
-       "kind": "diff",
-       "text": "2026-11-17, Ghu888, 1 references: /* انظر أيضًا */"
-      },
-      {
-       "href": "https://ar.wikipedia.org/w/index.php?diff=76682815&oldid=76682786",
-       "kind": "diff",
-       "text": "2026-09-23, خالد موسى, 16 references: تنسيق وتوثيق تقني: إصلاح وسوم الاستشهاد المعطوبة برمجياً في القسم العلوي والمقدمة (Dartmouth workshop ،Succ1 ،Tools of AI) لضمان اتساق المراجع مع دليل الأسلوب."
-      }
-     ],
-     "group": "history",
-     "points": 10,
-     "text": "Sourced additions turned away: 2 edits adding references, reverted."
-    }
-   ],
-   "score": 26,
-   "tier": "watch"
-  },
-  {
-   "historyRead": true,
    "lang": "fr",
    "language": "French",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -466,6 +422,33 @@
      "group": "history",
      "points": 16,
      "text": "Sourced material removed and not restored: 4 removals taking out 111 references."
+    }
+   ],
+   "score": 16,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
+   "lang": "ar",
+   "language": "Arabic",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://ar.wikipedia.org/w/index.php?diff=74262869&oldid=74262080",
+       "kind": "diff",
+       "text": "2026-04-13, إسلام, 50 references: الرجوع عن 19 تعديلا معلقا من Sapientia Sigvísa، Mr.Ibrahembot و ~2026-22758-41 إلى نسخة 74219270 من Serfezi."
+      },
+      {
+       "href": "https://ar.wikipedia.org/w/index.php?diff=78179059&oldid=78178952",
+       "kind": "diff",
+       "text": "2026-11-28, Mohammad Hijjawi, 17 references: حذف الاستدلال المكرر"
+      }
+     ],
+     "group": "history",
+     "points": 16,
+     "text": "Sourced material removed and not restored: 2 removals taking out 67 references."
     }
    ],
    "score": 16,
