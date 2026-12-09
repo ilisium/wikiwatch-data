@@ -200,11 +200,16 @@
        "href": "https://pt.wikipedia.org/w/index.php?diff=72168542&oldid=72014118",
        "kind": "diff",
        "text": "2026-05-02, Julio de Lima Luz, 3 references: no summary"
+      },
+      {
+       "href": "https://pt.wikipedia.org/w/index.php?diff=71626236&oldid=71518993",
+       "kind": "diff",
+       "text": "2026-01-28, Francisco Paiva Junior, 5 references: /* Aplicações */ IA especializada em autismo"
       }
      ],
      "group": "history",
      "points": 15,
-     "text": "Sourced additions turned away: 3 edits adding references, reverted."
+     "text": "Sourced additions turned away: 4 edits adding references, reverted."
     },
     {
      "evidence": [],
@@ -273,6 +278,50 @@
     }
    ],
    "score": 29,
+   "tier": "watch"
+  },
+  {
+   "historyRead": true,
+   "lang": "ar",
+   "language": "Arabic",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://ar.wikipedia.org/w/index.php?diff=74262869&oldid=74262080",
+       "kind": "diff",
+       "text": "2026-04-13, إسلام, 50 references: الرجوع عن 19 تعديلا معلقا من Sapientia Sigvísa، Mr.Ibrahembot و ~2026-22758-41 إلى نسخة 74219270 من Serfezi."
+      },
+      {
+       "href": "https://ar.wikipedia.org/w/index.php?diff=78179059&oldid=78178952",
+       "kind": "diff",
+       "text": "2026-11-28, Mohammad Hijjawi, 17 references: حذف الاستدلال المكرر"
+      }
+     ],
+     "group": "history",
+     "points": 16,
+     "text": "Sourced material removed and not restored: 2 removals taking out 67 references."
+    },
+    {
+     "evidence": [
+      {
+       "href": "https://ar.wikipedia.org/w/index.php?diff=77620345&oldid=77421399",
+       "kind": "diff",
+       "text": "2026-11-17, Ghu888, 1 references: /* انظر أيضًا */"
+      },
+      {
+       "href": "https://ar.wikipedia.org/w/index.php?diff=76682815&oldid=76682786",
+       "kind": "diff",
+       "text": "2026-09-23, خالد موسى, 16 references: تنسيق وتوثيق تقني: إصلاح وسوم الاستشهاد المعطوبة برمجياً في القسم العلوي والمقدمة (Dartmouth workshop ،Succ1 ،Tools of AI) لضمان اتساق المراجع مع دليل الأسلوب."
+      }
+     ],
+     "group": "history",
+     "points": 10,
+     "text": "Sourced additions turned away: 2 edits adding references, reverted."
+    }
+   ],
+   "score": 26,
    "tier": "watch"
   },
   {
@@ -368,11 +417,16 @@
        "href": "https://ja.wikipedia.org/w/index.php?diff=110610215&oldid=110593102",
        "kind": "diff",
        "text": "2026-08-11, 魅魑魎魍, 5 references: まず、meta:包摂主義、meta:削除主義#削除主義への批判をご覧ください。鉄道分野で顕著ですが、日本語版の編集者の多くはmeta:削除主義の考え方を採っていません。"
+      },
+      {
+       "href": "https://ja.wikipedia.org/w/index.php?diff=110529196&oldid=110398830",
+       "kind": "diff",
+       "text": "2026-08-04, 魅魑魎魍, 19 references: /* プライバシー・著作権に関する問題 */"
       }
      ],
      "group": "history",
-     "points": 10,
-     "text": "Sourced additions turned away: 2 edits adding references, reverted."
+     "points": 15,
+     "text": "Sourced additions turned away: 3 edits adding references, reverted."
     },
     {
      "evidence": [
@@ -387,7 +441,7 @@
      "text": "Sourced material removed and not restored: 1 removal taking out 7 references."
     }
    ],
-   "score": 18,
+   "score": 23,
    "tier": "calm"
   },
   {
@@ -422,36 +476,21 @@
      "group": "history",
      "points": 16,
      "text": "Sourced material removed and not restored: 4 removals taking out 111 references."
-    }
-   ],
-   "score": 16,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
-   "lang": "ar",
-   "language": "Arabic",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
+    },
     {
      "evidence": [
       {
-       "href": "https://ar.wikipedia.org/w/index.php?diff=74262869&oldid=74262080",
+       "href": "https://it.wikipedia.org/w/index.php?diff=153473518&oldid=153392216",
        "kind": "diff",
-       "text": "2026-04-13, إسلام, 50 references: الرجوع عن 19 تعديلا معلقا من Sapientia Sigvísa، Mr.Ibrahembot و ~2026-22758-41 إلى نسخة 74219270 من Serfezi."
-      },
-      {
-       "href": "https://ar.wikipedia.org/w/index.php?diff=78179059&oldid=78178952",
-       "kind": "diff",
-       "text": "2026-11-28, Mohammad Hijjawi, 17 references: حذف الاستدلال المكرر"
+       "text": "2026-11-21, ~2026-61399-57, 1 references: /* Etica dell'intelligenza artificiale */"
       }
      ],
      "group": "history",
-     "points": 16,
-     "text": "Sourced material removed and not restored: 2 removals taking out 67 references."
+     "points": 5,
+     "text": "Sourced additions turned away: 1 edit adding references, reverted."
     }
    ],
-   "score": 16,
+   "score": 21,
    "tier": "calm"
   },
   {
