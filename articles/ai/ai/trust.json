@@ -28,23 +28,6 @@
     {
      "evidence": [
       {
-       "href": "https://de.wikipedia.org/w/index.php?diff=271675299&oldid=271654938",
-       "kind": "diff",
-       "text": "2026-10-27, Wan Shi Tong, 2 references: /* Das KI-Observatorium */ Absatz ohne Rezeption gestrichen"
-      },
-      {
-       "href": "https://de.wikipedia.org/w/index.php?diff=268989977&oldid=268988919",
-       "kind": "diff",
-       "text": "2026-07-21, Wan Shi Tong, 2 references: /* Verbreitung von KI in Deutschland */ Veralteten Abschnitt entfernt"
-      }
-     ],
-     "group": "history",
-     "points": 16,
-     "text": "Sourced material removed and not restored: 2 removals taking out 4 references."
-    },
-    {
-     "evidence": [
-      {
        "href": "https://de.wikipedia.org/w/index.php?diff=268021390&oldid=267998083",
        "kind": "diff",
        "text": "2026-06-18, Hans Christian Blecke, 1 references: Seit einiger Zeit wird öffentlich diskutiert, Label für KI freie Arbeiten einzuführen. Zum Beispiel beim OMR 2026 oder auch auf der Buchmesse: https://www.deutschlandfunkkultur.de/kulturpolitiker-lehmann-fordert-label-fuer-ki-freie-werke-100.html/"
@@ -63,65 +46,22 @@
      "evidence": [],
      "group": "history",
      "points": 8,
-     "text": "15% of its latest 250 edits undo others."
-    }
-   ],
-   "score": 50,
-   "tier": "alarm"
-  },
-  {
-   "historyRead": true,
-   "lang": "en",
-   "language": "English",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1382961533&oldid=1382941215",
-       "kind": "diff",
-       "text": "2026-10-31, Alenoach, 3 references: /* Regulation */ I don't find a secondary source for this, it looks too niche for an article as broad as the one on AI"
-      },
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1375948970&oldid=1375947937",
-       "kind": "diff",
-       "text": "2026-09-21, Alenoach, 2 references: /* In fiction */ moving the content on Doraemon to Artificial intelligence in fiction"
-      }
-     ],
-     "group": "history",
-     "points": 16,
-     "text": "Sourced material removed and not restored: 2 removals taking out 5 references."
+     "text": "16% of its latest 250 edits undo others."
     },
     {
      "evidence": [
       {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1382686376&oldid=1382685861",
+       "href": "https://de.wikipedia.org/w/index.php?diff=271675299&oldid=271654938",
        "kind": "diff",
-       "text": "2026-10-29, Noailles, 4 references: added 2 paragraphs and references"
-      },
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1382685861&oldid=1382684438",
-       "kind": "diff",
-       "text": "2026-10-29, Noailles, 2 references: added 2 paragraphs with refereinces"
-      }
-     ],
-     "group": "history",
-     "points": 10,
-     "text": "Sourced additions turned away: 2 edits adding references, reverted."
-    },
-    {
-     "evidence": [
-      {
-       "kind": "war",
-       "text": "2026-09-22: 4 reverts by ApLundell, Grayfell, Fram, Belbury"
+       "text": "2026-10-27, Wan Shi Tong, 2 references: /* Das KI-Observatorium */ Absatz ohne Rezeption gestrichen"
       }
      ],
      "group": "history",
      "points": 8,
-     "text": "1 edit war in the last year (three reverts or more within a day)."
+     "text": "Sourced material removed and not restored: 1 removal taking out 2 references."
     }
    ],
-   "score": 34,
+   "score": 42,
    "tier": "watch"
   },
   {
@@ -230,6 +170,56 @@
   },
   {
    "historyRead": true,
+   "lang": "en",
+   "language": "English",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1382961533&oldid=1382941215",
+       "kind": "diff",
+       "text": "2026-10-31, Alenoach, 3 references: /* Regulation */ I don't find a secondary source for this, it looks too niche for an article as broad as the one on AI"
+      },
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1375948970&oldid=1375947937",
+       "kind": "diff",
+       "text": "2026-09-21, Alenoach, 2 references: /* In fiction */ moving the content on Doraemon to Artificial intelligence in fiction"
+      }
+     ],
+     "group": "history",
+     "points": 16,
+     "text": "Sourced material removed and not restored: 2 removals taking out 5 references."
+    },
+    {
+     "evidence": [
+      {
+       "kind": "war",
+       "text": "2026-09-22: 4 reverts by ApLundell, Grayfell, Fram, Belbury"
+      }
+     ],
+     "group": "history",
+     "points": 8,
+     "text": "1 edit war in the last year (three reverts or more within a day)."
+    },
+    {
+     "evidence": [
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1382686376&oldid=1382685861",
+       "kind": "diff",
+       "text": "2026-10-29, Noailles, 4 references: added 2 paragraphs and references"
+      }
+     ],
+     "group": "history",
+     "points": 5,
+     "text": "Sourced additions turned away: 1 edit adding references, reverted."
+    }
+   ],
+   "score": 29,
+   "tier": "watch"
+  },
+  {
+   "historyRead": true,
    "lang": "es",
    "language": "Spanish",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -321,50 +311,17 @@
   },
   {
    "historyRead": true,
-   "lang": "fr",
-   "language": "French",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "href": "https://fr.wikipedia.org/w/index.php?diff=240524306&oldid=240506311",
-       "kind": "diff",
-       "text": "2026-10-19, Heimdaller, 9 references: Neutralité et sourçage : retrait de références commerciales peu pertinentes, remplacement par des sources scientifiques et institutionnelles, correction du passage sur l'Estonie concernant \"l'IA capable de rendre des décisions de justice\"(info démentie en 2022 par le ministère estonien de la justice"
-      },
-      {
-       "href": "https://fr.wikipedia.org/w/index.php?diff=240207444&oldid=240197552",
-       "kind": "diff",
-       "text": "2026-10-09, AnnoyedUnicorn, 4 references: Annulation de l'ajout de Utilisateur:WikiBackbone : sources primaires (interview + MinDef), soupçons de rédaction en IAG, et le sujet principal est le rachat d'une boite. À réécrire complètement donc pour parler uniquement de ce qui se fait."
-      }
-     ],
-     "group": "history",
-     "points": 16,
-     "text": "Sourced material removed and not restored: 2 removals taking out 13 references."
-    },
-    {
-     "evidence": [
-      {
-       "kind": "war",
-       "text": "2025-12-11: 5 reverts by Jules*, Jmh2o, Salebot, Csar62"
-      }
-     ],
-     "group": "history",
-     "points": 8,
-     "text": "1 edit war in the last year (three reverts or more within a day)."
-    }
-   ],
-   "score": 24,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
    "lang": "ru",
    "language": "Russian",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
    "reasons": [
     {
      "evidence": [
+      {
+       "href": "https://ru.wikipedia.org/w/index.php?diff=156600446&oldid=156484503",
+       "kind": "diff",
+       "text": "2026-12-10, ~2026-64206-60, 1 references: Дополнение раздела «Образование» информацией о рекомендациях ЮНЕСКО по использованию искусственного интеллекта."
+      },
       {
        "href": "https://ru.wikipedia.org/w/index.php?diff=153883556&oldid=153654048",
        "kind": "diff",
@@ -383,7 +340,7 @@
      ],
      "group": "history",
      "points": 15,
-     "text": "Sourced additions turned away: 3 edits adding references, reverted."
+     "text": "Sourced additions turned away: 4 edits adding references, reverted."
     },
     {
      "evidence": [],
@@ -486,6 +443,33 @@
     }
    ],
    "score": 21,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
+   "lang": "fr",
+   "language": "French",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://fr.wikipedia.org/w/index.php?diff=240524306&oldid=240506311",
+       "kind": "diff",
+       "text": "2026-10-19, Heimdaller, 9 references: Neutralité et sourçage : retrait de références commerciales peu pertinentes, remplacement par des sources scientifiques et institutionnelles, correction du passage sur l'Estonie concernant \"l'IA capable de rendre des décisions de justice\"(info démentie en 2022 par le ministère estonien de la justice"
+      },
+      {
+       "href": "https://fr.wikipedia.org/w/index.php?diff=240207444&oldid=240197552",
+       "kind": "diff",
+       "text": "2026-10-09, AnnoyedUnicorn, 4 references: Annulation de l'ajout de Utilisateur:WikiBackbone : sources primaires (interview + MinDef), soupçons de rédaction en IAG, et le sujet principal est le rachat d'une boite. À réécrire complètement donc pour parler uniquement de ce qui se fait."
+      }
+     ],
+     "group": "history",
+     "points": 16,
+     "text": "Sourced material removed and not restored: 2 removals taking out 13 references."
+    }
+   ],
+   "score": 16,
    "tier": "calm"
   },
   {
