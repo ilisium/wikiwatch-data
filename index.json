@@ -16,7 +16,7 @@
    "languages": 184,
    "path": "articles/ai/ai/",
    "runs": 0,
-   "tier": "alarm"
+   "tier": "watch"
   },
   {
    "asked": "BSD",
@@ -88,7 +88,7 @@
    "languages": 46,
    "path": "articles/on/one-punch-man/",
    "runs": 0,
-   "tier": "watch"
+   "tier": "calm"
   },
   {
    "asked": "The Panama Papers",
