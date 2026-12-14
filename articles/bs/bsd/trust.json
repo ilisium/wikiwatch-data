@@ -24,6 +24,15 @@
   },
   {
    "historyRead": true,
+   "lang": "ru",
+   "language": "Russian",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [],
+   "score": 0,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
    "lang": "ja",
    "language": "Japanese",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -42,17 +51,8 @@
   },
   {
    "historyRead": true,
-   "lang": "ru",
-   "language": "Russian",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [],
-   "score": 0,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
-   "lang": "it",
-   "language": "Italian",
+   "lang": "zh",
+   "language": "Chinese",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
    "reasons": [],
    "score": 0,
@@ -78,17 +78,8 @@
   },
   {
    "historyRead": true,
-   "lang": "zh",
-   "language": "Chinese",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [],
-   "score": 0,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
-   "lang": "es",
-   "language": "Spanish",
+   "lang": "it",
+   "language": "Italian",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
    "reasons": [],
    "score": 0,
@@ -105,8 +96,8 @@
   },
   {
    "historyRead": true,
-   "lang": "sv",
-   "language": "Swedish",
+   "lang": "es",
+   "language": "Spanish",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
    "reasons": [],
    "score": 0,
@@ -114,8 +105,17 @@
   },
   {
    "historyRead": true,
-   "lang": "hu",
-   "language": "Hungarian",
+   "lang": "nl",
+   "language": "Dutch",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [],
+   "score": 0,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
+   "lang": "sv",
+   "language": "Swedish",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
    "reasons": [],
    "score": 0,

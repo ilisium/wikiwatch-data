@@ -45,22 +45,6 @@
   },
   {
    "historyRead": true,
-   "lang": "es",
-   "language": "Spanish",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [],
-     "group": "history",
-     "points": 8,
-     "text": "23% of its latest 250 edits undo others."
-    }
-   ],
-   "score": 8,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
    "lang": "ru",
    "language": "Russian",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -70,6 +54,22 @@
      "group": "history",
      "points": 8,
      "text": "17% of its latest 250 edits undo others."
+    }
+   ],
+   "score": 8,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
+   "lang": "es",
+   "language": "Spanish",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [],
+     "group": "history",
+     "points": 8,
+     "text": "23% of its latest 250 edits undo others."
     }
    ],
    "score": 8,
@@ -122,8 +122,8 @@
   },
   {
    "historyRead": true,
-   "lang": "vi",
-   "language": "Vietnamese",
+   "lang": "fa",
+   "language": "Persian",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
    "reasons": [],
    "score": 0,
@@ -131,8 +131,8 @@
   },
   {
    "historyRead": true,
-   "lang": "fa",
-   "language": "Persian",
+   "lang": "vi",
+   "language": "Vietnamese",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
    "reasons": [],
    "score": 0,
