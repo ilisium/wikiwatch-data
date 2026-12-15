@@ -12,25 +12,36 @@
    "lang": "de",
    "language": "German",
    "protection": null,
-   "readers": 13347,
+   "readers": 11431,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://de.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
   },
   {
-   "characters": 181379,
+   "characters": 181427,
    "citations": 458,
    "lang": "pt",
    "language": "Portuguese",
    "protection": null,
-   "readers": 4811,
+   "readers": 4985,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://pt.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
   },
   {
-   "characters": 154916,
-   "citations": 346,
+   "characters": 160775,
+   "citations": 344,
+   "lang": "mk",
+   "language": "Macedonian",
+   "protection": null,
+   "readers": 30,
+   "revid": null,
+   "title": "Георг Вилхелм Фридрих Хегел",
+   "url": "https://mk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%92%D0%B8%D0%BB%D1%85%D0%B5%D0%BB%D0%BC_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%A5%D0%B5%D0%B3%D0%B5%D0%BB"
+  },
+  {
+   "characters": 155065,
+   "citations": 347,
    "lang": "en",
    "language": "English",
    "protection": {
@@ -39,62 +50,62 @@
      "level": "sysop"
     }
    },
-   "readers": 53035,
+   "readers": 49645,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
   },
   {
-   "characters": 148861,
+   "characters": 148994,
    "citations": 333,
    "lang": "vi",
    "language": "Vietnamese",
    "protection": null,
-   "readers": 1184,
+   "readers": 421,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://vi.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
   },
   {
-   "characters": 128592,
-   "citations": 115,
+   "characters": 130787,
+   "citations": 128,
    "lang": "fr",
    "language": "French",
    "protection": null,
-   "readers": 7471,
+   "readers": 6797,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://fr.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
   },
   {
-   "characters": 114508,
+   "characters": 114506,
    "citations": 141,
    "lang": "ru",
    "language": "Russian",
    "protection": null,
-   "readers": 7771,
+   "readers": 8450,
    "revid": null,
    "title": "Гегель, Георг Вильгельм Фридрих",
    "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%B3%D0%B5%D0%BB%D1%8C,_%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%92%D0%B8%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85"
   },
   {
-   "characters": 111556,
-   "citations": 123,
+   "characters": 111559,
+   "citations": 122,
    "lang": "it",
    "language": "Italian",
    "protection": null,
-   "readers": 7063,
+   "readers": 6824,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://it.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
   },
   {
-   "characters": 76633,
+   "characters": 76652,
    "citations": 95,
    "lang": "he",
    "language": "Hebrew",
    "protection": null,
-   "readers": 624,
+   "readers": 760,
    "revid": null,
    "title": "גאורג וילהלם פרידריך הגל",
    "url": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%A8%D7%92_%D7%95%D7%99%D7%9C%D7%94%D7%9C%D7%9D_%D7%A4%D7%A8%D7%99%D7%93%D7%A8%D7%99%D7%9A_%D7%94%D7%92%D7%9C"
@@ -105,18 +116,18 @@
    "lang": "ja",
    "language": "Japanese",
    "protection": null,
-   "readers": 6207,
+   "readers": 5097,
    "revid": null,
    "title": "ゲオルク・ヴィルヘルム・フリードリヒ・ヘーゲル",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%82%AA%E3%83%AB%E3%82%AF%E3%83%BB%E3%83%B4%E3%82%A3%E3%83%AB%E3%83%98%E3%83%AB%E3%83%A0%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92%E3%83%BB%E3%83%98%E3%83%BC%E3%82%B2%E3%83%AB"
   },
   {
-   "characters": 59479,
+   "characters": 59435,
    "citations": 18,
    "lang": "es",
    "language": "Spanish",
    "protection": null,
-   "readers": 8791,
+   "readers": 8131,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://es.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -127,7 +138,7 @@
    "lang": "ml",
    "language": "Malayalam",
    "protection": null,
-   "readers": 63,
+   "readers": 35,
    "revid": null,
    "title": "ഹേഗൽ",
    "url": "https://ml.wikipedia.org/wiki/%E0%B4%B9%E0%B5%87%E0%B4%97%E0%B5%BD"
@@ -138,7 +149,7 @@
    "lang": "fi",
    "language": "Finnish",
    "protection": null,
-   "readers": 569,
+   "readers": 599,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://fi.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -149,7 +160,7 @@
    "lang": "id",
    "language": "Indonesian",
    "protection": null,
-   "readers": 388,
+   "readers": 357,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://id.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -160,7 +171,7 @@
    "lang": "min",
    "language": "min",
    "protection": null,
-   "readers": 7,
+   "readers": 12,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://min.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -171,18 +182,18 @@
    "lang": "gl",
    "language": "Galician",
    "protection": null,
-   "readers": 37,
+   "readers": 31,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://gl.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
   },
   {
-   "characters": 44242,
+   "characters": 44283,
    "citations": 28,
    "lang": "sv",
    "language": "Swedish",
    "protection": null,
-   "readers": 858,
+   "readers": 773,
    "revid": null,
    "title": "Friedrich Hegel",
    "url": "https://sv.wikipedia.org/wiki/Friedrich_Hegel"
@@ -193,29 +204,29 @@
    "lang": "ast",
    "language": "Asturian",
    "protection": null,
-   "readers": 20,
+   "readers": 22,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://ast.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
   },
   {
-   "characters": 40119,
+   "characters": 40123,
    "citations": 43,
    "lang": "eo",
    "language": "Esperanto",
    "protection": null,
-   "readers": 12,
+   "readers": 20,
    "revid": null,
    "title": "Hegelo",
    "url": "https://eo.wikipedia.org/wiki/Hegelo"
   },
   {
-   "characters": 39152,
+   "characters": 39716,
    "citations": 82,
    "lang": "fa",
    "language": "Persian",
    "protection": null,
-   "readers": 2406,
+   "readers": 2537,
    "revid": null,
    "title": "گئورگ ویلهلم فریدریش هگل",
    "url": "https://fa.wikipedia.org/wiki/%DA%AF%D8%A6%D9%88%D8%B1%DA%AF_%D9%88%DB%8C%D9%84%D9%87%D9%84%D9%85_%D9%81%D8%B1%DB%8C%D8%AF%D8%B1%DB%8C%D8%B4_%D9%87%DA%AF%D9%84"
@@ -226,18 +237,18 @@
    "lang": "sr",
    "language": "Serbian",
    "protection": null,
-   "readers": 302,
+   "readers": 336,
    "revid": null,
    "title": "Георг Вилхелм Фридрих Хегел",
    "url": "https://sr.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%92%D0%B8%D0%BB%D1%85%D0%B5%D0%BB%D0%BC_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%A5%D0%B5%D0%B3%D0%B5%D0%BB"
   },
   {
-   "characters": 36737,
+   "characters": 36781,
    "citations": 12,
    "lang": "bg",
    "language": "Bulgarian",
    "protection": null,
-   "readers": 321,
+   "readers": 350,
    "revid": null,
    "title": "Георг Вилхелм Фридрих Хегел",
    "url": "https://bg.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%92%D0%B8%D0%BB%D1%85%D0%B5%D0%BB%D0%BC_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%A5%D0%B5%D0%B3%D0%B5%D0%BB"
@@ -248,7 +259,7 @@
    "lang": "hi",
    "language": "Hindi",
    "protection": null,
-   "readers": 189,
+   "readers": 151,
    "revid": null,
    "title": "जार्ज विल्हेम फ्रेड्रिक हेगेल",
    "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9C_%E0%A4%B5%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B9%E0%A5%87%E0%A4%AE_%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95_%E0%A4%B9%E0%A5%87%E0%A4%97%E0%A5%87%E0%A4%B2"
@@ -259,32 +270,43 @@
    "lang": "da",
    "language": "Danish",
    "protection": null,
-   "readers": 258,
+   "readers": 210,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://da.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
   },
   {
-   "characters": 34275,
+   "characters": 34276,
    "citations": 73,
    "lang": "eu",
    "language": "Basque",
    "protection": null,
-   "readers": 43,
+   "readers": 17,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://eu.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
   },
   {
-   "characters": 32613,
+   "characters": 32600,
    "citations": 25,
    "lang": "pl",
    "language": "Polish",
    "protection": null,
-   "readers": 3045,
+   "readers": 3527,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://pl.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
+  },
+  {
+   "characters": 30724,
+   "citations": 59,
+   "lang": "zh",
+   "language": "Chinese",
+   "protection": null,
+   "readers": 3815,
+   "revid": null,
+   "title": "格奥尔格·威廉·弗里德里希·黑格尔",
+   "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E5%A5%A5%E5%B0%94%E6%A0%BC%C2%B7%E5%A8%81%E5%BB%89%C2%B7%E5%BC%97%E9%87%8C%E5%BE%B7%E9%87%8C%E5%B8%8C%C2%B7%E9%BB%91%E6%A0%BC%E5%B0%94"
   },
   {
    "characters": 30399,
@@ -292,21 +314,10 @@
    "lang": "ca",
    "language": "Catalan",
    "protection": null,
-   "readers": 188,
+   "readers": 186,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://ca.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
-  },
-  {
-   "characters": 30387,
-   "citations": 59,
-   "lang": "zh",
-   "language": "Chinese",
-   "protection": null,
-   "readers": 3344,
-   "revid": null,
-   "title": "格奥尔格·威廉·弗里德里希·黑格尔",
-   "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E5%A5%A5%E5%B0%94%E6%A0%BC%C2%B7%E5%A8%81%E5%BB%89%C2%B7%E5%BC%97%E9%87%8C%E5%BE%B7%E9%87%8C%E5%B8%8C%C2%B7%E9%BB%91%E6%A0%BC%E5%B0%94"
   },
   {
    "characters": 27428,
@@ -314,7 +325,7 @@
    "lang": "uk",
    "language": "Ukrainian",
    "protection": null,
-   "readers": 794,
+   "readers": 772,
    "revid": null,
    "title": "Георг Вільгельм Фрідріх Гегель",
    "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%92%D1%96%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC_%D0%A4%D1%80%D1%96%D0%B4%D1%80%D1%96%D1%85_%D0%93%D0%B5%D0%B3%D0%B5%D0%BB%D1%8C"
@@ -325,18 +336,18 @@
    "lang": "sl",
    "language": "Slovenian",
    "protection": null,
-   "readers": 159,
+   "readers": 85,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://sl.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
   },
   {
-   "characters": 25221,
+   "characters": 25321,
    "citations": 25,
    "lang": "ar",
    "language": "Arabic",
    "protection": null,
-   "readers": 1019,
+   "readers": 1253,
    "revid": null,
    "title": "جورج فيلهلم فريدريش هيغل",
    "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%B1%D8%AC_%D9%81%D9%8A%D9%84%D9%87%D9%84%D9%85_%D9%81%D8%B1%D9%8A%D8%AF%D8%B1%D9%8A%D8%B4_%D9%87%D9%8A%D8%BA%D9%84"
@@ -347,7 +358,7 @@
    "lang": "hu",
    "language": "Hungarian",
    "protection": null,
-   "readers": 473,
+   "readers": 425,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://hu.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -369,7 +380,7 @@
    "lang": "war",
    "language": "war",
    "protection": null,
-   "readers": 7,
+   "readers": 25,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://war.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -380,7 +391,7 @@
    "lang": "be",
    "language": "Belarusian",
    "protection": null,
-   "readers": 4,
+   "readers": 7,
    "revid": null,
    "title": "Георг Вільгельм Фрыдрых Гегель",
    "url": "https://be.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%92%D1%96%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC_%D0%A4%D1%80%D1%8B%D0%B4%D1%80%D1%8B%D1%85_%D0%93%D0%B5%D0%B3%D0%B5%D0%BB%D1%8C"
@@ -391,7 +402,7 @@
    "lang": "nl",
    "language": "Dutch",
    "protection": null,
-   "readers": 1214,
+   "readers": 1102,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://nl.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -402,7 +413,7 @@
    "lang": "la",
    "language": "Latin",
    "protection": null,
-   "readers": 31,
+   "readers": 23,
    "revid": null,
    "title": "Georgius Gulielmus Fridericus Hegel",
    "url": "https://la.wikipedia.org/wiki/Georgius_Gulielmus_Fridericus_Hegel"
@@ -413,7 +424,7 @@
    "lang": "sh",
    "language": "Serbian (Latin)",
    "protection": null,
-   "readers": 38,
+   "readers": 30,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://sh.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -424,7 +435,7 @@
    "lang": "hr",
    "language": "Croatian",
    "protection": null,
-   "readers": 265,
+   "readers": 274,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://hr.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -435,7 +446,7 @@
    "lang": "ce",
    "language": "ce",
    "protection": null,
-   "readers": 8,
+   "readers": 11,
    "revid": null,
    "title": "Гегель, Георг Вильгельм Фридрих",
    "url": "https://ce.wikipedia.org/wiki/%D0%93%D0%B5%D0%B3%D0%B5%D0%BB%D1%8C,_%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%92%D0%B8%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85"
@@ -446,7 +457,7 @@
    "lang": "kk",
    "language": "Kazakh",
    "protection": null,
-   "readers": 77,
+   "readers": 31,
    "revid": null,
    "title": "Георг Вильгельм Фридрих Гегель",
    "url": "https://kk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%92%D0%B8%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%93%D0%B5%D0%B3%D0%B5%D0%BB%D1%8C"
@@ -457,7 +468,7 @@
    "lang": "ur",
    "language": "Urdu",
    "protection": null,
-   "readers": 23,
+   "readers": 28,
    "revid": null,
    "title": "جارج ولہلم فریڈریک ہیگل",
    "url": "https://ur.wikipedia.org/wiki/%D8%AC%D8%A7%D8%B1%D8%AC_%D9%88%D9%84%DB%81%D9%84%D9%85_%D9%81%D8%B1%DB%8C%DA%88%D8%B1%DB%8C%DA%A9_%DB%81%DB%8C%DA%AF%D9%84"
@@ -468,7 +479,7 @@
    "lang": "oc",
    "language": "Occitan",
    "protection": null,
-   "readers": 11,
+   "readers": 13,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://oc.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -479,7 +490,7 @@
    "lang": "cs",
    "language": "Czech",
    "protection": null,
-   "readers": 694,
+   "readers": 709,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://cs.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -490,7 +501,7 @@
    "lang": "be-tarask",
    "language": "Belarusian (TARASK)",
    "protection": null,
-   "readers": 16,
+   "readers": 6,
    "revid": null,
    "title": "Георг Вільгельм Фрыдрых Гэгель",
    "url": "https://be-tarask.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%92%D1%96%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC_%D0%A4%D1%80%D1%8B%D0%B4%D1%80%D1%8B%D1%85_%D0%93%D1%8D%D0%B3%D0%B5%D0%BB%D1%8C"
@@ -501,7 +512,7 @@
    "lang": "ka",
    "language": "Georgian",
    "protection": null,
-   "readers": 117,
+   "readers": 113,
    "revid": null,
    "title": "გეორგ ვილჰელმ ფრიდრიხ ჰეგელი",
    "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%94%E1%83%9D%E1%83%A0%E1%83%92_%E1%83%95%E1%83%98%E1%83%9A%E1%83%B0%E1%83%94%E1%83%9A%E1%83%9B_%E1%83%A4%E1%83%A0%E1%83%98%E1%83%93%E1%83%A0%E1%83%98%E1%83%AE_%E1%83%B0%E1%83%94%E1%83%92%E1%83%94%E1%83%9A%E1%83%98"
@@ -512,18 +523,18 @@
    "lang": "lt",
    "language": "Lithuanian",
    "protection": null,
-   "readers": 88,
+   "readers": 81,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://lt.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
   },
   {
-   "characters": 13858,
+   "characters": 13872,
    "citations": 21,
    "lang": "ga",
    "language": "Irish",
    "protection": null,
-   "readers": 20,
+   "readers": 10,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://ga.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -534,7 +545,7 @@
    "lang": "nds",
    "language": "nds",
    "protection": null,
-   "readers": 20,
+   "readers": 25,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://nds.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -545,7 +556,7 @@
    "lang": "ro",
    "language": "Romanian",
    "protection": null,
-   "readers": 280,
+   "readers": 384,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://ro.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -556,7 +567,7 @@
    "lang": "tr",
    "language": "Turkish",
    "protection": null,
-   "readers": 1698,
+   "readers": 1583,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://tr.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -567,7 +578,7 @@
    "lang": "ta",
    "language": "Tamil",
    "protection": null,
-   "readers": 45,
+   "readers": 25,
    "revid": null,
    "title": "எகல்",
    "url": "https://ta.wikipedia.org/wiki/%E0%AE%8E%E0%AE%95%E0%AE%B2%E0%AF%8D"
@@ -578,7 +589,7 @@
    "lang": "xmf",
    "language": "xmf",
    "protection": null,
-   "readers": 16,
+   "readers": 11,
    "revid": null,
    "title": "გეორგ ვილჰელმ ფრიდრიხ ჰეგელი",
    "url": "https://xmf.wikipedia.org/wiki/%E1%83%92%E1%83%94%E1%83%9D%E1%83%A0%E1%83%92_%E1%83%95%E1%83%98%E1%83%9A%E1%83%B0%E1%83%94%E1%83%9A%E1%83%9B_%E1%83%A4%E1%83%A0%E1%83%98%E1%83%93%E1%83%A0%E1%83%98%E1%83%AE_%E1%83%B0%E1%83%94%E1%83%92%E1%83%94%E1%83%9A%E1%83%98"
@@ -589,7 +600,7 @@
    "lang": "als",
    "language": "Albanian",
    "protection": null,
-   "readers": 18,
+   "readers": 22,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://als.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -600,7 +611,7 @@
    "lang": "no",
    "language": "Norwegian",
    "protection": null,
-   "readers": 296,
+   "readers": 256,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://no.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -611,7 +622,7 @@
    "lang": "mad",
    "language": "mad",
    "protection": null,
-   "readers": 12,
+   "readers": 6,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://mad.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -622,10 +633,21 @@
    "lang": "uz",
    "language": "Uzbek",
    "protection": null,
-   "readers": 64,
+   "readers": 60,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://uz.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
+  },
+  {
+   "characters": 10586,
+   "citations": 2,
+   "lang": "ko",
+   "language": "Korean",
+   "protection": null,
+   "readers": 578,
+   "revid": null,
+   "title": "게오르크 빌헬름 프리드리히 헤겔",
+   "url": "https://ko.wikipedia.org/wiki/%EA%B2%8C%EC%98%A4%EB%A5%B4%ED%81%AC_%EB%B9%8C%ED%97%AC%EB%A6%84_%ED%94%84%EB%A6%AC%EB%93%9C%EB%A6%AC%ED%9E%88_%ED%97%A4%EA%B2%94"
   },
   {
    "characters": 10582,
@@ -633,21 +655,10 @@
    "lang": "ms",
    "language": "Malay",
    "protection": null,
-   "readers": 19,
+   "readers": 8,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://ms.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
-  },
-  {
-   "characters": 10573,
-   "citations": 1,
-   "lang": "mk",
-   "language": "Macedonian",
-   "protection": null,
-   "readers": 19,
-   "revid": null,
-   "title": "Георг Вилхелм Фридрих Хегел",
-   "url": "https://mk.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%92%D0%B8%D0%BB%D1%85%D0%B5%D0%BB%D0%BC_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%A5%D0%B5%D0%B3%D0%B5%D0%BB"
   },
   {
    "characters": 10543,
@@ -655,21 +666,10 @@
    "lang": "et",
    "language": "Estonian",
    "protection": null,
-   "readers": 76,
+   "readers": 79,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://et.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
-  },
-  {
-   "characters": 10500,
-   "citations": 2,
-   "lang": "ko",
-   "language": "Korean",
-   "protection": null,
-   "readers": 510,
-   "revid": null,
-   "title": "게오르크 빌헬름 프리드리히 헤겔",
-   "url": "https://ko.wikipedia.org/wiki/%EA%B2%8C%EC%98%A4%EB%A5%B4%ED%81%AC_%EB%B9%8C%ED%97%AC%EB%A6%84_%ED%94%84%EB%A6%AC%EB%93%9C%EB%A6%AC%ED%9E%88_%ED%97%A4%EA%B2%94"
   },
   {
    "characters": 10301,
@@ -677,7 +677,7 @@
    "lang": "hif",
    "language": "hif",
    "protection": null,
-   "readers": 39,
+   "readers": 32,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://hif.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -688,7 +688,7 @@
    "lang": "sco",
    "language": "sco",
    "protection": null,
-   "readers": 36,
+   "readers": 35,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://sco.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -699,7 +699,7 @@
    "lang": "zh-classical",
    "language": "zh-classical",
    "protection": null,
-   "readers": 173,
+   "readers": 84,
    "revid": null,
    "title": "黑格爾",
    "url": "https://zh-classical.wikipedia.org/wiki/%E9%BB%91%E6%A0%BC%E7%88%BE"
@@ -710,7 +710,7 @@
    "lang": "zh-yue",
    "language": "zh-yue",
    "protection": null,
-   "readers": 53,
+   "readers": 39,
    "revid": null,
    "title": "格奧爾格·威廉·弗里德里希·黑格爾",
    "url": "https://zh-yue.wikipedia.org/wiki/%E6%A0%BC%E5%A5%A7%E7%88%BE%E6%A0%BC%C2%B7%E5%A8%81%E5%BB%89%C2%B7%E5%BC%97%E9%87%8C%E5%BE%B7%E9%87%8C%E5%B8%8C%C2%B7%E9%BB%91%E6%A0%BC%E7%88%BE"
@@ -721,7 +721,7 @@
    "lang": "lv",
    "language": "Latvian",
    "protection": null,
-   "readers": 71,
+   "readers": 57,
    "revid": null,
    "title": "Georgs Vilhelms Frīdrihs Hēgelis",
    "url": "https://lv.wikipedia.org/wiki/Georgs_Vilhelms_Fr%C4%ABdrihs_H%C4%93gelis"
@@ -732,7 +732,7 @@
    "lang": "nn",
    "language": "Norwegian Nynorsk",
    "protection": null,
-   "readers": 35,
+   "readers": 16,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://nn.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -743,7 +743,7 @@
    "lang": "sk",
    "language": "Slovak",
    "protection": null,
-   "readers": 136,
+   "readers": 148,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://sk.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -754,7 +754,7 @@
    "lang": "af",
    "language": "Afrikaans",
    "protection": null,
-   "readers": 40,
+   "readers": 19,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://af.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -765,7 +765,7 @@
    "lang": "cy",
    "language": "Welsh",
    "protection": null,
-   "readers": 11,
+   "readers": 8,
    "revid": null,
    "title": "Georg Hegel",
    "url": "https://cy.wikipedia.org/wiki/Georg_Hegel"
@@ -776,7 +776,7 @@
    "lang": "bn",
    "language": "Bengali",
    "protection": null,
-   "readers": 111,
+   "readers": 88,
    "revid": null,
    "title": "গেয়র্গ ভিলহেল্ম ফ্রিডরিখ হেগেল",
    "url": "https://bn.wikipedia.org/wiki/%E0%A6%97%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%B0%E0%A7%8D%E0%A6%97_%E0%A6%AD%E0%A6%BF%E0%A6%B2%E0%A6%B9%E0%A7%87%E0%A6%B2%E0%A7%8D%E0%A6%AE_%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%A1%E0%A6%B0%E0%A6%BF%E0%A6%96_%E0%A6%B9%E0%A7%87%E0%A6%97%E0%A7%87%E0%A6%B2"
@@ -787,7 +787,7 @@
    "lang": "hy",
    "language": "Armenian",
    "protection": null,
-   "readers": 69,
+   "readers": 68,
    "revid": null,
    "title": "Գեորգ Վիլհելմ Ֆրիդրիխ Հեգել",
    "url": "https://hy.wikipedia.org/wiki/%D4%B3%D5%A5%D5%B8%D6%80%D5%A3_%D5%8E%D5%AB%D5%AC%D5%B0%D5%A5%D5%AC%D5%B4_%D5%96%D6%80%D5%AB%D5%A4%D6%80%D5%AB%D5%AD_%D5%80%D5%A5%D5%A3%D5%A5%D5%AC"
@@ -809,7 +809,7 @@
    "lang": "el",
    "language": "Greek",
    "protection": null,
-   "readers": 618,
+   "readers": 606,
    "revid": null,
    "title": "Γκέοργκ Βίλχελμ Φρίντριχ Χέγκελ",
    "url": "https://el.wikipedia.org/wiki/%CE%93%CE%BA%CE%AD%CE%BF%CF%81%CE%B3%CE%BA_%CE%92%CE%AF%CE%BB%CF%87%CE%B5%CE%BB%CE%BC_%CE%A6%CF%81%CE%AF%CE%BD%CF%84%CF%81%CE%B9%CF%87_%CE%A7%CE%AD%CE%B3%CE%BA%CE%B5%CE%BB"
@@ -820,7 +820,7 @@
    "lang": "ckb",
    "language": "Central Kurdish",
    "protection": null,
-   "readers": 13,
+   "readers": 24,
    "revid": null,
    "title": "فریدریش ھێگڵ",
    "url": "https://ckb.wikipedia.org/wiki/%D9%81%D8%B1%DB%8C%D8%AF%D8%B1%DB%8C%D8%B4_%DA%BE%DB%8E%DA%AF%DA%B5"
@@ -831,7 +831,7 @@
    "lang": "az",
    "language": "Azerbaijani",
    "protection": null,
-   "readers": 40,
+   "readers": 60,
    "revid": null,
    "title": "Georq Vilhelm Fridrix Hegel",
    "url": "https://az.wikipedia.org/wiki/Georq_Vilhelm_Fridrix_Hegel"
@@ -842,7 +842,7 @@
    "lang": "ky",
    "language": "Kyrgyz",
    "protection": null,
-   "readers": 10,
+   "readers": 8,
    "revid": null,
    "title": "Георг Вильгельм Фридрих Гегель",
    "url": "https://ky.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%92%D0%B8%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%93%D0%B5%D0%B3%D0%B5%D0%BB%D1%8C"
@@ -853,7 +853,7 @@
    "lang": "sq",
    "language": "Albanian",
    "protection": null,
-   "readers": 17,
+   "readers": 24,
    "revid": null,
    "title": "Georg Vilhelm Fridrih Hegel",
    "url": "https://sq.wikipedia.org/wiki/Georg_Vilhelm_Fridrih_Hegel"
@@ -864,7 +864,7 @@
    "lang": "as",
    "language": "Assamese",
    "protection": null,
-   "readers": 17,
+   "readers": 12,
    "revid": null,
    "title": "হেগেল",
    "url": "https://as.wikipedia.org/wiki/%E0%A6%B9%E0%A7%87%E0%A6%97%E0%A7%87%E0%A6%B2"
@@ -875,7 +875,7 @@
    "lang": "pa",
    "language": "Punjabi",
    "protection": null,
-   "readers": 8,
+   "readers": 6,
    "revid": null,
    "title": "ਗਿਓਕ ਵਿਲਹੈਲਮ ਫ਼ਰੀਡਰਿਸ਼ ਹੇਗਲ",
    "url": "https://pa.wikipedia.org/wiki/%E0%A8%97%E0%A8%BF%E0%A8%93%E0%A8%95_%E0%A8%B5%E0%A8%BF%E0%A8%B2%E0%A8%B9%E0%A9%88%E0%A8%B2%E0%A8%AE_%E0%A8%AB%E0%A8%BC%E0%A8%B0%E0%A9%80%E0%A8%A1%E0%A8%B0%E0%A8%BF%E0%A8%B8%E0%A8%BC_%E0%A8%B9%E0%A9%87%E0%A8%97%E0%A8%B2"
@@ -886,7 +886,7 @@
    "lang": "mn",
    "language": "Mongolian",
    "protection": null,
-   "readers": 38,
+   "readers": 37,
    "revid": null,
    "title": "Георг Вильхэлм Фридрих Гегель",
    "url": "https://mn.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%92%D0%B8%D0%BB%D1%8C%D1%85%D1%8D%D0%BB%D0%BC_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%93%D0%B5%D0%B3%D0%B5%D0%BB%D1%8C"
@@ -897,7 +897,7 @@
    "lang": "pms",
    "language": "pms",
    "protection": null,
-   "readers": 11,
+   "readers": 9,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://pms.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -908,7 +908,7 @@
    "lang": "te",
    "language": "Telugu",
    "protection": null,
-   "readers": 15,
+   "readers": 7,
    "revid": null,
    "title": "జార్జ్ విలియం ఫ్రెడరిక్ హెగెల్",
    "url": "https://te.wikipedia.org/wiki/%E0%B0%9C%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%9C%E0%B1%8D_%E0%B0%B5%E0%B0%BF%E0%B0%B2%E0%B0%BF%E0%B0%AF%E0%B0%82_%E0%B0%AB%E0%B1%8D%E0%B0%B0%E0%B1%86%E0%B0%A1%E0%B0%B0%E0%B0%BF%E0%B0%95%E0%B1%8D_%E0%B0%B9%E0%B1%86%E0%B0%97%E0%B1%86%E0%B0%B2%E0%B1%8D"
@@ -919,7 +919,7 @@
    "lang": "simple",
    "language": "Simple English",
    "protection": null,
-   "readers": 103,
+   "readers": 99,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://simple.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -930,7 +930,7 @@
    "lang": "zgh",
    "language": "zgh",
    "protection": null,
-   "readers": 8,
+   "readers": 11,
    "revid": null,
    "title": "ⵊⵓⵔⵊ ⴼⵉⵍⵀⵉⵍⵎ ⴼⵔⵉⴷⵔⵉⵛ ⵀⵉⴳⵍ",
    "url": "https://zgh.wikipedia.org/wiki/%E2%B5%8A%E2%B5%93%E2%B5%94%E2%B5%8A_%E2%B4%BC%E2%B5%89%E2%B5%8D%E2%B5%80%E2%B5%89%E2%B5%8D%E2%B5%8E_%E2%B4%BC%E2%B5%94%E2%B5%89%E2%B4%B7%E2%B5%94%E2%B5%89%E2%B5%9B_%E2%B5%80%E2%B5%89%E2%B4%B3%E2%B5%8D"
@@ -941,7 +941,7 @@
    "lang": "bxr",
    "language": "bua",
    "protection": null,
-   "readers": 18,
+   "readers": 7,
    "revid": null,
    "title": "Георг Һегель",
    "url": "https://bxr.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D2%BA%D0%B5%D0%B3%D0%B5%D0%BB%D1%8C"
@@ -963,7 +963,7 @@
    "lang": "is",
    "language": "Icelandic",
    "protection": null,
-   "readers": 15,
+   "readers": 31,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://is.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -974,7 +974,7 @@
    "lang": "tl",
    "language": "Filipino",
    "protection": null,
-   "readers": 18,
+   "readers": 9,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://tl.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -985,7 +985,7 @@
    "lang": "azb",
    "language": "South Azerbaijani",
    "protection": null,
-   "readers": 16,
+   "readers": 7,
    "revid": null,
    "title": "گئورق ویلهلم فریدریش هگل",
    "url": "https://azb.wikipedia.org/wiki/%DA%AF%D8%A6%D9%88%D8%B1%D9%82_%D9%88%DB%8C%D9%84%D9%87%D9%84%D9%85_%D9%81%D8%B1%DB%8C%D8%AF%D8%B1%DB%8C%D8%B4_%D9%87%DA%AF%D9%84"
@@ -996,7 +996,7 @@
    "lang": "gn",
    "language": "Guarani",
    "protection": null,
-   "readers": 14,
+   "readers": 5,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://gn.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1007,7 +1007,7 @@
    "lang": "kn",
    "language": "Kannada",
    "protection": null,
-   "readers": 25,
+   "readers": 9,
    "revid": null,
    "title": "ಜಾರ್ಜ್ ವಿಲಿಯ್ಂ ಫ್ರೆಡ್ರಿಕ್ ಹೆಗಲ್",
    "url": "https://kn.wikipedia.org/wiki/%E0%B2%9C%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%9C%E0%B3%8D_%E0%B2%B5%E0%B2%BF%E0%B2%B2%E0%B2%BF%E0%B2%AF%E0%B3%8D%E0%B2%82_%E0%B2%AB%E0%B3%8D%E0%B2%B0%E0%B3%86%E0%B2%A1%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%95%E0%B3%8D_%E0%B2%B9%E0%B3%86%E0%B2%97%E0%B2%B2%E0%B3%8D"
@@ -1018,7 +1018,7 @@
    "lang": "tt",
    "language": "Tatar",
    "protection": null,
-   "readers": 3,
+   "readers": 5,
    "revid": null,
    "title": "Георг Һегел",
    "url": "https://tt.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D2%BA%D0%B5%D0%B3%D0%B5%D0%BB"
@@ -1029,7 +1029,7 @@
    "lang": "th",
    "language": "Thai",
    "protection": null,
-   "readers": 95,
+   "readers": 67,
    "revid": null,
    "title": "เกออร์ค วิลเฮ็ล์ม ฟรีดริช เฮเกิล",
    "url": "https://th.wikipedia.org/wiki/%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%84_%E0%B8%A7%E0%B8%B4%E0%B8%A5%E0%B9%80%E0%B8%AE%E0%B9%87%E0%B8%A5%E0%B9%8C%E0%B8%A1_%E0%B8%9F%E0%B8%A3%E0%B8%B5%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%8A_%E0%B9%80%E0%B8%AE%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%A5"
@@ -1040,7 +1040,7 @@
    "lang": "fo",
    "language": "Faroese",
    "protection": null,
-   "readers": 20,
+   "readers": 8,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://fo.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1051,7 +1051,7 @@
    "lang": "yo",
    "language": "Yoruba",
    "protection": null,
-   "readers": 11,
+   "readers": 10,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://yo.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1073,7 +1073,7 @@
    "lang": "sw",
    "language": "Swahili",
    "protection": null,
-   "readers": 26,
+   "readers": 22,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://sw.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1084,7 +1084,7 @@
    "lang": "vep",
    "language": "vep",
    "protection": null,
-   "readers": 15,
+   "readers": 8,
    "revid": null,
    "title": "Hegel' Georg Vil'hel'm Fridrih",
    "url": "https://vep.wikipedia.org/wiki/Hegel%27_Georg_Vil%27hel%27m_Fridrih"
@@ -1095,7 +1095,7 @@
    "lang": "jv",
    "language": "Javanese",
    "protection": null,
-   "readers": 11,
+   "readers": 5,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://jv.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1106,7 +1106,7 @@
    "lang": "ia",
    "language": "Interlingua",
    "protection": null,
-   "readers": 16,
+   "readers": 8,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://ia.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1117,7 +1117,7 @@
    "lang": "ne",
    "language": "Nepali",
    "protection": null,
-   "readers": 12,
+   "readers": 4,
    "revid": null,
    "title": "जर्ज विल्हेम फ्रेडरिक् हिगल",
    "url": "https://ne.wikipedia.org/wiki/%E0%A4%9C%E0%A4%B0%E0%A5%8D%E0%A4%9C_%E0%A4%B5%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B9%E0%A5%87%E0%A4%AE_%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A1%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A5%8D_%E0%A4%B9%E0%A4%BF%E0%A4%97%E0%A4%B2"
@@ -1128,7 +1128,7 @@
    "lang": "rm",
    "language": "Romansh",
    "protection": null,
-   "readers": 34,
+   "readers": 12,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://rm.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1139,7 +1139,7 @@
    "lang": "hyw",
    "language": "Western Armenian",
    "protection": null,
-   "readers": 5,
+   "readers": 6,
    "revid": null,
    "title": "Ճորճ Ուիլհելմ Ֆրետրիխ Հեկել",
    "url": "https://hyw.wikipedia.org/wiki/%D5%83%D5%B8%D6%80%D5%B3_%D5%88%D6%82%D5%AB%D5%AC%D5%B0%D5%A5%D5%AC%D5%B4_%D5%96%D6%80%D5%A5%D5%BF%D6%80%D5%AB%D5%AD_%D5%80%D5%A5%D5%AF%D5%A5%D5%AC"
@@ -1161,7 +1161,7 @@
    "lang": "ku",
    "language": "Kurdish",
    "protection": null,
-   "readers": 16,
+   "readers": 12,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://ku.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1172,7 +1172,7 @@
    "lang": "myv",
    "language": "myv",
    "protection": null,
-   "readers": 6,
+   "readers": 16,
    "revid": null,
    "title": "Георг Гегель",
    "url": "https://myv.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%93%D0%B5%D0%B3%D0%B5%D0%BB%D1%8C"
@@ -1183,7 +1183,7 @@
    "lang": "an",
    "language": "Aragonese",
    "protection": null,
-   "readers": 18,
+   "readers": 11,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://an.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1194,7 +1194,7 @@
    "lang": "ary",
    "language": "ary",
    "protection": null,
-   "readers": 8,
+   "readers": 9,
    "revid": null,
    "title": "ڭيورڭ ڤيلهيلم فريدريش هيڭل",
    "url": "https://ary.wikipedia.org/wiki/%DA%AD%D9%8A%D9%88%D8%B1%DA%AD_%DA%A4%D9%8A%D9%84%D9%87%D9%8A%D9%84%D9%85_%D9%81%D8%B1%D9%8A%D8%AF%D8%B1%D9%8A%D8%B4_%D9%87%D9%8A%DA%AD%D9%84"
@@ -1205,7 +1205,7 @@
    "lang": "mg",
    "language": "Malagasy",
    "protection": null,
-   "readers": 18,
+   "readers": 6,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://mg.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1216,7 +1216,7 @@
    "lang": "wa",
    "language": "Walloon",
    "protection": null,
-   "readers": 8,
+   "readers": 13,
    "revid": null,
    "title": "Hegel",
    "url": "https://wa.wikipedia.org/wiki/Hegel"
@@ -1227,7 +1227,7 @@
    "lang": "isv",
    "language": "Interslavic",
    "protection": null,
-   "readers": 12,
+   "readers": 6,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://isv.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1238,7 +1238,7 @@
    "lang": "gd",
    "language": "Scottish Gaelic",
    "protection": null,
-   "readers": 15,
+   "readers": 10,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://gd.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1249,7 +1249,7 @@
    "lang": "sc",
    "language": "sc",
    "protection": null,
-   "readers": 14,
+   "readers": 17,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://sc.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1260,7 +1260,7 @@
    "lang": "pap",
    "language": "pap",
    "protection": null,
-   "readers": 5,
+   "readers": 18,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://pap.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1282,7 +1282,7 @@
    "lang": "rw",
    "language": "Kinyarwanda",
    "protection": null,
-   "readers": 16,
+   "readers": 14,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://rw.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1293,7 +1293,7 @@
    "lang": "lfn",
    "language": "lfn",
    "protection": null,
-   "readers": 10,
+   "readers": 7,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://lfn.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1304,7 +1304,7 @@
    "lang": "rue",
    "language": "rue",
    "protection": null,
-   "readers": 7,
+   "readers": 9,
    "revid": null,
    "title": "Ґеорґ Вілгелм Фрідріх Геґел",
    "url": "https://rue.wikipedia.org/wiki/%D2%90%D0%B5%D0%BE%D1%80%D2%91_%D0%92%D1%96%D0%BB%D0%B3%D0%B5%D0%BB%D0%BC_%D0%A4%D1%80%D1%96%D0%B4%D1%80%D1%96%D1%85_%D0%93%D0%B5%D2%91%D0%B5%D0%BB"
@@ -1315,7 +1315,7 @@
    "lang": "mr",
    "language": "Marathi",
    "protection": null,
-   "readers": 30,
+   "readers": 28,
    "revid": null,
    "title": "गेओर्ग विल्हेल्म फ्रीडरीश हेगल",
    "url": "https://mr.wikipedia.org/wiki/%E0%A4%97%E0%A5%87%E0%A4%93%E0%A4%B0%E0%A5%8D%E0%A4%97_%E0%A4%B5%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B9%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%AE_%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A1%E0%A4%B0%E0%A5%80%E0%A4%B6_%E0%A4%B9%E0%A5%87%E0%A4%97%E0%A4%B2"
@@ -1326,7 +1326,7 @@
    "lang": "br",
    "language": "Breton",
    "protection": null,
-   "readers": 12,
+   "readers": 10,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://br.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1337,7 +1337,7 @@
    "lang": "vo",
    "language": "vo",
    "protection": null,
-   "readers": 13,
+   "readers": 14,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://vo.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1348,7 +1348,7 @@
    "lang": "arz",
    "language": "arz",
    "protection": null,
-   "readers": 27,
+   "readers": 20,
    "revid": null,
    "title": "جورج فيلهلم فريدريش هيجل",
    "url": "https://arz.wikipedia.org/wiki/%D8%AC%D9%88%D8%B1%D8%AC_%D9%81%D9%8A%D9%84%D9%87%D9%84%D9%85_%D9%81%D8%B1%D9%8A%D8%AF%D8%B1%D9%8A%D8%B4_%D9%87%D9%8A%D8%AC%D9%84"
@@ -1359,7 +1359,7 @@
    "lang": "btm",
    "language": "Batak Mandailing",
    "protection": null,
-   "readers": 17,
+   "readers": 7,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://btm.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1370,7 +1370,7 @@
    "lang": "tok",
    "language": "tok",
    "protection": null,
-   "readers": 5,
+   "readers": 6,
    "revid": null,
    "title": "jan Eke",
    "url": "https://tok.wikipedia.org/wiki/jan_Eke"
@@ -1381,7 +1381,7 @@
    "lang": "yi",
    "language": "Yiddish",
    "protection": null,
-   "readers": 14,
+   "readers": 10,
    "revid": null,
    "title": "געארג ווילהעלם פרידריך העגל",
    "url": "https://yi.wikipedia.org/wiki/%D7%92%D7%A2%D7%90%D7%A8%D7%92_%D7%95%D7%95%D7%99%D7%9C%D7%94%D7%A2%D7%9C%D7%9D_%D7%A4%D7%A8%D7%99%D7%93%D7%A8%D7%99%D7%9A_%D7%94%D7%A2%D7%92%D7%9C"
@@ -1392,7 +1392,7 @@
    "lang": "qu",
    "language": "Quechua",
    "protection": null,
-   "readers": 12,
+   "readers": 10,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://qu.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1403,7 +1403,7 @@
    "lang": "lmo",
    "language": "lmo",
    "protection": null,
-   "readers": 9,
+   "readers": 6,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://lmo.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1414,7 +1414,7 @@
    "lang": "tly",
    "language": "tly",
    "protection": null,
-   "readers": 8,
+   "readers": 4,
    "revid": null,
    "title": "Georg Vilhelm Fridrix Hegel",
    "url": "https://tly.wikipedia.org/wiki/Georg_Vilhelm_Fridrix_Hegel"
@@ -1425,7 +1425,7 @@
    "lang": "pnb",
    "language": "lah",
    "protection": null,
-   "readers": 4,
+   "readers": 11,
    "revid": null,
    "title": "ہیگل",
    "url": "https://pnb.wikipedia.org/wiki/%DB%81%DB%8C%DA%AF%D9%84"
@@ -1436,7 +1436,7 @@
    "lang": "knc",
    "language": "kr",
    "protection": null,
-   "readers": 34,
+   "readers": 13,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://knc.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1447,7 +1447,7 @@
    "lang": "io",
    "language": "io",
    "protection": null,
-   "readers": 9,
+   "readers": 14,
    "revid": null,
    "title": "Friedrich Hegel",
    "url": "https://io.wikipedia.org/wiki/Friedrich_Hegel"
@@ -1458,7 +1458,7 @@
    "lang": "vec",
    "language": "vec",
    "protection": null,
-   "readers": 9,
+   "readers": 6,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://vec.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1469,7 +1469,7 @@
    "lang": "am",
    "language": "Amharic",
    "protection": null,
-   "readers": 9,
+   "readers": 8,
    "revid": null,
    "title": "ፍሬዴሪክ ሄግል",
    "url": "https://am.wikipedia.org/wiki/%E1%8D%8D%E1%88%AC%E1%8B%B4%E1%88%AA%E1%8A%AD_%E1%88%84%E1%8C%8D%E1%88%8D"
@@ -1491,7 +1491,7 @@
    "lang": "tpi",
    "language": "tpi",
    "protection": null,
-   "readers": 11,
+   "readers": 24,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://tpi.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1502,7 +1502,7 @@
    "lang": "pnt",
    "language": "pnt",
    "protection": null,
-   "readers": 17,
+   "readers": 16,
    "revid": null,
    "title": "Γκέοργκ Βίλχελμ Φρήντριχ Χέγκελ",
    "url": "https://pnt.wikipedia.org/wiki/%CE%93%CE%BA%CE%AD%CE%BF%CF%81%CE%B3%CE%BA_%CE%92%CE%AF%CE%BB%CF%87%CE%B5%CE%BB%CE%BC_%CE%A6%CF%81%CE%AE%CE%BD%CF%84%CF%81%CE%B9%CF%87_%CE%A7%CE%AD%CE%B3%CE%BA%CE%B5%CE%BB"
@@ -1513,7 +1513,7 @@
    "lang": "tg",
    "language": "Tajik",
    "protection": null,
-   "readers": 10,
+   "readers": 6,
    "revid": null,
    "title": "Георг Вилҳелм Фридрих Ҳегел",
    "url": "https://tg.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%92%D0%B8%D0%BB%D2%B3%D0%B5%D0%BB%D0%BC_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D2%B2%D0%B5%D0%B3%D0%B5%D0%BB"
@@ -1524,7 +1524,7 @@
    "lang": "lb",
    "language": "Luxembourgish",
    "protection": null,
-   "readers": 29,
+   "readers": 9,
    "revid": null,
    "title": "Georg Wilhelm Friedrich Hegel",
    "url": "https://lb.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
@@ -1535,7 +1535,7 @@
    "lang": "bat-smg",
    "language": "bat-smg",
    "protection": null,
-   "readers": 5,
+   "readers": 4,
    "revid": null,
    "title": "Geuorgs Vėlhelms Frīdrėks Hegelės",
    "url": "https://bat-smg.wikipedia.org/wiki/Geuorgs_V%C4%97lhelms_Fr%C4%ABdr%C4%97ks_Hegel%C4%97s"
@@ -1555,7 +1555,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 4,
+   "readers": 3,
    "revid": null,
    "title": "گيورگ ويلهېلم فرېدرېش هېگل",
    "url": "https://ps.wikipedia.org/wiki/%DA%AF%D9%8A%D9%88%D8%B1%DA%AF_%D9%88%D9%8A%D9%84%D9%87%DB%90%D9%84%D9%85_%D9%81%D8%B1%DB%90%D8%AF%D8%B1%DB%90%D8%B4_%D9%87%DB%90%DA%AF%D9%84"
@@ -1566,7 +1566,7 @@
    "lang": "sa",
    "language": "Sanskrit",
    "protection": null,
-   "readers": 5,
+   "readers": 8,
    "revid": null,
    "title": "जार्ज विल्हेम फ्रेडरिच हेगेल",
    "url": "https://sa.wikipedia.org/wiki/%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9C_%E0%A4%B5%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B9%E0%A5%87%E0%A4%AE_%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A1%E0%A4%B0%E0%A4%BF%E0%A4%9A_%E0%A4%B9%E0%A5%87%E0%A4%97%E0%A5%87%E0%A4%B2"
@@ -1577,7 +1577,7 @@
    "lang": "wuu",
    "language": "wuu",
    "protection": null,
-   "readers": 33,
+   "readers": 13,
    "revid": null,
    "title": "格奥尔格·威廉·弗里德里希·黑格尔",
    "url": "https://wuu.wikipedia.org/wiki/%E6%A0%BC%E5%A5%A5%E5%B0%94%E6%A0%BC%C2%B7%E5%A8%81%E5%BB%89%C2%B7%E5%BC%97%E9%87%8C%E5%BE%B7%E9%87%8C%E5%B8%8C%C2%B7%E9%BB%91%E6%A0%BC%E5%B0%94"
@@ -1588,7 +1588,7 @@
    "lang": "sd",
    "language": "Sindhi",
    "protection": null,
-   "readers": 3,
+   "readers": 16,
    "revid": null,
    "title": "جارج وِلھيلم فريڊرڪ هيگل",
    "url": "https://sd.wikipedia.org/wiki/%D8%AC%D8%A7%D8%B1%D8%AC_%D9%88%D9%90%D9%84%DA%BE%D9%8A%D9%84%D9%85_%D9%81%D8%B1%D9%8A%DA%8A%D8%B1%DA%AA_%D9%87%D9%8A%DA%AF%D9%84"

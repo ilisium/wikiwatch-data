@@ -12,23 +12,23 @@
  "title": "Évariste Galois",
  "versions": [
   {
-   "characters": 136012,
+   "characters": 136051,
    "citations": 394,
    "lang": "fr",
    "language": "French",
    "protection": null,
-   "readers": 6888,
+   "readers": 6951,
    "revid": null,
    "title": "Évariste Galois",
    "url": "https://fr.wikipedia.org/wiki/%C3%89variste_Galois"
   },
   {
-   "characters": 42296,
+   "characters": 42309,
    "citations": 77,
    "lang": "pt",
    "language": "Portuguese",
    "protection": null,
-   "readers": 631,
+   "readers": 642,
    "revid": null,
    "title": "Évariste Galois",
    "url": "https://pt.wikipedia.org/wiki/%C3%89variste_Galois"
@@ -39,7 +39,7 @@
    "lang": "en",
    "language": "English",
    "protection": null,
-   "readers": 16615,
+   "readers": 12427,
    "revid": null,
    "title": "Évariste Galois",
    "url": "https://en.wikipedia.org/wiki/%C3%89variste_Galois"
@@ -50,7 +50,7 @@
    "lang": "uk",
    "language": "Ukrainian",
    "protection": null,
-   "readers": 264,
+   "readers": 401,
    "revid": null,
    "title": "Еварист Галуа",
    "url": "https://uk.wikipedia.org/wiki/%D0%95%D0%B2%D0%B0%D1%80%D0%B8%D1%81%D1%82_%D0%93%D0%B0%D0%BB%D1%83%D0%B0"
@@ -61,18 +61,18 @@
    "lang": "gl",
    "language": "Galician",
    "protection": null,
-   "readers": 15,
+   "readers": 21,
    "revid": null,
    "title": "Évariste Galois",
    "url": "https://gl.wikipedia.org/wiki/%C3%89variste_Galois"
   },
   {
-   "characters": 23462,
+   "characters": 23432,
    "citations": 26,
    "lang": "ca",
    "language": "Catalan",
    "protection": null,
-   "readers": 105,
+   "readers": 66,
    "revid": null,
    "title": "Évariste Galois",
    "url": "https://ca.wikipedia.org/wiki/%C3%89variste_Galois"
@@ -83,7 +83,7 @@
    "lang": "es",
    "language": "Spanish",
    "protection": null,
-   "readers": 2498,
+   "readers": 2513,
    "revid": null,
    "title": "Évariste Galois",
    "url": "https://es.wikipedia.org/wiki/%C3%89variste_Galois"
@@ -94,7 +94,7 @@
    "lang": "ja",
    "language": "Japanese",
    "protection": null,
-   "readers": 2662,
+   "readers": 2686,
    "revid": null,
    "title": "エヴァリスト・ガロア",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%B4%E3%82%A1%E3%83%AA%E3%82%B9%E3%83%88%E3%83%BB%E3%82%AC%E3%83%AD%E3%82%A2"
@@ -105,7 +105,7 @@
    "lang": "he",
    "language": "Hebrew",
    "protection": null,
-   "readers": 218,
+   "readers": 314,
    "revid": null,
    "title": "אווריסט גלואה",
    "url": "https://he.wikipedia.org/wiki/%D7%90%D7%95%D7%95%D7%A8%D7%99%D7%A1%D7%98_%D7%92%D7%9C%D7%95%D7%90%D7%94"
@@ -116,7 +116,7 @@
    "lang": "it",
    "language": "Italian",
    "protection": null,
-   "readers": 990,
+   "readers": 881,
    "revid": null,
    "title": "Évariste Galois",
    "url": "https://it.wikipedia.org/wiki/%C3%89variste_Galois"
@@ -127,18 +127,18 @@
    "lang": "sr",
    "language": "Serbian",
    "protection": null,
-   "readers": 37,
+   "readers": 46,
    "revid": null,
    "title": "Еварист Галоа",
    "url": "https://sr.wikipedia.org/wiki/%D0%95%D0%B2%D0%B0%D1%80%D0%B8%D1%81%D1%82_%D0%93%D0%B0%D0%BB%D0%BE%D0%B0"
   },
   {
-   "characters": 16972,
+   "characters": 16956,
    "citations": 0,
    "lang": "tr",
    "language": "Turkish",
    "protection": null,
-   "readers": 237,
+   "readers": 236,
    "revid": null,
    "title": "Évariste Galois",
    "url": "https://tr.wikipedia.org/wiki/%C3%89variste_Galois"
@@ -149,7 +149,7 @@
    "lang": "de",
    "language": "German",
    "protection": null,
-   "readers": 1445,
+   "readers": 1446,
    "revid": null,
    "title": "Évariste Galois",
    "url": "https://de.wikipedia.org/wiki/%C3%89variste_Galois"

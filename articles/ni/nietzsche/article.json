@@ -12,7 +12,7 @@
    "lang": "pt",
    "language": "Portuguese",
    "protection": null,
-   "readers": 16714,
+   "readers": 13278,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://pt.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -23,18 +23,18 @@
    "lang": "ms",
    "language": "Malay",
    "protection": null,
-   "readers": 44,
+   "readers": 27,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://ms.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 213960,
-   "citations": 381,
+   "characters": 213591,
+   "citations": 380,
    "lang": "en",
    "language": "English",
    "protection": null,
-   "readers": 140064,
+   "readers": 124461,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -45,29 +45,40 @@
    "lang": "sd",
    "language": "Sindhi",
    "protection": null,
-   "readers": 21,
+   "readers": 4,
    "revid": null,
    "title": "فريڊرڪ نٽشي",
    "url": "https://sd.wikipedia.org/wiki/%D9%81%D8%B1%D9%8A%DA%8A%D8%B1%DA%AA_%D9%86%D9%BD%D8%B4%D9%8A"
   },
   {
-   "characters": 156493,
+   "characters": 159665,
+   "citations": 274,
+   "lang": "vi",
+   "language": "Vietnamese",
+   "protection": null,
+   "readers": 690,
+   "revid": null,
+   "title": "Friedrich Nietzsche",
+   "url": "https://vi.wikipedia.org/wiki/Friedrich_Nietzsche"
+  },
+  {
+   "characters": 156443,
    "citations": 310,
    "lang": "id",
    "language": "Indonesian",
    "protection": null,
-   "readers": 1404,
+   "readers": 1277,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://id.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 149089,
+   "characters": 149361,
    "citations": 72,
    "lang": "kk",
    "language": "Kazakh",
    "protection": null,
-   "readers": 82,
+   "readers": 60,
    "revid": null,
    "title": "Фридрих Ницше",
    "url": "https://kk.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%9D%D0%B8%D1%86%D1%88%D0%B5"
@@ -78,18 +89,18 @@
    "lang": "de",
    "language": "German",
    "protection": null,
-   "readers": 32459,
+   "readers": 26970,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://de.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 94874,
+   "characters": 95623,
    "citations": 41,
    "lang": "es",
    "language": "Spanish",
    "protection": null,
-   "readers": 27000,
+   "readers": 24355,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://es.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -100,62 +111,62 @@
    "lang": "tr",
    "language": "Turkish",
    "protection": null,
-   "readers": 5719,
+   "readers": 4384,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://tr.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 84034,
+   "characters": 84215,
    "citations": 129,
    "lang": "sr",
    "language": "Serbian",
    "protection": null,
-   "readers": 847,
+   "readers": 973,
    "revid": null,
    "title": "Фридрих Ниче",
    "url": "https://sr.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%9D%D0%B8%D1%87%D0%B5"
   },
   {
-   "characters": 83249,
+   "characters": 83252,
    "citations": 63,
    "lang": "fr",
    "language": "French",
    "protection": null,
-   "readers": 17939,
+   "readers": 16375,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://fr.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 81551,
+   "characters": 81534,
    "citations": 26,
    "lang": "hy",
    "language": "Armenian",
    "protection": null,
-   "readers": 233,
+   "readers": 202,
    "revid": null,
    "title": "Ֆրիդրիխ Նիցշե",
    "url": "https://hy.wikipedia.org/wiki/%D5%96%D6%80%D5%AB%D5%A4%D6%80%D5%AB%D5%AD_%D5%86%D5%AB%D6%81%D5%B7%D5%A5"
   },
   {
-   "characters": 79480,
-   "citations": 313,
+   "characters": 79393,
+   "citations": 312,
    "lang": "it",
    "language": "Italian",
    "protection": null,
-   "readers": 11945,
+   "readers": 10585,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://it.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 75338,
+   "characters": 75367,
    "citations": 138,
    "lang": "fa",
    "language": "Persian",
    "protection": null,
-   "readers": 9374,
+   "readers": 9706,
    "revid": null,
    "title": "فریدریش نیچه",
    "url": "https://fa.wikipedia.org/wiki/%D9%81%D8%B1%DB%8C%D8%AF%D8%B1%DB%8C%D8%B4_%D9%86%DB%8C%DA%86%D9%87"
@@ -166,18 +177,18 @@
    "lang": "rm",
    "language": "Romansh",
    "protection": null,
-   "readers": 50,
+   "readers": 15,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://rm.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 69159,
+   "characters": 69188,
    "citations": 65,
    "lang": "ru",
    "language": "Russian",
    "protection": null,
-   "readers": 18396,
+   "readers": 18820,
    "revid": null,
    "title": "Ницше, Фридрих",
    "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D1%86%D1%88%D0%B5,_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85"
@@ -188,7 +199,7 @@
    "lang": "pl",
    "language": "Polish",
    "protection": null,
-   "readers": 7922,
+   "readers": 7462,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://pl.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -199,54 +210,54 @@
    "lang": "tl",
    "language": "Filipino",
    "protection": null,
-   "readers": 64,
+   "readers": 10,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://tl.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 65880,
+   "characters": 66061,
    "citations": 35,
    "lang": "nl",
    "language": "Dutch",
    "protection": null,
-   "readers": 4345,
+   "readers": 3624,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://nl.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 64424,
+   "characters": 64467,
    "citations": 57,
    "lang": "ml",
    "language": "Malayalam",
    "protection": null,
-   "readers": 49,
+   "readers": 48,
    "revid": null,
    "title": "ഫ്രീഡ്രിക്ക് നീച്ച",
    "url": "https://ml.wikipedia.org/wiki/%E0%B4%AB%E0%B5%8D%E0%B4%B0%E0%B5%80%E0%B4%A1%E0%B5%8D%E0%B4%B0%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%8D_%E0%B4%A8%E0%B5%80%E0%B4%9A%E0%B5%8D%E0%B4%9A"
   },
   {
-   "characters": 56191,
-   "citations": 67,
-   "lang": "eo",
-   "language": "Esperanto",
-   "protection": null,
-   "readers": 30,
-   "revid": null,
-   "title": "Friedrich Nietzsche",
-   "url": "https://eo.wikipedia.org/wiki/Friedrich_Nietzsche"
-  },
-  {
-   "characters": 56154,
+   "characters": 56357,
    "citations": 61,
    "lang": "ar",
    "language": "Arabic",
    "protection": null,
-   "readers": 4921,
+   "readers": 5369,
    "revid": null,
    "title": "فريدريك نيتشه",
    "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D9%8A%D8%AF%D8%B1%D9%8A%D9%83_%D9%86%D9%8A%D8%AA%D8%B4%D9%87"
+  },
+  {
+   "characters": 56164,
+   "citations": 67,
+   "lang": "eo",
+   "language": "Esperanto",
+   "protection": null,
+   "readers": 41,
+   "revid": null,
+   "title": "Friedrich Nietzsche",
+   "url": "https://eo.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
    "characters": 55867,
@@ -254,7 +265,7 @@
    "lang": "sv",
    "language": "Swedish",
    "protection": null,
-   "readers": 3551,
+   "readers": 3420,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://sv.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -265,10 +276,21 @@
    "lang": "bg",
    "language": "Bulgarian",
    "protection": null,
-   "readers": 684,
+   "readers": 658,
    "revid": null,
    "title": "Фридрих Ницше",
    "url": "https://bg.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%9D%D0%B8%D1%86%D1%88%D0%B5"
+  },
+  {
+   "characters": 46998,
+   "citations": 18,
+   "lang": "hu",
+   "language": "Hungarian",
+   "protection": null,
+   "readers": 1513,
+   "revid": null,
+   "title": "Friedrich Nietzsche",
+   "url": "https://hu.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
    "characters": 45617,
@@ -276,7 +298,7 @@
    "lang": "he",
    "language": "Hebrew",
    "protection": null,
-   "readers": 2038,
+   "readers": 1830,
    "revid": null,
    "title": "פרידריך ניטשה",
    "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%99%D7%93%D7%A8%D7%99%D7%9A_%D7%A0%D7%99%D7%98%D7%A9%D7%94"
@@ -287,32 +309,10 @@
    "lang": "el",
    "language": "Greek",
    "protection": null,
-   "readers": 1871,
+   "readers": 2143,
    "revid": null,
    "title": "Φρίντριχ Νίτσε",
    "url": "https://el.wikipedia.org/wiki/%CE%A6%CF%81%CE%AF%CE%BD%CF%84%CF%81%CE%B9%CF%87_%CE%9D%CE%AF%CF%84%CF%83%CE%B5"
-  },
-  {
-   "characters": 44443,
-   "citations": 18,
-   "lang": "hu",
-   "language": "Hungarian",
-   "protection": null,
-   "readers": 1961,
-   "revid": null,
-   "title": "Friedrich Nietzsche",
-   "url": "https://hu.wikipedia.org/wiki/Friedrich_Nietzsche"
-  },
-  {
-   "characters": 43946,
-   "citations": 58,
-   "lang": "ja",
-   "language": "Japanese",
-   "protection": null,
-   "readers": 17786,
-   "revid": null,
-   "title": "フリードリヒ・ニーチェ",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92%E3%83%BB%E3%83%8B%E3%83%BC%E3%83%81%E3%82%A7"
   },
   {
    "characters": 42867,
@@ -320,7 +320,7 @@
    "lang": "mwl",
    "language": "mwl",
    "protection": null,
-   "readers": 15,
+   "readers": 10,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://mwl.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -331,10 +331,21 @@
    "lang": "mk",
    "language": "Macedonian",
    "protection": null,
-   "readers": 82,
+   "readers": 61,
    "revid": null,
    "title": "Фридрих Ниче",
    "url": "https://mk.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%9D%D0%B8%D1%87%D0%B5"
+  },
+  {
+   "characters": 38986,
+   "citations": 40,
+   "lang": "ja",
+   "language": "Japanese",
+   "protection": null,
+   "readers": 15045,
+   "revid": null,
+   "title": "フリードリヒ・ニーチェ",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92%E3%83%BB%E3%83%8B%E3%83%BC%E3%83%81%E3%82%A7"
   },
   {
    "characters": 38846,
@@ -342,7 +353,7 @@
    "lang": "fi",
    "language": "Finnish",
    "protection": null,
-   "readers": 1896,
+   "readers": 2031,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://fi.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -353,7 +364,7 @@
    "lang": "sl",
    "language": "Slovenian",
    "protection": null,
-   "readers": 236,
+   "readers": 154,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://sl.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -364,18 +375,18 @@
    "lang": "uk",
    "language": "Ukrainian",
    "protection": null,
-   "readers": 1678,
+   "readers": 1745,
    "revid": null,
    "title": "Фрідріх Ніцше",
    "url": "https://uk.wikipedia.org/wiki/%D0%A4%D1%80%D1%96%D0%B4%D1%80%D1%96%D1%85_%D0%9D%D1%96%D1%86%D1%88%D0%B5"
   },
   {
-   "characters": 34385,
+   "characters": 34384,
    "citations": 17,
    "lang": "ca",
    "language": "Catalan",
    "protection": null,
-   "readers": 389,
+   "readers": 351,
    "revid": null,
    "title": "Friedrich Wilhelm Nietzsche",
    "url": "https://ca.wikipedia.org/wiki/Friedrich_Wilhelm_Nietzsche"
@@ -386,7 +397,7 @@
    "lang": "sh",
    "language": "Serbian (Latin)",
    "protection": null,
-   "readers": 77,
+   "readers": 80,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://sh.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -397,7 +408,7 @@
    "lang": "hyw",
    "language": "Western Armenian",
    "protection": null,
-   "readers": 20,
+   "readers": 4,
    "revid": null,
    "title": "Ֆրետերիք Նիցչէ",
    "url": "https://hyw.wikipedia.org/wiki/%D5%96%D6%80%D5%A5%D5%BF%D5%A5%D6%80%D5%AB%D6%84_%D5%86%D5%AB%D6%81%D5%B9%D5%A7"
@@ -408,7 +419,7 @@
    "lang": "ko",
    "language": "Korean",
    "protection": null,
-   "readers": 2650,
+   "readers": 2931,
    "revid": null,
    "title": "프리드리히 니체",
    "url": "https://ko.wikipedia.org/wiki/%ED%94%84%EB%A6%AC%EB%93%9C%EB%A6%AC%ED%9E%88_%EB%8B%88%EC%B2%B4"
@@ -419,10 +430,21 @@
    "lang": "cs",
    "language": "Czech",
    "protection": null,
-   "readers": 2243,
+   "readers": 2081,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://cs.wikipedia.org/wiki/Friedrich_Nietzsche"
+  },
+  {
+   "characters": 31224,
+   "citations": 18,
+   "lang": "eu",
+   "language": "Basque",
+   "protection": null,
+   "readers": 58,
+   "revid": null,
+   "title": "Friedrich Nietzsche",
+   "url": "https://eu.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
    "characters": 31134,
@@ -430,21 +452,10 @@
    "lang": "zh",
    "language": "Chinese",
    "protection": null,
-   "readers": 8250,
+   "readers": 7875,
    "revid": null,
    "title": "弗里德里希·尼采",
    "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E9%87%8C%E5%BE%B7%E9%87%8C%E5%B8%8C%C2%B7%E5%B0%BC%E9%87%87"
-  },
-  {
-   "characters": 30947,
-   "citations": 18,
-   "lang": "eu",
-   "language": "Basque",
-   "protection": null,
-   "readers": 65,
-   "revid": null,
-   "title": "Friedrich Nietzsche",
-   "url": "https://eu.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
    "characters": 29879,
@@ -452,7 +463,7 @@
    "lang": "da",
    "language": "Danish",
    "protection": null,
-   "readers": 717,
+   "readers": 640,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://da.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -463,7 +474,7 @@
    "lang": "lt",
    "language": "Lithuanian",
    "protection": null,
-   "readers": 319,
+   "readers": 242,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://lt.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -474,7 +485,7 @@
    "lang": "war",
    "language": "war",
    "protection": null,
-   "readers": 49,
+   "readers": 25,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://war.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -485,7 +496,7 @@
    "lang": "simple",
    "language": "Simple English",
    "protection": null,
-   "readers": 371,
+   "readers": 181,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://simple.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -496,7 +507,7 @@
    "lang": "gl",
    "language": "Galician",
    "protection": null,
-   "readers": 77,
+   "readers": 37,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://gl.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -507,7 +518,7 @@
    "lang": "ro",
    "language": "Romanian",
    "protection": null,
-   "readers": 1239,
+   "readers": 1100,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://ro.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -518,21 +529,10 @@
    "lang": "ckb",
    "language": "Central Kurdish",
    "protection": null,
-   "readers": 80,
+   "readers": 67,
    "revid": null,
    "title": "فریدریش نیچە",
    "url": "https://ckb.wikipedia.org/wiki/%D9%81%D8%B1%DB%8C%D8%AF%D8%B1%DB%8C%D8%B4_%D9%86%DB%8C%DA%86%DB%95"
-  },
-  {
-   "characters": 20384,
-   "citations": 10,
-   "lang": "vi",
-   "language": "Vietnamese",
-   "protection": null,
-   "readers": 1010,
-   "revid": null,
-   "title": "Friedrich Nietzsche",
-   "url": "https://vi.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
    "characters": 20010,
@@ -551,29 +551,29 @@
    "lang": "ur",
    "language": "Urdu",
    "protection": null,
-   "readers": 80,
+   "readers": 54,
    "revid": null,
    "title": "فریڈرک نٹشے",
    "url": "https://ur.wikipedia.org/wiki/%D9%81%D8%B1%DB%8C%DA%88%D8%B1%DA%A9_%D9%86%D9%B9%D8%B4%DB%92"
   },
   {
-   "characters": 19012,
+   "characters": 18898,
    "citations": 33,
    "lang": "scn",
    "language": "scn",
    "protection": null,
-   "readers": 26,
+   "readers": 28,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://scn.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 17836,
+   "characters": 18289,
    "citations": 10,
    "lang": "ba",
    "language": "ba",
    "protection": null,
-   "readers": 16,
+   "readers": 12,
    "revid": null,
    "title": "Фридрих Ницше",
    "url": "https://ba.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%9D%D0%B8%D1%86%D1%88%D0%B5"
@@ -584,7 +584,7 @@
    "lang": "as",
    "language": "Assamese",
    "protection": null,
-   "readers": 17,
+   "readers": 12,
    "revid": null,
    "title": "ফ্ৰেডৰিখ নিৎসে",
    "url": "https://as.wikipedia.org/wiki/%E0%A6%AB%E0%A7%8D%E0%A7%B0%E0%A7%87%E0%A6%A1%E0%A7%B0%E0%A6%BF%E0%A6%96_%E0%A6%A8%E0%A6%BF%E0%A7%8E%E0%A6%B8%E0%A7%87"
@@ -595,7 +595,7 @@
    "lang": "no",
    "language": "Norwegian",
    "protection": null,
-   "readers": 889,
+   "readers": 678,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://no.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -606,18 +606,18 @@
    "lang": "ta",
    "language": "Tamil",
    "protection": null,
-   "readers": 80,
+   "readers": 38,
    "revid": null,
    "title": "பிரீட்ரிக் நீட்சே",
    "url": "https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AF%80%E0%AE%9F%E0%AF%8D%E0%AE%B0%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%A8%E0%AF%80%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AF%87"
   },
   {
-   "characters": 14311,
+   "characters": 14163,
    "citations": 7,
    "lang": "et",
    "language": "Estonian",
    "protection": null,
-   "readers": 193,
+   "readers": 189,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://et.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -628,7 +628,7 @@
    "lang": "sq",
    "language": "Albanian",
    "protection": null,
-   "readers": 67,
+   "readers": 70,
    "revid": null,
    "title": "Fridrih Niçe",
    "url": "https://sq.wikipedia.org/wiki/Fridrih_Ni%C3%A7e"
@@ -639,7 +639,7 @@
    "lang": "ban",
    "language": "ban",
    "protection": null,
-   "readers": 26,
+   "readers": 10,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://ban.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -650,21 +650,10 @@
    "lang": "lv",
    "language": "Latvian",
    "protection": null,
-   "readers": 133,
+   "readers": 116,
    "revid": null,
    "title": "Frīdrihs Nīče",
    "url": "https://lv.wikipedia.org/wiki/Fr%C4%ABdrihs_N%C4%AB%C4%8De"
-  },
-  {
-   "characters": 13508,
-   "citations": 33,
-   "lang": "uz",
-   "language": "Uzbek",
-   "protection": null,
-   "readers": 76,
-   "revid": null,
-   "title": "Fridrix Nitsshe",
-   "url": "https://uz.wikipedia.org/wiki/Fridrix_Nitsshe"
   },
   {
    "characters": 13258,
@@ -672,7 +661,7 @@
    "lang": "az",
    "language": "Azerbaijani",
    "protection": null,
-   "readers": 123,
+   "readers": 183,
    "revid": null,
    "title": "Fridrix Nitsşe",
    "url": "https://az.wikipedia.org/wiki/Fridrix_Nits%C5%9Fe"
@@ -683,7 +672,7 @@
    "lang": "zh-yue",
    "language": "zh-yue",
    "protection": null,
-   "readers": 109,
+   "readers": 66,
    "revid": null,
    "title": "弗德里希·尼采",
    "url": "https://zh-yue.wikipedia.org/wiki/%E5%BC%97%E5%BE%B7%E9%87%8C%E5%B8%8C%C2%B7%E5%B0%BC%E9%87%87"
@@ -694,7 +683,7 @@
    "lang": "la",
    "language": "Latin",
    "protection": null,
-   "readers": 20,
+   "readers": 31,
    "revid": null,
    "title": "Fridericus Nietzsche",
    "url": "https://la.wikipedia.org/wiki/Fridericus_Nietzsche"
@@ -705,7 +694,7 @@
    "lang": "af",
    "language": "Afrikaans",
    "protection": null,
-   "readers": 79,
+   "readers": 19,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://af.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -716,7 +705,7 @@
    "lang": "is",
    "language": "Icelandic",
    "protection": null,
-   "readers": 39,
+   "readers": 60,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://is.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -727,7 +716,7 @@
    "lang": "ps",
    "language": "Pashto",
    "protection": null,
-   "readers": 11,
+   "readers": 14,
    "revid": null,
    "title": "فریدریک نېچه",
    "url": "https://ps.wikipedia.org/wiki/%D9%81%D8%B1%DB%8C%D8%AF%D8%B1%DB%8C%DA%A9_%D9%86%DB%90%DA%86%D9%87"
@@ -738,7 +727,7 @@
    "lang": "bar",
    "language": "bar",
    "protection": null,
-   "readers": 79,
+   "readers": 148,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://bar.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -749,18 +738,18 @@
    "lang": "nds",
    "language": "nds",
    "protection": null,
-   "readers": 20,
+   "readers": 19,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://nds.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 10785,
+   "characters": 10825,
    "citations": 0,
    "lang": "ka",
    "language": "Georgian",
    "protection": null,
-   "readers": 273,
+   "readers": 315,
    "revid": null,
    "title": "ფრიდრიხ ნიცშე",
    "url": "https://ka.wikipedia.org/wiki/%E1%83%A4%E1%83%A0%E1%83%98%E1%83%93%E1%83%A0%E1%83%98%E1%83%AE_%E1%83%9C%E1%83%98%E1%83%AA%E1%83%A8%E1%83%94"
@@ -771,7 +760,7 @@
    "lang": "sco",
    "language": "sco",
    "protection": null,
-   "readers": 44,
+   "readers": 31,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://sco.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -793,10 +782,21 @@
    "lang": "lb",
    "language": "Luxembourgish",
    "protection": null,
-   "readers": 29,
+   "readers": 8,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://lb.wikipedia.org/wiki/Friedrich_Nietzsche"
+  },
+  {
+   "characters": 9730,
+   "citations": 1,
+   "lang": "sk",
+   "language": "Slovak",
+   "protection": null,
+   "readers": 530,
+   "revid": null,
+   "title": "Friedrich Nietzsche",
+   "url": "https://sk.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
    "characters": 9729,
@@ -804,21 +804,10 @@
    "lang": "ky",
    "language": "Kyrgyz",
    "protection": null,
-   "readers": 29,
+   "readers": 4,
    "revid": null,
    "title": "Фридрих Ницше",
    "url": "https://ky.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%9D%D0%B8%D1%86%D1%88%D0%B5"
-  },
-  {
-   "characters": 9729,
-   "citations": 1,
-   "lang": "sk",
-   "language": "Slovak",
-   "protection": null,
-   "readers": 533,
-   "revid": null,
-   "title": "Friedrich Nietzsche",
-   "url": "https://sk.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
    "characters": 9404,
@@ -826,7 +815,7 @@
    "lang": "als",
    "language": "Albanian",
    "protection": null,
-   "readers": 20,
+   "readers": 30,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://als.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -837,7 +826,7 @@
    "lang": "bxr",
    "language": "bua",
    "protection": null,
-   "readers": 27,
+   "readers": 5,
    "revid": null,
    "title": "Фридрих Ницше",
    "url": "https://bxr.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%9D%D0%B8%D1%86%D1%88%D0%B5"
@@ -848,7 +837,7 @@
    "lang": "hi",
    "language": "Hindi",
    "protection": null,
-   "readers": 302,
+   "readers": 239,
    "revid": null,
    "title": "फ्रेडरिक नीत्शे",
    "url": "https://hi.wikipedia.org/wiki/%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A1%E0%A4%B0%E0%A4%BF%E0%A4%95_%E0%A4%A8%E0%A5%80%E0%A4%A4%E0%A5%8D%E0%A4%B6%E0%A5%87"
@@ -859,7 +848,7 @@
    "lang": "ha",
    "language": "Hausa",
    "protection": null,
-   "readers": 17,
+   "readers": 7,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://ha.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -870,7 +859,7 @@
    "lang": "hr",
    "language": "Croatian",
    "protection": null,
-   "readers": 625,
+   "readers": 837,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://hr.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -881,7 +870,7 @@
    "lang": "ilo",
    "language": "Iloko",
    "protection": null,
-   "readers": 34,
+   "readers": 31,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://ilo.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -892,7 +881,7 @@
    "lang": "be",
    "language": "Belarusian",
    "protection": null,
-   "readers": 24,
+   "readers": 21,
    "revid": null,
    "title": "Фрыдрых Вільгельм Ніцшэ",
    "url": "https://be.wikipedia.org/wiki/%D0%A4%D1%80%D1%8B%D0%B4%D1%80%D1%8B%D1%85_%D0%92%D1%96%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC_%D0%9D%D1%96%D1%86%D1%88%D1%8D"
@@ -903,7 +892,7 @@
    "lang": "ce",
    "language": "ce",
    "protection": null,
-   "readers": 8,
+   "readers": 15,
    "revid": null,
    "title": "Ницше, Фридрих",
    "url": "https://ce.wikipedia.org/wiki/%D0%9D%D0%B8%D1%86%D1%88%D0%B5,_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85"
@@ -914,7 +903,7 @@
    "lang": "nds-nl",
    "language": "nds (Netherlands)",
    "protection": null,
-   "readers": 105,
+   "readers": 114,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://nds-nl.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -925,7 +914,7 @@
    "lang": "cv",
    "language": "cv",
    "protection": null,
-   "readers": 11,
+   "readers": 31,
    "revid": null,
    "title": "Ницше Фридрих",
    "url": "https://cv.wikipedia.org/wiki/%D0%9D%D0%B8%D1%86%D1%88%D0%B5_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85"
@@ -936,7 +925,7 @@
    "lang": "vep",
    "language": "vep",
    "protection": null,
-   "readers": 70,
+   "readers": 6,
    "revid": null,
    "title": "Nicše Fridrih",
    "url": "https://vep.wikipedia.org/wiki/Nic%C5%A1e_Fridrih"
@@ -947,18 +936,18 @@
    "lang": "cy",
    "language": "Welsh",
    "protection": null,
-   "readers": 21,
+   "readers": 12,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://cy.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 7218,
+   "characters": 7261,
    "citations": 0,
    "lang": "ga",
    "language": "Irish",
    "protection": null,
-   "readers": 16,
+   "readers": 17,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://ga.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -969,7 +958,7 @@
    "lang": "oc",
    "language": "Occitan",
    "protection": null,
-   "readers": 22,
+   "readers": 10,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://oc.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -980,7 +969,7 @@
    "lang": "myv",
    "language": "myv",
    "protection": null,
-   "readers": 31,
+   "readers": 7,
    "revid": null,
    "title": "Фридрих Ницше",
    "url": "https://myv.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%9D%D0%B8%D1%86%D1%88%D0%B5"
@@ -1002,7 +991,7 @@
    "lang": "ne",
    "language": "Nepali",
    "protection": null,
-   "readers": 22,
+   "readers": 8,
    "revid": null,
    "title": "फ्रेडरिक नीत्से",
    "url": "https://ne.wikipedia.org/wiki/%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A1%E0%A4%B0%E0%A4%BF%E0%A4%95_%E0%A4%A8%E0%A5%80%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A5%87"
@@ -1024,7 +1013,7 @@
    "lang": "be-tarask",
    "language": "Belarusian (TARASK)",
    "protection": null,
-   "readers": 43,
+   "readers": 13,
    "revid": null,
    "title": "Фрыдрых Ніцшэ",
    "url": "https://be-tarask.wikipedia.org/wiki/%D0%A4%D1%80%D1%8B%D0%B4%D1%80%D1%8B%D1%85_%D0%9D%D1%96%D1%86%D1%88%D1%8D"
@@ -1035,18 +1024,18 @@
    "lang": "crh",
    "language": "crh",
    "protection": null,
-   "readers": 8,
+   "readers": 10,
    "revid": null,
    "title": "Fridrih Nitsşe",
    "url": "https://crh.wikipedia.org/wiki/Fridrih_Nits%C5%9Fe"
   },
   {
-   "characters": 6166,
+   "characters": 6209,
    "citations": 0,
    "lang": "qu",
    "language": "Quechua",
    "protection": null,
-   "readers": 9,
+   "readers": 8,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://qu.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1068,7 +1057,7 @@
    "lang": "th",
    "language": "Thai",
    "protection": null,
-   "readers": 312,
+   "readers": 242,
    "revid": null,
    "title": "ฟรีดริช นีทเชอ",
    "url": "https://th.wikipedia.org/wiki/%E0%B8%9F%E0%B8%A3%E0%B8%B5%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%8A_%E0%B8%99%E0%B8%B5%E0%B8%97%E0%B9%80%E0%B8%8A%E0%B8%AD"
@@ -1079,7 +1068,7 @@
    "lang": "mn",
    "language": "Mongolian",
    "protection": null,
-   "readers": 218,
+   "readers": 53,
    "revid": null,
    "title": "Фридрих Ницше",
    "url": "https://mn.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%9D%D0%B8%D1%86%D1%88%D0%B5"
@@ -1090,7 +1079,7 @@
    "lang": "rue",
    "language": "rue",
    "protection": null,
-   "readers": 16,
+   "readers": 13,
    "revid": null,
    "title": "Фрідріх Ніцше",
    "url": "https://rue.wikipedia.org/wiki/%D0%A4%D1%80%D1%96%D0%B4%D1%80%D1%96%D1%85_%D0%9D%D1%96%D1%86%D1%88%D0%B5"
@@ -1101,7 +1090,7 @@
    "lang": "kab",
    "language": "kab",
    "protection": null,
-   "readers": 12,
+   "readers": 13,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://kab.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1112,7 +1101,7 @@
    "lang": "jv",
    "language": "Javanese",
    "protection": null,
-   "readers": 43,
+   "readers": 11,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://jv.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1123,7 +1112,7 @@
    "lang": "tk",
    "language": "Turkmen",
    "protection": null,
-   "readers": 27,
+   "readers": 8,
    "revid": null,
    "title": "Fridrik Nitsçe",
    "url": "https://tk.wikipedia.org/wiki/Fridrik_Nits%C3%A7e"
@@ -1134,7 +1123,7 @@
    "lang": "ku",
    "language": "Kurdish",
    "protection": null,
-   "readers": 32,
+   "readers": 21,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://ku.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1145,7 +1134,7 @@
    "lang": "tt",
    "language": "Tatar",
    "protection": null,
-   "readers": 39,
+   "readers": 5,
    "revid": null,
    "title": "Fridrix Nitsşe",
    "url": "https://tt.wikipedia.org/wiki/Fridrix_Nits%C5%9Fe"
@@ -1156,7 +1145,7 @@
    "lang": "fo",
    "language": "Faroese",
    "protection": null,
-   "readers": 12,
+   "readers": 4,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://fo.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1167,7 +1156,7 @@
    "lang": "gd",
    "language": "Scottish Gaelic",
    "protection": null,
-   "readers": 11,
+   "readers": 4,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://gd.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1178,18 +1167,18 @@
    "lang": "fur",
    "language": "fur",
    "protection": null,
-   "readers": 5,
+   "readers": 1,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://fur.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 4592,
+   "characters": 4615,
    "citations": 0,
    "lang": "isv",
    "language": "Interslavic",
    "protection": null,
-   "readers": 27,
+   "readers": 15,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://isv.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1200,7 +1189,7 @@
    "lang": "diq",
    "language": "zza",
    "protection": null,
-   "readers": 7,
+   "readers": 18,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://diq.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1211,7 +1200,7 @@
    "lang": "azb",
    "language": "South Azerbaijani",
    "protection": null,
-   "readers": 22,
+   "readers": 11,
    "revid": null,
    "title": "فردریک نیچئ",
    "url": "https://azb.wikipedia.org/wiki/%D9%81%D8%B1%D8%AF%D8%B1%DB%8C%DA%A9_%D9%86%DB%8C%DA%86%D8%A6"
@@ -1222,7 +1211,7 @@
    "lang": "fiu-vro",
    "language": "fiu-vro",
    "protection": null,
-   "readers": 17,
+   "readers": 15,
    "revid": null,
    "title": "Nietzsche Friedrich",
    "url": "https://fiu-vro.wikipedia.org/wiki/Nietzsche_Friedrich"
@@ -1244,7 +1233,7 @@
    "lang": "zgh",
    "language": "zgh",
    "protection": null,
-   "readers": 56,
+   "readers": 3,
    "revid": null,
    "title": "ⴼⵔⵉⴷⵔⵉⴽ ⵏⵉⵜⵛⴰ",
    "url": "https://zgh.wikipedia.org/wiki/%E2%B4%BC%E2%B5%94%E2%B5%89%E2%B4%B7%E2%B5%94%E2%B5%89%E2%B4%BD_%E2%B5%8F%E2%B5%89%E2%B5%9C%E2%B5%9B%E2%B4%B0"
@@ -1255,7 +1244,7 @@
    "lang": "mrj",
    "language": "mrj",
    "protection": null,
-   "readers": 9,
+   "readers": 41,
    "revid": null,
    "title": "Ницше, Фридрих Вильгельм",
    "url": "https://mrj.wikipedia.org/wiki/%D0%9D%D0%B8%D1%86%D1%88%D0%B5,_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%92%D0%B8%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC"
@@ -1266,7 +1255,7 @@
    "lang": "ary",
    "language": "ary",
    "protection": null,
-   "readers": 25,
+   "readers": 28,
    "revid": null,
    "title": "فريدريش نيتشه",
    "url": "https://ary.wikipedia.org/wiki/%D9%81%D8%B1%D9%8A%D8%AF%D8%B1%D9%8A%D8%B4_%D9%86%D9%8A%D8%AA%D8%B4%D9%87"
@@ -1288,7 +1277,7 @@
    "lang": "li",
    "language": "li",
    "protection": null,
-   "readers": 23,
+   "readers": 12,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://li.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1299,7 +1288,7 @@
    "lang": "ht",
    "language": "Haitian Creole",
    "protection": null,
-   "readers": 5,
+   "readers": 9,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://ht.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1321,7 +1310,7 @@
    "lang": "yo",
    "language": "Yoruba",
    "protection": null,
-   "readers": 31,
+   "readers": 9,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://yo.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1332,7 +1321,7 @@
    "lang": "pap",
    "language": "pap",
    "protection": null,
-   "readers": 24,
+   "readers": 7,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://pap.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1343,7 +1332,7 @@
    "lang": "stq",
    "language": "stq",
    "protection": null,
-   "readers": 158,
+   "readers": 14,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://stq.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1354,7 +1343,7 @@
    "lang": "kaa",
    "language": "kaa",
    "protection": null,
-   "readers": 16,
+   "readers": 15,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://kaa.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1365,7 +1354,7 @@
    "lang": "gn",
    "language": "Guarani",
    "protection": null,
-   "readers": 21,
+   "readers": 10,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://gn.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1376,7 +1365,7 @@
    "lang": "fy",
    "language": "Western Frisian",
    "protection": null,
-   "readers": 20,
+   "readers": 10,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://fy.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1387,7 +1376,7 @@
    "lang": "lez",
    "language": "lez",
    "protection": null,
-   "readers": 15,
+   "readers": 13,
    "revid": null,
    "title": "Фридрих Ницше",
    "url": "https://lez.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%9D%D0%B8%D1%86%D1%88%D0%B5"
@@ -1398,7 +1387,7 @@
    "lang": "sah",
    "language": "sah",
    "protection": null,
-   "readers": 15,
+   "readers": 5,
    "revid": null,
    "title": "Фридрих Ницше",
    "url": "https://sah.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%9D%D0%B8%D1%86%D1%88%D0%B5"
@@ -1409,7 +1398,7 @@
    "lang": "btm",
    "language": "Batak Mandailing",
    "protection": null,
-   "readers": 10,
+   "readers": 1,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://btm.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1420,7 +1409,7 @@
    "lang": "am",
    "language": "Amharic",
    "protection": null,
-   "readers": 35,
+   "readers": 39,
    "revid": null,
    "title": "ኒሺ",
    "url": "https://am.wikipedia.org/wiki/%E1%8A%92%E1%88%BA"
@@ -1431,7 +1420,7 @@
    "lang": "ia",
    "language": "Interlingua",
    "protection": null,
-   "readers": 37,
+   "readers": 16,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://ia.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1442,7 +1431,7 @@
    "lang": "te",
    "language": "Telugu",
    "protection": null,
-   "readers": 54,
+   "readers": 17,
    "revid": null,
    "title": "ఫ్రెడెరిక్ నీషె",
    "url": "https://te.wikipedia.org/wiki/%E0%B0%AB%E0%B1%8D%E0%B0%B0%E0%B1%86%E0%B0%A1%E0%B1%86%E0%B0%B0%E0%B0%BF%E0%B0%95%E0%B1%8D_%E0%B0%A8%E0%B1%80%E0%B0%B7%E0%B1%86"
@@ -1453,7 +1442,7 @@
    "lang": "mdf",
    "language": "mdf",
    "protection": null,
-   "readers": 19,
+   "readers": 2,
    "revid": null,
    "title": "Фридрих Ницшэ",
    "url": "https://mdf.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%9D%D0%B8%D1%86%D1%88%D1%8D"
@@ -1464,7 +1453,7 @@
    "lang": "kbp",
    "language": "Kabiye",
    "protection": null,
-   "readers": 8,
+   "readers": 6,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://kbp.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1475,18 +1464,18 @@
    "lang": "sw",
    "language": "Swahili",
    "protection": null,
-   "readers": 50,
+   "readers": 10,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://sw.wikipedia.org/wiki/Friedrich_Nietzsche"
   },
   {
-   "characters": 2216,
+   "characters": 2204,
    "citations": 0,
    "lang": "an",
    "language": "Aragonese",
    "protection": null,
-   "readers": 14,
+   "readers": 20,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://an.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1508,7 +1497,7 @@
    "lang": "xmf",
    "language": "xmf",
    "protection": null,
-   "readers": 39,
+   "readers": 4,
    "revid": null,
    "title": "ფრიდრიხ ნიცშე",
    "url": "https://xmf.wikipedia.org/wiki/%E1%83%A4%E1%83%A0%E1%83%98%E1%83%93%E1%83%A0%E1%83%98%E1%83%AE_%E1%83%9C%E1%83%98%E1%83%AA%E1%83%A8%E1%83%94"
@@ -1519,7 +1508,7 @@
    "lang": "su",
    "language": "Sundanese",
    "protection": null,
-   "readers": 42,
+   "readers": 7,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://su.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1530,7 +1519,7 @@
    "lang": "mg",
    "language": "Malagasy",
    "protection": null,
-   "readers": 15,
+   "readers": 4,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://mg.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1541,7 +1530,7 @@
    "lang": "ext",
    "language": "ext",
    "protection": null,
-   "readers": 11,
+   "readers": 14,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://ext.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1552,7 +1541,7 @@
    "lang": "nn",
    "language": "Norwegian Nynorsk",
    "protection": null,
-   "readers": 35,
+   "readers": 23,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://nn.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1563,7 +1552,7 @@
    "lang": "pa",
    "language": "Punjabi",
    "protection": null,
-   "readers": 15,
+   "readers": 6,
    "revid": null,
    "title": "ਫ਼ਰੀਡਰਿਸ਼ ਨੀਤਸ਼ੇ",
    "url": "https://pa.wikipedia.org/wiki/%E0%A8%AB%E0%A8%BC%E0%A8%B0%E0%A9%80%E0%A8%A1%E0%A8%B0%E0%A8%BF%E0%A8%B8%E0%A8%BC_%E0%A8%A8%E0%A9%80%E0%A8%A4%E0%A8%B8%E0%A8%BC%E0%A9%87"
@@ -1574,7 +1563,7 @@
    "lang": "zh-classical",
    "language": "zh-classical",
    "protection": null,
-   "readers": 302,
+   "readers": 107,
    "revid": null,
    "title": "尼采",
    "url": "https://zh-classical.wikipedia.org/wiki/%E5%B0%BC%E9%87%87"
@@ -1585,7 +1574,7 @@
    "lang": "arz",
    "language": "arz",
    "protection": null,
-   "readers": 41,
+   "readers": 39,
    "revid": null,
    "title": "فريدريك نيتشه",
    "url": "https://arz.wikipedia.org/wiki/%D9%81%D8%B1%D9%8A%D8%AF%D8%B1%D9%8A%D9%83_%D9%86%D9%8A%D8%AA%D8%B4%D9%87"
@@ -1596,7 +1585,7 @@
    "lang": "io",
    "language": "io",
    "protection": null,
-   "readers": 5,
+   "readers": 7,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://io.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1607,7 +1596,7 @@
    "lang": "wa",
    "language": "Walloon",
    "protection": null,
-   "readers": 31,
+   "readers": 12,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://wa.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1618,7 +1607,7 @@
    "lang": "kw",
    "language": "kw",
    "protection": null,
-   "readers": 15,
+   "readers": 13,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://kw.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1629,7 +1618,7 @@
    "lang": "pnb",
    "language": "lah",
    "protection": null,
-   "readers": 17,
+   "readers": 10,
    "revid": null,
    "title": "فریڈریک نطشے",
    "url": "https://pnb.wikipedia.org/wiki/%D9%81%D8%B1%DB%8C%DA%88%D8%B1%DB%8C%DA%A9_%D9%86%D8%B7%D8%B4%DB%92"
@@ -1640,7 +1629,7 @@
    "lang": "vo",
    "language": "vo",
    "protection": null,
-   "readers": 62,
+   "readers": 6,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://vo.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1651,7 +1640,7 @@
    "lang": "pag",
    "language": "pag",
    "protection": null,
-   "readers": 15,
+   "readers": 5,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://pag.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1662,7 +1651,7 @@
    "lang": "zea",
    "language": "zea",
    "protection": null,
-   "readers": 39,
+   "readers": 4,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://zea.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1673,7 +1662,7 @@
    "lang": "hif",
    "language": "hif",
    "protection": null,
-   "readers": 55,
+   "readers": 61,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://hif.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1684,7 +1673,7 @@
    "lang": "mr",
    "language": "Marathi",
    "protection": null,
-   "readers": 18,
+   "readers": 22,
    "revid": null,
    "title": "फ्रीडरिश नित्ची",
    "url": "https://mr.wikipedia.org/wiki/%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A1%E0%A4%B0%E0%A4%BF%E0%A4%B6_%E0%A4%A8%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%9A%E0%A5%80"
@@ -1695,7 +1684,7 @@
    "lang": "jam",
    "language": "jam",
    "protection": null,
-   "readers": 12,
+   "readers": 5,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://jam.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1706,7 +1695,7 @@
    "lang": "tg",
    "language": "Tajik",
    "protection": null,
-   "readers": 44,
+   "readers": 6,
    "revid": null,
    "title": "Фридрих Ниче",
    "url": "https://tg.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%9D%D0%B8%D1%87%D0%B5"
@@ -1717,7 +1706,7 @@
    "lang": "pms",
    "language": "pms",
    "protection": null,
-   "readers": 11,
+   "readers": 12,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://pms.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1728,7 +1717,7 @@
    "lang": "mzn",
    "language": "mzn",
    "protection": null,
-   "readers": 19,
+   "readers": 16,
    "revid": null,
    "title": "نیچه",
    "url": "https://mzn.wikipedia.org/wiki/%D9%86%DB%8C%DA%86%D9%87"
@@ -1739,7 +1728,7 @@
    "lang": "tyv",
    "language": "tyv",
    "protection": null,
-   "readers": 59,
+   "readers": 13,
    "revid": null,
    "title": "Ницше, Фридрих",
    "url": "https://tyv.wikipedia.org/wiki/%D0%9D%D0%B8%D1%86%D1%88%D0%B5,_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85"
@@ -1750,7 +1739,7 @@
    "lang": "new",
    "language": "new",
    "protection": null,
-   "readers": 9,
+   "readers": 5,
    "revid": null,
    "title": "फ्रेडरिक नित्से",
    "url": "https://new.wikipedia.org/wiki/%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A1%E0%A4%B0%E0%A4%BF%E0%A4%95_%E0%A4%A8%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A5%87"
@@ -1761,7 +1750,7 @@
    "lang": "frr",
    "language": "frr",
    "protection": null,
-   "readers": 38,
+   "readers": 10,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://frr.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1772,7 +1761,7 @@
    "lang": "vec",
    "language": "vec",
    "protection": null,
-   "readers": 33,
+   "readers": 8,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://vec.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1783,7 +1772,7 @@
    "lang": "yi",
    "language": "Yiddish",
    "protection": null,
-   "readers": 39,
+   "readers": 5,
    "revid": null,
    "title": "פרידריך ניצשע",
    "url": "https://yi.wikipedia.org/wiki/%D7%A4%D7%A8%D7%99%D7%93%D7%A8%D7%99%D7%9A_%D7%A0%D7%99%D7%A6%D7%A9%D7%A2"
@@ -1794,7 +1783,7 @@
    "lang": "ast",
    "language": "Asturian",
    "protection": null,
-   "readers": 14,
+   "readers": 11,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://ast.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1805,7 +1794,7 @@
    "lang": "gcr",
    "language": "Guianan Creole",
    "protection": null,
-   "readers": 12,
+   "readers": 14,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://gcr.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1816,7 +1805,7 @@
    "lang": "tok",
    "language": "tok",
    "protection": null,
-   "readers": 30,
+   "readers": 7,
    "revid": null,
    "title": "jan Piki Nise",
    "url": "https://tok.wikipedia.org/wiki/jan_Piki_Nise"
@@ -1827,7 +1816,7 @@
    "lang": "mt",
    "language": "Maltese",
    "protection": null,
-   "readers": 48,
+   "readers": 11,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://mt.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1838,7 +1827,7 @@
    "lang": "zh-min-nan",
    "language": "zh-min-nan",
    "protection": null,
-   "readers": 53,
+   "readers": 8,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://zh-min-nan.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1849,7 +1838,7 @@
    "lang": "knc",
    "language": "kr",
    "protection": null,
-   "readers": 26,
+   "readers": 10,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://knc.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1882,7 +1871,7 @@
    "lang": "bat-smg",
    "language": "bat-smg",
    "protection": null,
-   "readers": 4,
+   "readers": 7,
    "revid": null,
    "title": "Frīdrėks Nīčė",
    "url": "https://bat-smg.wikipedia.org/wiki/Fr%C4%ABdr%C4%97ks_N%C4%AB%C4%8D%C4%97"
@@ -1893,7 +1882,7 @@
    "lang": "om",
    "language": "Oromo",
    "protection": null,
-   "readers": 11,
+   "readers": 6,
    "revid": null,
    "title": "Firidiriish Niichee",
    "url": "https://om.wikipedia.org/wiki/Firidiriish_Niichee"
@@ -1904,7 +1893,7 @@
    "lang": "ang",
    "language": "ang",
    "protection": null,
-   "readers": 48,
+   "readers": 27,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://ang.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1915,7 +1904,7 @@
    "lang": "se",
    "language": "se",
    "protection": null,
-   "readers": 14,
+   "readers": 8,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://se.wikipedia.org/wiki/Friedrich_Nietzsche"
@@ -1926,7 +1915,7 @@
    "lang": "gan",
    "language": "gan",
    "protection": null,
-   "readers": 29,
+   "readers": 23,
    "revid": null,
    "title": "尼采",
    "url": "https://gan.wikipedia.org/wiki/%E5%B0%BC%E9%87%87"
@@ -1937,7 +1926,7 @@
    "lang": "chr",
    "language": "Cherokee",
    "protection": null,
-   "readers": 10,
+   "readers": 3,
    "revid": null,
    "title": "ᎦᎵᏕᎵᎩ ᏂᏥ",
    "url": "https://chr.wikipedia.org/wiki/%E1%8E%A6%E1%8E%B5%E1%8F%95%E1%8E%B5%E1%8E%A9_%E1%8F%82%E1%8F%A5"
@@ -1948,7 +1937,7 @@
    "lang": "wuu",
    "language": "wuu",
    "protection": null,
-   "readers": 60,
+   "readers": 27,
    "revid": null,
    "title": "弗里德里希·尼采",
    "url": "https://wuu.wikipedia.org/wiki/%E5%BC%97%E9%87%8C%E5%BE%B7%E9%87%8C%E5%B8%8C%C2%B7%E5%B0%BC%E9%87%87"
@@ -1959,10 +1948,21 @@
    "lang": "sm",
    "language": "Samoan",
    "protection": null,
-   "readers": 21,
+   "readers": 7,
    "revid": null,
    "title": "Friedrich Nietzsche",
    "url": "https://sm.wikipedia.org/wiki/Friedrich_Nietzsche"
+  },
+  {
+   "characters": 37,
+   "citations": 0,
+   "lang": "uz",
+   "language": "Uzbek",
+   "protection": null,
+   "readers": 81,
+   "revid": null,
+   "title": "Fridrix Nitsshe",
+   "url": "https://uz.wikipedia.org/wiki/Fridrix_Nitsshe"
   }
  ]
 }
