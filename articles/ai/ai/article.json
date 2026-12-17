@@ -866,6 +866,17 @@
    "url": "https://kaa.wikipedia.org/wiki/Jasalma_intellekt"
   },
   {
+   "characters": 12857,
+   "citations": 0,
+   "lang": "fur",
+   "language": "fur",
+   "protection": null,
+   "readers": 8,
+   "revid": null,
+   "title": "Inteligjence artificiâl",
+   "url": "https://fur.wikipedia.org/wiki/Inteligjence_artifici%C3%A2l"
+  },
+  {
    "characters": 12616,
    "citations": 0,
    "lang": "anp",
@@ -1179,7 +1190,7 @@
    "lang": "cy",
    "language": "Welsh",
    "protection": null,
-   "readers": 59,
+   "readers": 23,
    "revid": null,
    "title": "Deallusrwydd artiffisial",
    "url": "https://cy.wikipedia.org/wiki/Deallusrwydd_artiffisial"
@@ -1201,7 +1212,7 @@
    "lang": "blk",
    "language": "Pa'O",
    "protection": null,
-   "readers": 30,
+   "readers": 24,
    "revid": null,
    "title": "ဉာဏ်ႏတုꩻ",
    "url": "https://blk.wikipedia.org/wiki/%E1%80%89%E1%80%AC%E1%80%8F%E1%80%BA%E1%82%8F%E1%80%90%E1%80%AF%EA%A9%BB"
@@ -1212,7 +1223,7 @@
    "lang": "sw",
    "language": "Swahili",
    "protection": null,
-   "readers": 679,
+   "readers": 422,
    "revid": null,
    "title": "Akili mnemba",
    "url": "https://sw.wikipedia.org/wiki/Akili_mnemba"
@@ -1232,7 +1243,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 1958,
+   "readers": 1463,
    "revid": null,
    "title": "Жасанды интеллект",
    "url": "https://kk.wikipedia.org/wiki/%D0%96%D0%B0%D1%81%D0%B0%D0%BD%D0%B4%D1%8B_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82"
@@ -1243,7 +1254,7 @@
    "lang": "azb",
    "language": "South Azerbaijani",
    "protection": null,
-   "readers": 115,
+   "readers": 111,
    "revid": null,
    "title": "مصنوعی ذکا",
    "url": "https://azb.wikipedia.org/wiki/%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C_%D8%B0%DA%A9%D8%A7"
@@ -1254,7 +1265,7 @@
    "lang": "ur",
    "language": "Urdu",
    "protection": null,
-   "readers": 842,
+   "readers": 520,
    "revid": null,
    "title": "مصنوعی ذہانت",
    "url": "https://ur.wikipedia.org/wiki/%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C_%D8%B0%DB%81%D8%A7%D9%86%D8%AA"
@@ -1265,7 +1276,7 @@
    "lang": "mnw",
    "language": "Mon",
    "protection": null,
-   "readers": 38,
+   "readers": 8,
    "revid": null,
    "title": "ဉာဏ်စက် (AI)",
    "url": "https://mnw.wikipedia.org/wiki/%E1%80%89%E1%80%AC%E1%80%8F%E1%80%BA%E1%80%85%E1%80%80%E1%80%BA_(AI)"
@@ -1276,7 +1287,7 @@
    "lang": "mr",
    "language": "Marathi",
    "protection": null,
-   "readers": 338,
+   "readers": 289,
    "revid": null,
    "title": "कृत्रिम बुद्धिमत्ता",
    "url": "https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AE_%E0%A4%AC%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%E0%A4%AE%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE"
@@ -1287,7 +1298,7 @@
    "lang": "mad",
    "language": "mad",
    "protection": null,
-   "readers": 32,
+   "readers": 20,
    "revid": null,
    "title": "Kecerdasan buatan",
    "url": "https://mad.wikipedia.org/wiki/Kecerdasan_buatan"
@@ -1298,7 +1309,7 @@
    "lang": "gu",
    "language": "Gujarati",
    "protection": null,
-   "readers": 117,
+   "readers": 52,
    "revid": null,
    "title": "કૃત્રિમ બુદ્ધિમત્તા",
    "url": "https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AB%83%E0%AA%A4%E0%AB%8D%E0%AA%B0%E0%AA%BF%E0%AA%AE_%E0%AA%AC%E0%AB%81%E0%AA%A6%E0%AB%8D%E0%AA%A7%E0%AA%BF%E0%AA%AE%E0%AA%A4%E0%AB%8D%E0%AA%A4%E0%AA%BE"
@@ -1309,7 +1320,7 @@
    "lang": "arz",
    "language": "arz",
    "protection": null,
-   "readers": 97,
+   "readers": 110,
    "revid": null,
    "title": "ذكاء صناعى",
    "url": "https://arz.wikipedia.org/wiki/%D8%B0%D9%83%D8%A7%D8%A1_%D8%B5%D9%86%D8%A7%D8%B9%D9%89"
@@ -1320,7 +1331,7 @@
    "lang": "si",
    "language": "Sinhala",
    "protection": null,
-   "readers": 276,
+   "readers": 226,
    "revid": null,
    "title": "කෘත්‍රීම බුද්ධිය",
    "url": "https://si.wikipedia.org/wiki/%E0%B6%9A%E0%B7%98%E0%B6%AD%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B7%93%E0%B6%B8_%E0%B6%B6%E0%B7%94%E0%B6%AF%E0%B7%8A%E0%B6%B0%E0%B7%92%E0%B6%BA"
@@ -1331,7 +1342,7 @@
    "lang": "lij",
    "language": "lij",
    "protection": null,
-   "readers": 20,
+   "readers": 13,
    "revid": null,
    "title": "Intelligensa artifiçiale",
    "url": "https://lij.wikipedia.org/wiki/Intelligensa_artifi%C3%A7iale"
@@ -1351,7 +1362,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 101,
+   "readers": 74,
    "revid": null,
    "title": "आर्टिफिशियल इंटेलिजेंस",
    "url": "https://bh.wikipedia.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%AB%E0%A4%BF%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%B2_%E0%A4%87%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%B2%E0%A4%BF%E0%A4%9C%E0%A5%87%E0%A4%82%E0%A4%B8"
@@ -1362,7 +1373,7 @@
    "lang": "pcd",
    "language": "pcd",
    "protection": null,
-   "readers": 27,
+   "readers": 7,
    "revid": null,
    "title": "Intérligince artificielle",
    "url": "https://pcd.wikipedia.org/wiki/Int%C3%A9rligince_artificielle"
@@ -1373,7 +1384,7 @@
    "lang": "my",
    "language": "Burmese",
    "protection": null,
-   "readers": 174,
+   "readers": 146,
    "revid": null,
    "title": "ဉာဏ်ရည်တု",
    "url": "https://my.wikipedia.org/wiki/%E1%80%89%E1%80%AC%E1%80%8F%E1%80%BA%E1%80%9B%E1%80%8A%E1%80%BA%E1%80%90%E1%80%AF"
@@ -1384,7 +1395,7 @@
    "lang": "br",
    "language": "Breton",
    "protection": null,
-   "readers": 36,
+   "readers": 11,
    "revid": null,
    "title": "Naouegezh artifisiel",
    "url": "https://br.wikipedia.org/wiki/Naouegezh_artifisiel"
@@ -1395,7 +1406,7 @@
    "lang": "nds-nl",
    "language": "nds (Netherlands)",
    "protection": null,
-   "readers": 32,
+   "readers": 11,
    "revid": null,
    "title": "Keunstklookte",
    "url": "https://nds-nl.wikipedia.org/wiki/Keunstklookte"
@@ -1406,7 +1417,7 @@
    "lang": "fo",
    "language": "Faroese",
    "protection": null,
-   "readers": 46,
+   "readers": 14,
    "revid": null,
    "title": "Ritvit",
    "url": "https://fo.wikipedia.org/wiki/Ritvit"
@@ -1417,7 +1428,7 @@
    "lang": "gd",
    "language": "Scottish Gaelic",
    "protection": null,
-   "readers": 24,
+   "readers": 8,
    "revid": null,
    "title": "Tuigse inntealta",
    "url": "https://gd.wikipedia.org/wiki/Tuigse_inntealta"
@@ -1428,21 +1439,10 @@
    "lang": "pms",
    "language": "pms",
    "protection": null,
-   "readers": 100,
+   "readers": 10,
    "revid": null,
    "title": "Inteligensa Artifissial",
    "url": "https://pms.wikipedia.org/wiki/Inteligensa_Artifissial"
-  },
-  {
-   "characters": 3223,
-   "citations": 4,
-   "lang": "ce",
-   "language": "ce",
-   "protection": null,
-   "readers": 32,
-   "revid": null,
-   "title": "Кхоьллина интеллект",
-   "url": "https://ce.wikipedia.org/wiki/%D0%9A%D1%85%D0%BE%D1%8C%D0%BB%D0%BB%D0%B8%D0%BD%D0%B0_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82"
   },
   {
    "characters": 3221,
@@ -1450,10 +1450,21 @@
    "lang": "dtp",
    "language": "dtp",
    "protection": null,
-   "readers": 35,
+   "readers": 18,
    "revid": null,
    "title": "Kabaalan Tinanda",
    "url": "https://dtp.wikipedia.org/wiki/Kabaalan_Tinanda"
+  },
+  {
+   "characters": 3205,
+   "citations": 4,
+   "lang": "ce",
+   "language": "ce",
+   "protection": null,
+   "readers": 13,
+   "revid": null,
+   "title": "Кхоьллина интеллект",
+   "url": "https://ce.wikipedia.org/wiki/%D0%9A%D1%85%D0%BE%D1%8C%D0%BB%D0%BB%D0%B8%D0%BD%D0%B0_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82"
   },
   {
    "characters": 3136,
@@ -1461,7 +1472,7 @@
    "lang": "ks",
    "language": "ks",
    "protection": null,
-   "readers": 28,
+   "readers": 13,
    "revid": null,
    "title": "بَنٲومٕژ ذَہٲنِیَتھ",
    "url": "https://ks.wikipedia.org/wiki/%D8%A8%D9%8E%D9%86%D9%B2%D9%88%D9%85%D9%95%DA%98_%D8%B0%D9%8E%DB%81%D9%B2%D9%86%D9%90%DB%8C%D9%8E%D8%AA%DA%BE"
@@ -1472,7 +1483,7 @@
    "lang": "nn",
    "language": "Norwegian Nynorsk",
    "protection": null,
-   "readers": 66,
+   "readers": 42,
    "revid": null,
    "title": "Kunstig intelligens",
    "url": "https://nn.wikipedia.org/wiki/Kunstig_intelligens"
@@ -1488,7 +1499,7 @@
      "level": "sysop"
     }
    },
-   "readers": 355,
+   "readers": 1315,
    "revid": null,
    "title": "Жасалма интеллект",
    "url": "https://ky.wikipedia.org/wiki/%D0%96%D0%B0%D1%81%D0%B0%D0%BB%D0%BC%D0%B0_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82"
@@ -1499,7 +1510,7 @@
    "lang": "gv",
    "language": "gv",
    "protection": null,
-   "readers": 34,
+   "readers": 9,
    "revid": null,
    "title": "Far-inçhynaght",
    "url": "https://gv.wikipedia.org/wiki/Far-in%C3%A7hynaght"
@@ -1510,7 +1521,7 @@
    "lang": "sa",
    "language": "Sanskrit",
    "protection": null,
-   "readers": 22,
+   "readers": 8,
    "revid": null,
    "title": "कृत्रिमबुद्धिमत्ता",
    "url": "https://sa.wikipedia.org/wiki/%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AE%E0%A4%AC%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%E0%A4%AE%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE"
@@ -1521,18 +1532,18 @@
    "lang": "ary",
    "language": "ary",
    "protection": null,
-   "readers": 436,
+   "readers": 337,
    "revid": null,
    "title": "دكا صطيناعي",
    "url": "https://ary.wikipedia.org/wiki/%D8%AF%D9%83%D8%A7_%D8%B5%D8%B7%D9%8A%D9%86%D8%A7%D8%B9%D9%8A"
   },
   {
-   "characters": 2218,
+   "characters": 2254,
    "citations": 0,
    "lang": "scn",
    "language": "scn",
    "protection": null,
-   "readers": 22,
+   "readers": 18,
    "revid": null,
    "title": "Ntilliggenza artificiali",
    "url": "https://scn.wikipedia.org/wiki/Ntilliggenza_artificiali"
@@ -1543,7 +1554,7 @@
    "lang": "io",
    "language": "io",
    "protection": null,
-   "readers": 37,
+   "readers": 14,
    "revid": null,
    "title": "Artifical inteligenteso",
    "url": "https://io.wikipedia.org/wiki/Artifical_inteligenteso"
@@ -1554,7 +1565,7 @@
    "lang": "ceb",
    "language": "Cebuano",
    "protection": null,
-   "readers": 28,
+   "readers": 17,
    "revid": null,
    "title": "Intelihensiya artipisyal",
    "url": "https://ceb.wikipedia.org/wiki/Intelihensiya_artipisyal"
@@ -1565,7 +1576,7 @@
    "lang": "qu",
    "language": "Quechua",
    "protection": null,
-   "readers": 19,
+   "readers": 10,
    "revid": null,
    "title": "Wallpasqa yachay",
    "url": "https://qu.wikipedia.org/wiki/Wallpasqa_yachay"
@@ -1576,18 +1587,18 @@
    "lang": "nds",
    "language": "nds",
    "protection": null,
-   "readers": 57,
+   "readers": 21,
    "revid": null,
    "title": "Künstlike Intelligenz",
    "url": "https://nds.wikipedia.org/wiki/K%C3%BCnstlike_Intelligenz"
   },
   {
-   "characters": 1962,
+   "characters": 2010,
    "citations": 1,
    "lang": "ckb",
    "language": "Central Kurdish",
    "protection": null,
-   "readers": 149,
+   "readers": 157,
    "revid": null,
    "title": "ژیریی دەستکرد",
    "url": "https://ckb.wikipedia.org/wiki/%DA%98%DB%8C%D8%B1%DB%8C%DB%8C_%D8%AF%DB%95%D8%B3%D8%AA%DA%A9%D8%B1%D8%AF"
@@ -1598,7 +1609,7 @@
    "lang": "ia",
    "language": "Interlingua",
    "protection": null,
-   "readers": 60,
+   "readers": 16,
    "revid": null,
    "title": "Intelligentia artificial",
    "url": "https://ia.wikipedia.org/wiki/Intelligentia_artificial"
@@ -1609,7 +1620,7 @@
    "lang": "csb",
    "language": "csb",
    "protection": null,
-   "readers": 31,
+   "readers": 18,
    "revid": null,
    "title": "Sztëcznô inteligencjô",
    "url": "https://csb.wikipedia.org/wiki/Szt%C3%ABczn%C3%B4_inteligencj%C3%B4"
@@ -1620,7 +1631,7 @@
    "lang": "gn",
    "language": "Guarani",
    "protection": null,
-   "readers": 32,
+   "readers": 15,
    "revid": null,
    "title": "Ava apopyre arandu",
    "url": "https://gn.wikipedia.org/wiki/Ava_apopyre_arandu"
@@ -1631,18 +1642,18 @@
    "lang": "ki",
    "language": "ki",
    "protection": null,
-   "readers": 17,
+   "readers": 5,
    "revid": null,
    "title": "Ũũgĩ wa Kanyonde",
    "url": "https://ki.wikipedia.org/wiki/%C5%A8%C5%A9g%C4%A9_wa_Kanyonde"
   },
   {
-   "characters": 1479,
+   "characters": 1485,
    "citations": 5,
    "lang": "zgh",
    "language": "zgh",
    "protection": null,
-   "readers": 35,
+   "readers": 22,
    "revid": null,
    "title": "ⵜⵉⵖⵉⵙⵜ ⵜⴰⵙⵎⴳⵓⵔⵜ",
    "url": "https://zgh.wikipedia.org/wiki/%E2%B5%9C%E2%B5%89%E2%B5%96%E2%B5%89%E2%B5%99%E2%B5%9C_%E2%B5%9C%E2%B4%B0%E2%B5%99%E2%B5%8E%E2%B4%B3%E2%B5%93%E2%B5%94%E2%B5%9C"
@@ -1653,7 +1664,7 @@
    "lang": "hif",
    "language": "hif",
    "protection": null,
-   "readers": 38,
+   "readers": 21,
    "revid": null,
    "title": "Artificial intelligence",
    "url": "https://hif.wikipedia.org/wiki/Artificial_intelligence"
@@ -1664,7 +1675,7 @@
    "lang": "sah",
    "language": "sah",
    "protection": null,
-   "readers": 27,
+   "readers": 10,
    "revid": null,
    "title": "Оҥоһуу интеллект",
    "url": "https://sah.wikipedia.org/wiki/%D0%9E%D2%A5%D0%BE%D2%BB%D1%83%D1%83_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82"
@@ -1675,7 +1686,7 @@
    "lang": "an",
    "language": "Aragonese",
    "protection": null,
-   "readers": 96,
+   "readers": 29,
    "revid": null,
    "title": "Intelichencia artificial",
    "url": "https://an.wikipedia.org/wiki/Intelichencia_artificial"
@@ -1686,7 +1697,7 @@
    "lang": "ty",
    "language": "ty",
    "protection": null,
-   "readers": 29,
+   "readers": 11,
    "revid": null,
    "title": "Intelligence artificiel",
    "url": "https://ty.wikipedia.org/wiki/Intelligence_artificiel"
@@ -1697,7 +1708,7 @@
    "lang": "isv",
    "language": "Interslavic",
    "protection": null,
-   "readers": 34,
+   "readers": 9,
    "revid": null,
    "title": "Umětna inteligencija",
    "url": "https://isv.wikipedia.org/wiki/Um%C4%9Btna_inteligencija"
@@ -1708,7 +1719,7 @@
    "lang": "li",
    "language": "li",
    "protection": null,
-   "readers": 36,
+   "readers": 10,
    "revid": null,
    "title": "Kónsmaesige intelligentie",
    "url": "https://li.wikipedia.org/wiki/K%C3%B3nsmaesige_intelligentie"
@@ -1719,7 +1730,7 @@
    "lang": "new",
    "language": "new",
    "protection": null,
-   "readers": 22,
+   "readers": 7,
    "revid": null,
    "title": "आर्टिफिसियल इन्टेलिजेन्स",
    "url": "https://new.wikipedia.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%AB%E0%A4%BF%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%B2_%E0%A4%87%E0%A4%A8%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%B2%E0%A4%BF%E0%A4%9C%E0%A5%87%E0%A4%A8%E0%A5%8D%E0%A4%B8"
@@ -1730,7 +1741,7 @@
    "lang": "vec",
    "language": "vec",
    "protection": null,
-   "readers": 31,
+   "readers": 14,
    "revid": null,
    "title": "Intełijensa artifisałe",
    "url": "https://vec.wikipedia.org/wiki/Inte%C5%82ijensa_artifisa%C5%82e"
@@ -1741,7 +1752,7 @@
    "lang": "tk",
    "language": "Turkmen",
    "protection": null,
-   "readers": 61,
+   "readers": 35,
    "revid": null,
    "title": "Ýasama akyl",
    "url": "https://tk.wikipedia.org/wiki/%C3%9Dasama_akyl"
@@ -1752,7 +1763,7 @@
    "lang": "bxr",
    "language": "bua",
    "protection": null,
-   "readers": 22,
+   "readers": 21,
    "revid": null,
    "title": "Хэмэл оюун",
    "url": "https://bxr.wikipedia.org/wiki/%D0%A5%D1%8D%D0%BC%D1%8D%D0%BB_%D0%BE%D1%8E%D1%83%D0%BD"
@@ -1763,7 +1774,7 @@
    "lang": "bcl",
    "language": "bik",
    "protection": null,
-   "readers": 62,
+   "readers": 19,
    "revid": null,
    "title": "Artipisyal na intelihensya",
    "url": "https://bcl.wikipedia.org/wiki/Artipisyal_na_intelihensya"
@@ -1774,7 +1785,7 @@
    "lang": "fiu-vro",
    "language": "fiu-vro",
    "protection": null,
-   "readers": 31,
+   "readers": 22,
    "revid": null,
    "title": "Kunstmõistus",
    "url": "https://fiu-vro.wikipedia.org/wiki/Kunstm%C3%B5istus"
@@ -1785,21 +1796,10 @@
    "lang": "bew",
    "language": "bew",
    "protection": null,
-   "readers": 44,
+   "readers": 13,
    "revid": null,
    "title": "Calakan bikinan",
    "url": "https://bew.wikipedia.org/wiki/Calakan_bikinan"
-  },
-  {
-   "characters": 876,
-   "citations": 0,
-   "lang": "fur",
-   "language": "fur",
-   "protection": null,
-   "readers": 30,
-   "revid": null,
-   "title": "Inteligjence artificiâl",
-   "url": "https://fur.wikipedia.org/wiki/Inteligjence_artifici%C3%A2l"
   },
   {
    "characters": 861,
@@ -1807,7 +1807,7 @@
    "lang": "zh-min-nan",
    "language": "zh-min-nan",
    "protection": null,
-   "readers": 57,
+   "readers": 28,
    "revid": null,
    "title": "Jîn-kang tì-lêng",
    "url": "https://zh-min-nan.wikipedia.org/wiki/J%C3%AEn-kang_t%C3%AC-l%C3%AAng"
@@ -1818,7 +1818,7 @@
    "lang": "sg",
    "language": "sg",
    "protection": null,
-   "readers": 61,
+   "readers": 14,
    "revid": null,
    "title": "Artificial intelligence",
    "url": "https://sg.wikipedia.org/wiki/Artificial_intelligence"
@@ -1829,7 +1829,7 @@
    "lang": "ie",
    "language": "ie",
    "protection": null,
-   "readers": 28,
+   "readers": 16,
    "revid": null,
    "title": "Inteligentie artificial",
    "url": "https://ie.wikipedia.org/wiki/Inteligentie_artificial"
@@ -1840,7 +1840,7 @@
    "lang": "wa",
    "language": "Walloon",
    "protection": null,
-   "readers": 14,
+   "readers": 12,
    "revid": null,
    "title": "Sûtisté éndjolike",
    "url": "https://wa.wikipedia.org/wiki/S%C3%BBtist%C3%A9_%C3%A9ndjolike"
@@ -1851,7 +1851,7 @@
    "lang": "ext",
    "language": "ext",
    "protection": null,
-   "readers": 29,
+   "readers": 24,
    "revid": null,
    "title": "Enteligencia artificial",
    "url": "https://ext.wikipedia.org/wiki/Enteligencia_artificial"
@@ -1862,7 +1862,7 @@
    "lang": "frr",
    "language": "frr",
    "protection": null,
-   "readers": 30,
+   "readers": 13,
    "revid": null,
    "title": "Konstelk Inteligens",
    "url": "https://frr.wikipedia.org/wiki/Konstelk_Inteligens"
@@ -1873,7 +1873,7 @@
    "lang": "lmo",
    "language": "lmo",
    "protection": null,
-   "readers": 37,
+   "readers": 9,
    "revid": null,
    "title": "Intelligenza artificiala",
    "url": "https://lmo.wikipedia.org/wiki/Intelligenza_artificiala"
@@ -1884,7 +1884,7 @@
    "lang": "syl",
    "language": "Sylheti",
    "protection": null,
-   "readers": 27,
+   "readers": 23,
    "revid": null,
    "title": "ꠀꠉ꠆ꠟꠣ ꠀꠇꠟꠖꠣꠞ",
    "url": "https://syl.wikipedia.org/wiki/%EA%A0%80%EA%A0%89%EA%A0%86%EA%A0%9F%EA%A0%A3_%EA%A0%80%EA%A0%87%EA%A0%9F%EA%A0%96%EA%A0%A3%EA%A0%9E"
@@ -1895,7 +1895,7 @@
    "lang": "yi",
    "language": "Yiddish",
    "protection": null,
-   "readers": 20,
+   "readers": 15,
    "revid": null,
    "title": "קינסטלעכע אינטעליגענץ",
    "url": "https://yi.wikipedia.org/wiki/%D7%A7%D7%99%D7%A0%D7%A1%D7%98%D7%9C%D7%A2%D7%9B%D7%A2_%D7%90%D7%99%D7%A0%D7%98%D7%A2%D7%9C%D7%99%D7%92%D7%A2%D7%A0%D7%A5"
@@ -1906,7 +1906,7 @@
    "lang": "fon",
    "language": "fon",
    "protection": null,
-   "readers": 31,
+   "readers": 18,
    "revid": null,
    "title": "Nǔnywɛ gbɛtɔ ɖɔhun tɔn",
    "url": "https://fon.wikipedia.org/wiki/N%C7%94nyw%C9%9B_gb%C9%9Bt%C9%94_%C9%96%C9%94hun_t%C9%94n"
@@ -1917,7 +1917,7 @@
    "lang": "gcr",
    "language": "Guianan Creole",
    "protection": null,
-   "readers": 30,
+   "readers": 13,
    "revid": null,
    "title": "Entélijans artifisyèl",
    "url": "https://gcr.wikipedia.org/wiki/Ent%C3%A9lijans_artifisy%C3%A8l"
@@ -1928,7 +1928,7 @@
    "lang": "jam",
    "language": "jam",
    "protection": null,
-   "readers": 32,
+   "readers": 22,
    "revid": null,
    "title": "Aatifishal intelijens",
    "url": "https://jam.wikipedia.org/wiki/Aatifishal_intelijens"
@@ -1939,18 +1939,18 @@
    "lang": "jbo",
    "language": "jbo",
    "protection": null,
-   "readers": 40,
+   "readers": 39,
    "revid": null,
    "title": "rutni menli",
    "url": "https://jbo.wikipedia.org/wiki/rutni_menli"
   },
   {
-   "characters": 530,
+   "characters": 552,
    "citations": 0,
    "lang": "tok",
    "language": "tok",
    "protection": null,
-   "readers": 27,
+   "readers": 18,
    "revid": null,
    "title": "ilo pi sona pali",
    "url": "https://tok.wikipedia.org/wiki/ilo_pi_sona_pali"
@@ -1961,7 +1961,7 @@
    "lang": "diq",
    "language": "zza",
    "protection": null,
-   "readers": 26,
+   "readers": 13,
    "revid": null,
    "title": "Viro vıraştıkên",
    "url": "https://diq.wikipedia.org/wiki/Viro_v%C4%B1ra%C5%9Ft%C4%B1k%C3%AAn"
@@ -1972,7 +1972,7 @@
    "lang": "zh-classical",
    "language": "zh-classical",
    "protection": null,
-   "readers": 225,
+   "readers": 180,
    "revid": null,
    "title": "人工智能",
    "url": "https://zh-classical.wikipedia.org/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD"
@@ -1983,7 +1983,7 @@
    "lang": "ig",
    "language": "Igbo",
    "protection": null,
-   "readers": 29,
+   "readers": 7,
    "revid": null,
    "title": "Ọgụgụ isi",
    "url": "https://ig.wikipedia.org/wiki/%E1%BB%8Cg%E1%BB%A5g%E1%BB%A5_isi"
@@ -1994,7 +1994,7 @@
    "lang": "wuu",
    "language": "wuu",
    "protection": null,
-   "readers": 97,
+   "readers": 44,
    "revid": null,
    "title": "人工智能",
    "url": "https://wuu.wikipedia.org/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD"
@@ -2005,7 +2005,7 @@
    "lang": "bat-smg",
    "language": "bat-smg",
    "protection": null,
-   "readers": 39,
+   "readers": 11,
    "revid": null,
    "title": "Dėrbtėns intelekts",
    "url": "https://bat-smg.wikipedia.org/wiki/D%C4%97rbt%C4%97ns_intelekts"
@@ -2016,7 +2016,7 @@
    "lang": "rue",
    "language": "rue",
    "protection": null,
-   "readers": 38,
+   "readers": 22,
    "revid": null,
    "title": "Умела інтеліґенція",
    "url": "https://rue.wikipedia.org/wiki/%D0%A3%D0%BC%D0%B5%D0%BB%D0%B0_%D1%96%D0%BD%D1%82%D0%B5%D0%BB%D1%96%D2%91%D0%B5%D0%BD%D1%86%D1%96%D1%8F"
@@ -2027,7 +2027,7 @@
    "lang": "bar",
    "language": "bar",
    "protection": null,
-   "readers": 63,
+   "readers": 18,
    "revid": null,
    "title": "Kinschtlicha Intelligenz",
    "url": "https://bar.wikipedia.org/wiki/Kinschtlicha_Intelligenz"
@@ -2038,7 +2038,7 @@
    "lang": "war",
    "language": "war",
    "protection": null,
-   "readers": 15,
+   "readers": 8,
    "revid": null,
    "title": "Intelihensya artipisyal",
    "url": "https://war.wikipedia.org/wiki/Intelihensya_artipisyal"
@@ -2049,7 +2049,7 @@
    "lang": "ksh",
    "language": "ksh",
    "protection": null,
-   "readers": 50,
+   "readers": 17,
    "revid": null,
    "title": "Artificial Intelligence",
    "url": "https://ksh.wikipedia.org/wiki/Artificial_Intelligence"
@@ -2060,7 +2060,7 @@
    "lang": "gan",
    "language": "gan",
    "protection": null,
-   "readers": 46,
+   "readers": 39,
    "revid": null,
    "title": "人工智能",
    "url": "https://gan.wikipedia.org/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD"
@@ -2071,7 +2071,7 @@
    "lang": "pnb",
    "language": "lah",
    "protection": null,
-   "readers": 29,
+   "readers": 11,
    "revid": null,
    "title": "بنائی گئی ذہانت",
    "url": "https://pnb.wikipedia.org/wiki/%D8%A8%D9%86%D8%A7%D8%A6%DB%8C_%DA%AF%D8%A6%DB%8C_%D8%B0%DB%81%D8%A7%D9%86%D8%AA"
@@ -2082,7 +2082,7 @@
    "lang": "sco",
    "language": "sco",
    "protection": null,
-   "readers": 159,
+   "readers": 26,
    "revid": null,
    "title": "Artifeecial intelligence",
    "url": "https://sco.wikipedia.org/wiki/Artifeecial_intelligence"

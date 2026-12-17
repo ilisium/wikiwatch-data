@@ -98,7 +98,7 @@
    "tier": "calm"
   },
   {
-   "historyRead": false,
+   "historyRead": true,
    "lang": "uk",
    "language": "Ukrainian",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
