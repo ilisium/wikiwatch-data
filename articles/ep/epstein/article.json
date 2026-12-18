@@ -7,18 +7,18 @@
  "title": "Jeffrey Epstein",
  "versions": [
   {
-   "characters": 373607,
+   "characters": 373628,
    "citations": 726,
    "lang": "id",
    "language": "Indonesian",
    "protection": null,
-   "readers": 1626,
+   "readers": 1506,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://id.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 318631,
+   "characters": 320071,
    "citations": 644,
    "lang": "ro",
    "language": "Romanian",
@@ -32,25 +32,34 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 2377,
+   "readers": 2528,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://ro.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 275991,
+   "characters": 276091,
    "citations": 528,
    "lang": "pt",
    "language": "Portuguese",
-   "protection": null,
-   "readers": 24325,
+   "protection": {
+    "edit": {
+     "expiry": "2027-06-02T13:49:01Z",
+     "level": "extendedconfirmed"
+    },
+    "move": {
+     "expiry": "2027-06-02T13:49:01Z",
+     "level": "extendedconfirmed"
+    }
+   },
+   "readers": 27297,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://pt.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 248887,
-   "citations": 497,
+   "characters": 250937,
+   "citations": 500,
    "lang": "en",
    "language": "English",
    "protection": {
@@ -63,25 +72,14 @@
      "level": "sysop"
     }
    },
-   "readers": 308860,
+   "readers": 339664,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 238947,
-   "citations": 571,
-   "lang": "ko",
-   "language": "Korean",
-   "protection": null,
-   "readers": 1626,
-   "revid": null,
-   "title": "제프리 엡스타인",
-   "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C%ED%94%84%EB%A6%AC_%EC%97%A1%EC%8A%A4%ED%83%80%EC%9D%B8"
-  },
-  {
-   "characters": 238323,
-   "citations": 289,
+   "characters": 239769,
+   "citations": 292,
    "lang": "nl",
    "language": "Dutch",
    "protection": {
@@ -94,55 +92,77 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 5355,
+   "readers": 7141,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://nl.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 210695,
+   "characters": 238947,
+   "citations": 571,
+   "lang": "ko",
+   "language": "Korean",
+   "protection": null,
+   "readers": 1952,
+   "revid": null,
+   "title": "제프리 엡스타인",
+   "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C%ED%94%84%EB%A6%AC_%EC%97%A1%EC%8A%A4%ED%83%80%EC%9D%B8"
+  },
+  {
+   "characters": 210678,
    "citations": 353,
    "lang": "tr",
    "language": "Turkish",
    "protection": null,
-   "readers": 6317,
+   "readers": 6301,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://tr.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 187272,
-   "citations": 262,
+   "characters": 188254,
+   "citations": 264,
    "lang": "es",
    "language": "Spanish",
    "protection": {
     "edit": {
-     "expiry": "2026-12-10T17:12:04Z",
+     "expiry": "2027-12-15T11:46:28Z",
      "level": "autoconfirmed"
     },
     "move": {
-     "expiry": "2026-12-10T17:12:04Z",
+     "expiry": "2027-12-15T11:46:28Z",
      "level": "autoconfirmed"
     }
    },
-   "readers": 53340,
+   "readers": 57871,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://es.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 159415,
+   "characters": 158799,
    "citations": 298,
    "lang": "vi",
    "language": "Vietnamese",
    "protection": null,
-   "readers": 2760,
+   "readers": 3081,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://vi.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 145422,
+   "characters": 150562,
+   "citations": 343,
+   "lang": "hu",
+   "language": "Hungarian",
+   "protection": null,
+   "readers": 4186,
+   "revid": null,
+   "title": "Jeffrey Epstein",
+   "url": "https://hu.wikipedia.org/wiki/Jeffrey_Epstein"
+  },
+  {
+   "characters": 145375,
    "citations": 272,
    "lang": "ru",
    "language": "Russian",
@@ -156,71 +176,60 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 29704,
+   "readers": 32236,
    "revid": null,
    "title": "Эпштейн, Джеффри",
    "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BF%D1%88%D1%82%D0%B5%D0%B9%D0%BD,_%D0%94%D0%B6%D0%B5%D1%84%D1%84%D1%80%D0%B8"
   },
   {
-   "characters": 142025,
+   "characters": 142257,
    "citations": 327,
    "lang": "bg",
    "language": "Bulgarian",
    "protection": null,
-   "readers": 849,
+   "readers": 953,
    "revid": null,
    "title": "Джефри Епстийн",
    "url": "https://bg.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D1%84%D1%80%D0%B8_%D0%95%D0%BF%D1%81%D1%82%D0%B8%D0%B9%D0%BD"
   },
   {
-   "characters": 132073,
-   "citations": 301,
-   "lang": "hu",
-   "language": "Hungarian",
-   "protection": null,
-   "readers": 3122,
-   "revid": null,
-   "title": "Jeffrey Epstein",
-   "url": "https://hu.wikipedia.org/wiki/Jeffrey_Epstein"
-  },
-  {
-   "characters": 123198,
-   "citations": 243,
+   "characters": 123822,
+   "citations": 244,
    "lang": "de",
    "language": "German",
    "protection": {
     "edit": {
-     "expiry": "2026-12-01T15:49:28Z",
+     "expiry": "infinity",
      "level": "autoconfirmed"
     },
     "move": {
-     "expiry": "2026-12-01T15:49:28Z",
+     "expiry": "infinity",
      "level": "autoconfirmed"
     }
    },
-   "readers": 35525,
+   "readers": 36233,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://de.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 113172,
+   "characters": 113287,
    "citations": 131,
    "lang": "ar",
    "language": "Arabic",
    "protection": null,
-   "readers": 7989,
+   "readers": 8650,
    "revid": null,
    "title": "جيفري إبستين",
    "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%8A%D9%81%D8%B1%D9%8A_%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86"
   },
   {
-   "characters": 105797,
+   "characters": 105668,
    "citations": 227,
    "lang": "uk",
    "language": "Ukrainian",
    "protection": null,
-   "readers": 3193,
+   "readers": 2718,
    "revid": null,
    "title": "Джеффрі Епштейн",
    "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D1%84%D1%84%D1%80%D1%96_%D0%95%D0%BF%D1%88%D1%82%D0%B5%D0%B9%D0%BD"
@@ -231,13 +240,13 @@
    "lang": "hy",
    "language": "Armenian",
    "protection": null,
-   "readers": 97,
+   "readers": 107,
    "revid": null,
    "title": "Ջեֆրի Էփշթեյն",
    "url": "https://hy.wikipedia.org/wiki/%D5%8B%D5%A5%D6%86%D6%80%D5%AB_%D4%B7%D6%83%D5%B7%D5%A9%D5%A5%D5%B5%D5%B6"
   },
   {
-   "characters": 89017,
+   "characters": 90197,
    "citations": 204,
    "lang": "it",
    "language": "Italian",
@@ -251,14 +260,14 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 19787,
+   "readers": 23900,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://it.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 60079,
-   "citations": 98,
+   "characters": 79366,
+   "citations": 133,
    "lang": "fa",
    "language": "Persian",
    "protection": null,
@@ -268,18 +277,18 @@
    "url": "https://fa.wikipedia.org/wiki/%D8%AC%D9%81%D8%B1%DB%8C_%D8%A7%D9%BE%D8%B3%D8%AA%DB%8C%D9%86"
   },
   {
-   "characters": 59372,
-   "citations": 151,
+   "characters": 59952,
+   "citations": 153,
    "lang": "simple",
    "language": "Simple English",
    "protection": null,
-   "readers": 1178,
+   "readers": 569,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://simple.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 53846,
+   "characters": 53849,
    "citations": 91,
    "lang": "cs",
    "language": "Czech",
@@ -293,25 +302,25 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 3874,
+   "readers": 6020,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://cs.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 52058,
+   "characters": 52289,
    "citations": 118,
    "lang": "zh",
    "language": "Chinese",
    "protection": null,
-   "readers": 10626,
+   "readers": 13944,
    "revid": null,
    "title": "杰弗里·爱泼斯坦",
    "url": "https://zh.wikipedia.org/wiki/%E6%9D%B0%E5%BC%97%E9%87%8C%C2%B7%E7%88%B1%E6%B3%BC%E6%96%AF%E5%9D%A6"
   },
   {
-   "characters": 50907,
-   "citations": 92,
+   "characters": 51904,
+   "citations": 94,
    "lang": "fr",
    "language": "French",
    "protection": {
@@ -324,7 +333,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 29266,
+   "readers": 28445,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://fr.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -344,7 +353,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 12381,
+   "readers": 12086,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://pl.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -355,7 +364,7 @@
    "lang": "ja",
    "language": "Japanese",
    "protection": null,
-   "readers": 31255,
+   "readers": 15617,
    "revid": null,
    "title": "ジェフリー・エプスタイン",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%95%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%A8%E3%83%97%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%B3"
@@ -366,7 +375,7 @@
    "lang": "ckb",
    "language": "Central Kurdish",
    "protection": null,
-   "readers": 31,
+   "readers": 23,
    "revid": null,
    "title": "جێفری ئێپستین",
    "url": "https://ckb.wikipedia.org/wiki/%D8%AC%DB%8E%D9%81%D8%B1%DB%8C_%D8%A6%DB%8E%D9%BE%D8%B3%D8%AA%DB%8C%D9%86"
@@ -376,19 +385,28 @@
    "citations": 55,
    "lang": "da",
    "language": "Danish",
-   "protection": null,
-   "readers": 1415,
+   "protection": {
+    "edit": {
+     "expiry": "2027-12-03T08:13:36Z",
+     "level": "autoconfirmed"
+    },
+    "move": {
+     "expiry": "2027-12-03T08:13:36Z",
+     "level": "autoconfirmed"
+    }
+   },
+   "readers": 1944,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://da.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 27403,
-   "citations": 89,
+   "characters": 27879,
+   "citations": 90,
    "lang": "fi",
    "language": "Finnish",
    "protection": null,
-   "readers": 2416,
+   "readers": 3043,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://fi.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -399,7 +417,7 @@
    "lang": "hr",
    "language": "Croatian",
    "protection": null,
-   "readers": 858,
+   "readers": 1200,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://hr.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -410,18 +428,18 @@
    "lang": "sw",
    "language": "Swahili",
    "protection": null,
-   "readers": 61,
+   "readers": 44,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://sw.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 25523,
+   "characters": 25534,
    "citations": 19,
    "lang": "he",
    "language": "Hebrew",
    "protection": null,
-   "readers": 2916,
+   "readers": 4281,
    "revid": null,
    "title": "ג'פרי אפשטיין",
    "url": "https://he.wikipedia.org/wiki/%D7%92%27%D7%A4%D7%A8%D7%99_%D7%90%D7%A4%D7%A9%D7%98%D7%99%D7%99%D7%9F"
@@ -432,18 +450,18 @@
    "lang": "et",
    "language": "Estonian",
    "protection": null,
-   "readers": 178,
+   "readers": 304,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://et.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 22800,
+   "characters": 22802,
    "citations": 27,
    "lang": "bn",
    "language": "Bengali",
    "protection": null,
-   "readers": 361,
+   "readers": 488,
    "revid": null,
    "title": "জেফ্রি এপস্টিন",
    "url": "https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A7%87%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A6%BF_%E0%A6%8F%E0%A6%AA%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%A8"
@@ -454,7 +472,7 @@
    "lang": "th",
    "language": "Thai",
    "protection": null,
-   "readers": 923,
+   "readers": 960,
    "revid": null,
    "title": "เจฟฟรีย์ เอปสตีน",
    "url": "https://th.wikipedia.org/wiki/%E0%B9%80%E0%B8%88%E0%B8%9F%E0%B8%9F%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B9%8C_%E0%B9%80%E0%B8%AD%E0%B8%9B%E0%B8%AA%E0%B8%95%E0%B8%B5%E0%B8%99"
@@ -465,7 +483,7 @@
    "lang": "ga",
    "language": "Irish",
    "protection": null,
-   "readers": 43,
+   "readers": 19,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://ga.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -485,7 +503,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 225,
+   "readers": 238,
    "revid": null,
    "title": "Džefrijs Epstīns",
    "url": "https://lv.wikipedia.org/wiki/D%C5%BEefrijs_Epst%C4%ABns"
@@ -496,7 +514,7 @@
    "lang": "sr",
    "language": "Serbian",
    "protection": null,
-   "readers": 676,
+   "readers": 982,
    "revid": null,
    "title": "Џефри Епстин",
    "url": "https://sr.wikipedia.org/wiki/%D0%8F%D0%B5%D1%84%D1%80%D0%B8_%D0%95%D0%BF%D1%81%D1%82%D0%B8%D0%BD"
@@ -516,7 +534,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 566,
+   "readers": 643,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://ca.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -527,10 +545,21 @@
    "lang": "bs",
    "language": "Bosnian",
    "protection": null,
-   "readers": 15,
+   "readers": 30,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://bs.wikipedia.org/wiki/Jeffrey_Epstein"
+  },
+  {
+   "characters": 16331,
+   "citations": 32,
+   "lang": "sl",
+   "language": "Slovenian",
+   "protection": null,
+   "readers": 410,
+   "revid": null,
+   "title": "Jeffrey Epstein",
+   "url": "https://sl.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
    "characters": 16318,
@@ -547,29 +576,18 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 1996,
+   "readers": 1310,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://no.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 16230,
-   "citations": 32,
-   "lang": "sl",
-   "language": "Slovenian",
-   "protection": null,
-   "readers": 277,
-   "revid": null,
-   "title": "Jeffrey Epstein",
-   "url": "https://sl.wikipedia.org/wiki/Jeffrey_Epstein"
-  },
-  {
-   "characters": 15366,
+   "characters": 15011,
    "citations": 23,
    "lang": "gl",
    "language": "Galician",
    "protection": null,
-   "readers": 57,
+   "readers": 72,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://gl.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -580,7 +598,7 @@
    "lang": "is",
    "language": "Icelandic",
    "protection": null,
-   "readers": 70,
+   "readers": 57,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://is.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -591,27 +609,18 @@
    "lang": "kk",
    "language": "Kazakh",
    "protection": null,
-   "readers": 51,
+   "readers": 58,
    "revid": null,
    "title": "Джеффри Эпштейн",
    "url": "https://kk.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D1%84%D1%84%D1%80%D0%B8_%D0%AD%D0%BF%D1%88%D1%82%D0%B5%D0%B9%D0%BD"
   },
   {
-   "characters": 13596,
+   "characters": 14079,
    "citations": 24,
    "lang": "sv",
    "language": "Swedish",
-   "protection": {
-    "edit": {
-     "expiry": "2026-11-23T08:21:30Z",
-     "level": "autoconfirmed"
-    },
-    "move": {
-     "expiry": "2026-11-23T08:21:30Z",
-     "level": "autoconfirmed"
-    }
-   },
-   "readers": 3254,
+   "protection": null,
+   "readers": 7135,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://sv.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -622,7 +631,7 @@
    "lang": "ms",
    "language": "Malay",
    "protection": null,
-   "readers": 160,
+   "readers": 202,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://ms.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -633,18 +642,18 @@
    "lang": "el",
    "language": "Greek",
    "protection": null,
-   "readers": 1894,
+   "readers": 2228,
    "revid": null,
    "title": "Τζέφρι Έπστιν",
    "url": "https://el.wikipedia.org/wiki/%CE%A4%CE%B6%CE%AD%CF%86%CF%81%CE%B9_%CE%88%CF%80%CF%83%CF%84%CE%B9%CE%BD"
   },
   {
-   "characters": 12745,
+   "characters": 12749,
    "citations": 25,
    "lang": "af",
    "language": "Afrikaans",
    "protection": null,
-   "readers": 68,
+   "readers": 63,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://af.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -655,7 +664,7 @@
    "lang": "eo",
    "language": "Esperanto",
    "protection": null,
-   "readers": 18,
+   "readers": 20,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://eo.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -666,18 +675,18 @@
    "lang": "zh-yue",
    "language": "zh-yue",
    "protection": null,
-   "readers": 33,
+   "readers": 30,
    "revid": null,
    "title": "謝菲鴨士田",
    "url": "https://zh-yue.wikipedia.org/wiki/%E8%AC%9D%E8%8F%B2%E9%B4%A8%E5%A3%AB%E7%94%B0"
   },
   {
-   "characters": 10849,
+   "characters": 10936,
    "citations": 30,
    "lang": "ka",
    "language": "Georgian",
    "protection": null,
-   "readers": 175,
+   "readers": 212,
    "revid": null,
    "title": "ჯეფრი ეპსტეინი",
    "url": "https://ka.wikipedia.org/wiki/%E1%83%AF%E1%83%94%E1%83%A4%E1%83%A0%E1%83%98_%E1%83%94%E1%83%9E%E1%83%A1%E1%83%A2%E1%83%94%E1%83%98%E1%83%9C%E1%83%98"
@@ -688,7 +697,7 @@
    "lang": "arz",
    "language": "arz",
    "protection": null,
-   "readers": 90,
+   "readers": 49,
    "revid": null,
    "title": "چيفرى ايپستين",
    "url": "https://arz.wikipedia.org/wiki/%DA%86%D9%8A%D9%81%D8%B1%D9%89_%D8%A7%D9%8A%D9%BE%D8%B3%D8%AA%D9%8A%D9%86"
@@ -699,7 +708,7 @@
    "lang": "sk",
    "language": "Slovak",
    "protection": null,
-   "readers": 865,
+   "readers": 1046,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://sk.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -710,7 +719,7 @@
    "lang": "iba",
    "language": "iba",
    "protection": null,
-   "readers": 7,
+   "readers": 14,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://iba.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -721,7 +730,7 @@
    "lang": "cy",
    "language": "Welsh",
    "protection": null,
-   "readers": 8,
+   "readers": 5,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://cy.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -732,7 +741,7 @@
    "lang": "ban",
    "language": "ban",
    "protection": null,
-   "readers": 41,
+   "readers": 21,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://ban.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -743,7 +752,7 @@
    "lang": "pa",
    "language": "Punjabi",
    "protection": null,
-   "readers": 16,
+   "readers": 4,
    "revid": null,
    "title": "ਜੈੱਫ਼੍ਰੀ ਐਪਸਟੀਨ",
    "url": "https://pa.wikipedia.org/wiki/%E0%A8%9C%E0%A9%88%E0%A9%B1%E0%A8%AB%E0%A8%BC%E0%A9%8D%E0%A8%B0%E0%A9%80_%E0%A8%90%E0%A8%AA%E0%A8%B8%E0%A8%9F%E0%A9%80%E0%A8%A8"
@@ -754,7 +763,7 @@
    "lang": "mk",
    "language": "Macedonian",
    "protection": null,
-   "readers": 30,
+   "readers": 26,
    "revid": null,
    "title": "Џефри Епстин",
    "url": "https://mk.wikipedia.org/wiki/%D0%8F%D0%B5%D1%84%D1%80%D0%B8_%D0%95%D0%BF%D1%81%D1%82%D0%B8%D0%BD"
@@ -765,7 +774,7 @@
    "lang": "ur",
    "language": "Urdu",
    "protection": null,
-   "readers": 72,
+   "readers": 81,
    "revid": null,
    "title": "جیفری ایپسٹین",
    "url": "https://ur.wikipedia.org/wiki/%D8%AC%DB%8C%D9%81%D8%B1%DB%8C_%D8%A7%DB%8C%D9%BE%D8%B3%D9%B9%DB%8C%D9%86"
@@ -776,7 +785,7 @@
    "lang": "bcl",
    "language": "bik",
    "protection": null,
-   "readers": 18,
+   "readers": 11,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://bcl.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -787,7 +796,7 @@
    "lang": "uz",
    "language": "Uzbek",
    "protection": null,
-   "readers": 125,
+   "readers": 275,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://uz.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -798,7 +807,7 @@
    "lang": "mn",
    "language": "Mongolian",
    "protection": null,
-   "readers": 294,
+   "readers": 60,
    "revid": null,
    "title": "Жеффри Эпштейн",
    "url": "https://mn.wikipedia.org/wiki/%D0%96%D0%B5%D1%84%D1%84%D1%80%D0%B8_%D0%AD%D0%BF%D1%88%D1%82%D0%B5%D0%B9%D0%BD"
@@ -809,7 +818,7 @@
    "lang": "ml",
    "language": "Malayalam",
    "protection": null,
-   "readers": 284,
+   "readers": 160,
    "revid": null,
    "title": "ജെഫ്രി എപ്സ്റ്റീൻ",
    "url": "https://ml.wikipedia.org/wiki/%E0%B4%9C%E0%B5%86%E0%B4%AB%E0%B5%8D%E0%B4%B0%E0%B4%BF_%E0%B4%8E%E0%B4%AA%E0%B5%8D%E0%B4%B8%E0%B5%8D%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%80%E0%B5%BB"
@@ -820,7 +829,7 @@
    "lang": "ps",
    "language": "Pashto",
    "protection": null,
-   "readers": 13,
+   "readers": 7,
    "revid": null,
    "title": "جېفري اېپسټين",
    "url": "https://ps.wikipedia.org/wiki/%D8%AC%DB%90%D9%81%D8%B1%D9%8A_%D8%A7%DB%90%D9%BE%D8%B3%D9%BC%D9%8A%D9%86"
@@ -831,7 +840,7 @@
    "lang": "lt",
    "language": "Lithuanian",
    "protection": null,
-   "readers": 371,
+   "readers": 320,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://lt.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -842,18 +851,27 @@
    "lang": "sco",
    "language": "sco",
    "protection": null,
-   "readers": 177,
+   "readers": 96,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://sco.wikipedia.org/wiki/Jeffrey_Epstein"
   },
   {
-   "characters": 5759,
+   "characters": 5775,
    "citations": 4,
    "lang": "eu",
    "language": "Basque",
-   "protection": null,
-   "readers": 65,
+   "protection": {
+    "edit": {
+     "expiry": "2027-11-20T09:59:59Z",
+     "level": "autoconfirmed"
+    },
+    "move": {
+     "expiry": "2027-11-20T09:59:59Z",
+     "level": "autoconfirmed"
+    }
+   },
+   "readers": 58,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://eu.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -864,7 +882,7 @@
    "lang": "sq",
    "language": "Albanian",
    "protection": null,
-   "readers": 36,
+   "readers": 28,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://sq.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -875,7 +893,7 @@
    "lang": "nn",
    "language": "Norwegian Nynorsk",
    "protection": null,
-   "readers": 56,
+   "readers": 36,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://nn.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -886,7 +904,7 @@
    "lang": "br",
    "language": "Breton",
    "protection": null,
-   "readers": 18,
+   "readers": 36,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://br.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -897,7 +915,7 @@
    "lang": "az",
    "language": "Azerbaijani",
    "protection": null,
-   "readers": 143,
+   "readers": 159,
    "revid": null,
    "title": "Cefri Epşteyn",
    "url": "https://az.wikipedia.org/wiki/Cefri_Ep%C5%9Fteyn"
@@ -908,7 +926,7 @@
    "lang": "hi",
    "language": "Hindi",
    "protection": null,
-   "readers": 488,
+   "readers": 95,
    "revid": null,
    "title": "जेफ़री एपस्टीन",
    "url": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%87%E0%A4%AB%E0%A4%BC%E0%A4%B0%E0%A5%80_%E0%A4%8F%E0%A4%AA%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%A8"
@@ -919,7 +937,7 @@
    "lang": "sh",
    "language": "Serbian (Latin)",
    "protection": null,
-   "readers": 75,
+   "readers": 80,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://sh.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -930,7 +948,7 @@
    "lang": "io",
    "language": "io",
    "protection": null,
-   "readers": 44,
+   "readers": 9,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://io.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -941,7 +959,7 @@
    "lang": "azb",
    "language": "South Azerbaijani",
    "protection": null,
-   "readers": 33,
+   "readers": 12,
    "revid": null,
    "title": "جفری اپستین",
    "url": "https://azb.wikipedia.org/wiki/%D8%AC%D9%81%D8%B1%DB%8C_%D8%A7%D9%BE%D8%B3%D8%AA%DB%8C%D9%86"
@@ -952,18 +970,18 @@
    "lang": "ks",
    "language": "ks",
    "protection": null,
-   "readers": 18,
+   "readers": 3,
    "revid": null,
    "title": "جیٚفری ایپسٹیٖن",
    "url": "https://ks.wikipedia.org/wiki/%D8%AC%DB%8C%D9%9A%D9%81%D8%B1%DB%8C_%D8%A7%DB%8C%D9%BE%D8%B3%D9%B9%DB%8C%D9%96%D9%86"
   },
   {
-   "characters": 1779,
+   "characters": 1847,
    "citations": 1,
    "lang": "be",
    "language": "Belarusian",
    "protection": null,
-   "readers": 20,
+   "readers": 5,
    "revid": null,
    "title": "Джэфры Эпштэйн",
    "url": "https://be.wikipedia.org/wiki/%D0%94%D0%B6%D1%8D%D1%84%D1%80%D1%8B_%D0%AD%D0%BF%D1%88%D1%82%D1%8D%D0%B9%D0%BD"
@@ -974,7 +992,7 @@
    "lang": "be-tarask",
    "language": "Belarusian (TARASK)",
    "protection": null,
-   "readers": 31,
+   "readers": 14,
    "revid": null,
    "title": "Джэфры Эпстайн",
    "url": "https://be-tarask.wikipedia.org/wiki/%D0%94%D0%B6%D1%8D%D1%84%D1%80%D1%8B_%D0%AD%D0%BF%D1%81%D1%82%D0%B0%D0%B9%D0%BD"
@@ -985,7 +1003,7 @@
    "lang": "olo",
    "language": "Livvi-Karelian",
    "protection": null,
-   "readers": 17,
+   "readers": 6,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://olo.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -996,7 +1014,7 @@
    "lang": "tok",
    "language": "tok",
    "protection": null,
-   "readers": 26,
+   "readers": 10,
    "revid": null,
    "title": "jan Sepi Esin",
    "url": "https://tok.wikipedia.org/wiki/jan_Sepi_Esin"
@@ -1007,7 +1025,7 @@
    "lang": "ha",
    "language": "Hausa",
    "protection": null,
-   "readers": 13,
+   "readers": 2,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://ha.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -1018,7 +1036,7 @@
    "lang": "oc",
    "language": "Occitan",
    "protection": null,
-   "readers": 6,
+   "readers": 23,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://oc.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -1029,7 +1047,7 @@
    "lang": "qu",
    "language": "Quechua",
    "protection": null,
-   "readers": 10,
+   "readers": 6,
    "revid": null,
    "title": "Jeffrey Epstein",
    "url": "https://qu.wikipedia.org/wiki/Jeffrey_Epstein"
@@ -1051,7 +1069,7 @@
    "lang": "wuu",
    "language": "wuu",
    "protection": null,
-   "readers": 228,
+   "readers": 258,
    "revid": null,
    "title": "杰弗里·爱泼斯坦",
    "url": "https://wuu.wikipedia.org/wiki/%E6%9D%B0%E5%BC%97%E9%87%8C%C2%B7%E7%88%B1%E6%B3%BC%E6%96%AF%E5%9D%A6"
