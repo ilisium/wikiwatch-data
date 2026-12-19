@@ -47,7 +47,7 @@
    "url": "https://en.wikipedia.org/wiki/Wikipedia"
   },
   {
-   "characters": 334118,
+   "characters": 334586,
    "citations": 620,
    "lang": "so",
    "language": "Somali",
@@ -61,7 +61,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 138,
+   "readers": 119,
    "revid": null,
    "title": "Wikibidhiya",
    "url": "https://so.wikipedia.org/wiki/Wikibidhiya"
@@ -298,7 +298,7 @@
    "url": "https://dag.wikipedia.org/wiki/Wikipidia"
   },
   {
-   "characters": 113155,
+   "characters": 113930,
    "citations": 191,
    "lang": "sd",
    "language": "Sindhi",
@@ -312,7 +312,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 269,
+   "readers": 100,
    "revid": null,
    "title": "وڪيپيڊيا",
    "url": "https://sd.wikipedia.org/wiki/%D9%88%DA%AA%D9%8A%D9%BE%D9%8A%DA%8A%D9%8A%D8%A7"
@@ -1163,7 +1163,7 @@
    "lang": "ceb",
    "language": "Cebuano",
    "protection": null,
-   "readers": 490,
+   "readers": 221,
    "revid": null,
    "title": "Wikipedya",
    "url": "https://ceb.wikipedia.org/wiki/Wikipedya"
@@ -1194,7 +1194,7 @@
    "lang": "dtp",
    "language": "dtp",
    "protection": null,
-   "readers": 130,
+   "readers": 47,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://dtp.wikipedia.org/wiki/Wikipedia"
@@ -1214,7 +1214,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 239,
+   "readers": 161,
    "revid": null,
    "title": "Wikipedija",
    "url": "https://sh.wikipedia.org/wiki/Wikipedija"
@@ -1225,7 +1225,7 @@
    "lang": "lv",
    "language": "Latvian",
    "protection": null,
-   "readers": 993,
+   "readers": 1241,
    "revid": null,
    "title": "Vikipēdija",
    "url": "https://lv.wikipedia.org/wiki/Vikip%C4%93dija"
@@ -1245,7 +1245,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 551,
+   "readers": 254,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://tl.wikipedia.org/wiki/Wikipedia"
@@ -1265,7 +1265,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 1345,
+   "readers": 427,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://af.wikipedia.org/wiki/Wikipedia"
@@ -1276,7 +1276,7 @@
    "lang": "am",
    "language": "Amharic",
    "protection": null,
-   "readers": 437,
+   "readers": 251,
    "revid": null,
    "title": "ውክፔዲያ",
    "url": "https://am.wikipedia.org/wiki/%E1%8B%8D%E1%8A%AD%E1%8D%94%E1%8B%B2%E1%8B%AB"
@@ -1296,7 +1296,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 710,
+   "readers": 151,
    "revid": null,
    "title": "ވީކިޕީޑިއާ",
    "url": "https://dv.wikipedia.org/wiki/%DE%88%DE%A9%DE%86%DE%A8%DE%95%DE%A9%DE%91%DE%A8%DE%87%DE%A7"
@@ -1307,7 +1307,7 @@
    "lang": "bg",
    "language": "Bulgarian",
    "protection": null,
-   "readers": 1335,
+   "readers": 944,
    "revid": null,
    "title": "Уикипедия",
    "url": "https://bg.wikipedia.org/wiki/%D0%A3%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
@@ -1318,7 +1318,7 @@
    "lang": "km",
    "language": "Khmer",
    "protection": null,
-   "readers": 403,
+   "readers": 288,
    "revid": null,
    "title": "វិគីភីឌា",
    "url": "https://km.wikipedia.org/wiki/%E1%9E%9C%E1%9E%B7%E1%9E%82%E1%9E%B8%E1%9E%97%E1%9E%B8%E1%9E%8C%E1%9E%B6"
@@ -1329,7 +1329,7 @@
    "lang": "lo",
    "language": "Lao",
    "protection": null,
-   "readers": 286,
+   "readers": 157,
    "revid": null,
    "title": "ວິກິພີເດຍ",
    "url": "https://lo.wikipedia.org/wiki/%E0%BA%A7%E0%BA%B4%E0%BA%81%E0%BA%B4%E0%BA%9E%E0%BA%B5%E0%BB%80%E0%BA%94%E0%BA%8D"
@@ -1369,7 +1369,7 @@
      "level": "sysop"
     }
    },
-   "readers": 703,
+   "readers": 175,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://bs.wikipedia.org/wiki/Wikipedia"
@@ -1389,7 +1389,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 878,
+   "readers": 587,
    "revid": null,
    "title": "Wikipedija",
    "url": "https://hr.wikipedia.org/wiki/Wikipedija"
@@ -1409,7 +1409,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 255,
+   "readers": 121,
    "revid": null,
    "title": "විකිපීඩියා",
    "url": "https://si.wikipedia.org/wiki/%E0%B7%80%E0%B7%92%E0%B6%9A%E0%B7%92%E0%B6%B4%E0%B7%93%E0%B6%A9%E0%B7%92%E0%B6%BA%E0%B7%8F"
@@ -1420,7 +1420,7 @@
    "lang": "shn",
    "language": "shn",
    "protection": null,
-   "readers": 384,
+   "readers": 106,
    "revid": null,
    "title": "ဝီႇၶီႇၽီးတီးယႃး",
    "url": "https://shn.wikipedia.org/wiki/%E1%80%9D%E1%80%AE%E1%82%87%E1%81%B6%E1%80%AE%E1%82%87%E1%81%BD%E1%80%AE%E1%80%B8%E1%80%90%E1%80%AE%E1%80%B8%E1%80%9A%E1%82%83%E1%80%B8"
@@ -1431,7 +1431,7 @@
    "lang": "hyw",
    "language": "Western Armenian",
    "protection": null,
-   "readers": 209,
+   "readers": 87,
    "revid": null,
    "title": "Ուիքիփետիա",
    "url": "https://hyw.wikipedia.org/wiki/%D5%88%D6%82%D5%AB%D6%84%D5%AB%D6%83%D5%A5%D5%BF%D5%AB%D5%A1"
@@ -1442,7 +1442,7 @@
    "lang": "dty",
    "language": "dty",
    "protection": null,
-   "readers": 203,
+   "readers": 75,
    "revid": null,
    "title": "विकिपिडिया",
    "url": "https://dty.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BF%E0%A4%AA%E0%A4%BF%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE"
@@ -1453,7 +1453,7 @@
    "lang": "ary",
    "language": "ary",
    "protection": null,
-   "readers": 294,
+   "readers": 162,
    "revid": null,
    "title": "ويكيپيديا",
    "url": "https://ary.wikipedia.org/wiki/%D9%88%D9%8A%D9%83%D9%8A%D9%BE%D9%8A%D8%AF%D9%8A%D8%A7"
@@ -1464,7 +1464,7 @@
    "lang": "azb",
    "language": "South Azerbaijani",
    "protection": null,
-   "readers": 346,
+   "readers": 166,
    "revid": null,
    "title": "ویکی‌پدیا",
    "url": "https://azb.wikipedia.org/wiki/%D9%88%DB%8C%DA%A9%DB%8C%E2%80%8C%D9%BE%D8%AF%DB%8C%D8%A7"
@@ -1475,7 +1475,7 @@
    "lang": "cv",
    "language": "cv",
    "protection": null,
-   "readers": 245,
+   "readers": 39,
    "revid": null,
    "title": "Википеди",
    "url": "https://cv.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8"
@@ -1486,7 +1486,7 @@
    "lang": "tum",
    "language": "tum",
    "protection": null,
-   "readers": 238,
+   "readers": 78,
    "revid": null,
    "title": "Wikipediya",
    "url": "https://tum.wikipedia.org/wiki/Wikipediya"
@@ -1497,7 +1497,7 @@
    "lang": "sa",
    "language": "Sanskrit",
    "protection": null,
-   "readers": 95,
+   "readers": 40,
    "revid": null,
    "title": "विकिपीडिया",
    "url": "https://sa.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BF%E0%A4%AA%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE"
@@ -1508,7 +1508,7 @@
    "lang": "az",
    "language": "Azerbaijani",
    "protection": null,
-   "readers": 970,
+   "readers": 1074,
    "revid": null,
    "title": "Vikipediya",
    "url": "https://az.wikipedia.org/wiki/Vikipediya"
@@ -1519,7 +1519,7 @@
    "lang": "cy",
    "language": "Welsh",
    "protection": null,
-   "readers": 152,
+   "readers": 86,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://cy.wikipedia.org/wiki/Wikipedia"
@@ -1530,7 +1530,7 @@
    "lang": "als",
    "language": "Albanian",
    "protection": null,
-   "readers": 315,
+   "readers": 191,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://als.wikipedia.org/wiki/Wikipedia"
@@ -1541,7 +1541,7 @@
    "lang": "bxr",
    "language": "bua",
    "protection": null,
-   "readers": 207,
+   "readers": 56,
    "revid": null,
    "title": "Википеэди",
    "url": "https://bxr.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D1%8D%D0%B4%D0%B8"
@@ -1552,7 +1552,7 @@
    "lang": "new",
    "language": "new",
    "protection": null,
-   "readers": 276,
+   "readers": 74,
    "revid": null,
    "title": "विकिपिडिया",
    "url": "https://new.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BF%E0%A4%AA%E0%A4%BF%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE"
@@ -1572,7 +1572,7 @@
      "level": "extendedconfirmed"
     }
    },
-   "readers": 1117,
+   "readers": 894,
    "revid": null,
    "title": "Βικιπαίδεια",
    "url": "https://el.wikipedia.org/wiki/%CE%92%CE%B9%CE%BA%CE%B9%CF%80%CE%B1%CE%AF%CE%B4%CE%B5%CE%B9%CE%B1"
@@ -1592,7 +1592,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 388,
+   "readers": 226,
    "revid": null,
    "title": "Википедия",
    "url": "https://ba.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
@@ -1603,7 +1603,7 @@
    "lang": "bjn",
    "language": "bjn",
    "protection": null,
-   "readers": 161,
+   "readers": 60,
    "revid": null,
    "title": "Wikipidia",
    "url": "https://bjn.wikipedia.org/wiki/Wikipidia"
@@ -1614,7 +1614,7 @@
    "lang": "haw",
    "language": "Hawaiian",
    "protection": null,
-   "readers": 181,
+   "readers": 115,
    "revid": null,
    "title": "Wikipikia",
    "url": "https://haw.wikipedia.org/wiki/Wikipikia"
@@ -1625,18 +1625,18 @@
    "lang": "min",
    "language": "min",
    "protection": null,
-   "readers": 123,
+   "readers": 347,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://min.wikipedia.org/wiki/Wikipedia"
   },
   {
-   "characters": 9171,
+   "characters": 9169,
    "citations": 12,
    "lang": "jv",
    "language": "Javanese",
    "protection": null,
-   "readers": 198,
+   "readers": 95,
    "revid": null,
    "title": "Wikipédia",
    "url": "https://jv.wikipedia.org/wiki/Wikip%C3%A9dia"
@@ -1647,7 +1647,7 @@
    "lang": "wa",
    "language": "Walloon",
    "protection": null,
-   "readers": 165,
+   "readers": 68,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://wa.wikipedia.org/wiki/Wikipedia"
@@ -1658,7 +1658,7 @@
    "lang": "xh",
    "language": "Xhosa",
    "protection": null,
-   "readers": 153,
+   "readers": 44,
    "revid": null,
    "title": "Iwikipedia",
    "url": "https://xh.wikipedia.org/wiki/Iwikipedia"
@@ -1669,7 +1669,7 @@
    "lang": "yi",
    "language": "Yiddish",
    "protection": null,
-   "readers": 241,
+   "readers": 89,
    "revid": null,
    "title": "וויקיפעדיע",
    "url": "https://yi.wikipedia.org/wiki/%D7%95%D7%95%D7%99%D7%A7%D7%99%D7%A4%D7%A2%D7%93%D7%99%D7%A2"
@@ -1680,7 +1680,7 @@
    "lang": "pnt",
    "language": "pnt",
    "protection": null,
-   "readers": 180,
+   "readers": 92,
    "revid": null,
    "title": "Βικιπαίδεια",
    "url": "https://pnt.wikipedia.org/wiki/%CE%92%CE%B9%CE%BA%CE%B9%CF%80%CE%B1%CE%AF%CE%B4%CE%B5%CE%B9%CE%B1"
@@ -1691,7 +1691,7 @@
    "lang": "tly",
    "language": "tly",
    "protection": null,
-   "readers": 249,
+   "readers": 74,
    "revid": null,
    "title": "Vikipedija",
    "url": "https://tly.wikipedia.org/wiki/Vikipedija"
@@ -1702,7 +1702,7 @@
    "lang": "lb",
    "language": "Luxembourgish",
    "protection": null,
-   "readers": 127,
+   "readers": 49,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://lb.wikipedia.org/wiki/Wikipedia"
@@ -1713,7 +1713,7 @@
    "lang": "mn",
    "language": "Mongolian",
    "protection": null,
-   "readers": 509,
+   "readers": 279,
    "revid": null,
    "title": "Википедиа",
    "url": "https://mn.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D0%B0"
@@ -1724,10 +1724,21 @@
    "lang": "nqo",
    "language": "nqo",
    "protection": null,
-   "readers": 154,
+   "readers": 43,
    "revid": null,
    "title": "ߥߞߌߔߋߘߌߦߊ",
    "url": "https://nqo.wikipedia.org/wiki/%DF%A5%DF%9E%DF%8C%DF%94%DF%8B%DF%98%DF%8C%DF%A6%DF%8A"
+  },
+  {
+   "characters": 7595,
+   "citations": 9,
+   "lang": "sq",
+   "language": "Albanian",
+   "protection": null,
+   "readers": 235,
+   "revid": null,
+   "title": "Wikipedia",
+   "url": "https://sq.wikipedia.org/wiki/Wikipedia"
   },
   {
    "characters": 7583,
@@ -1735,21 +1746,10 @@
    "lang": "mai",
    "language": "Maithili",
    "protection": null,
-   "readers": 219,
+   "readers": 79,
    "revid": null,
    "title": "विकिपिडिया",
    "url": "https://mai.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BF%E0%A4%AA%E0%A4%BF%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE"
-  },
-  {
-   "characters": 7583,
-   "citations": 9,
-   "lang": "sq",
-   "language": "Albanian",
-   "protection": null,
-   "readers": 332,
-   "revid": null,
-   "title": "Wikipedia",
-   "url": "https://sq.wikipedia.org/wiki/Wikipedia"
   },
   {
    "characters": 7581,
@@ -1757,7 +1757,7 @@
    "lang": "syl",
    "language": "Sylheti",
    "protection": null,
-   "readers": 149,
+   "readers": 51,
    "revid": null,
    "title": "ꠃꠁꠇꠤꠙꠤꠒꠤꠀ",
    "url": "https://syl.wikipedia.org/wiki/%EA%A0%83%EA%A0%81%EA%A0%87%EA%A0%A4%EA%A0%99%EA%A0%A4%EA%A0%92%EA%A0%A4%EA%A0%80"
@@ -1768,7 +1768,7 @@
    "lang": "mr",
    "language": "Marathi",
    "protection": null,
-   "readers": 379,
+   "readers": 225,
    "revid": null,
    "title": "विकिपीडिया",
    "url": "https://mr.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BF%E0%A4%AA%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE"
@@ -1779,7 +1779,7 @@
    "lang": "map-bms",
    "language": "map-bms",
    "protection": null,
-   "readers": 225,
+   "readers": 78,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://map-bms.wikipedia.org/wiki/Wikipedia"
@@ -1790,7 +1790,7 @@
    "lang": "kn",
    "language": "Kannada",
    "protection": null,
-   "readers": 277,
+   "readers": 149,
    "revid": null,
    "title": "ವಿಕಿಪೀಡಿಯ",
    "url": "https://kn.wikipedia.org/wiki/%E0%B2%B5%E0%B2%BF%E0%B2%95%E0%B2%BF%E0%B2%AA%E0%B3%80%E0%B2%A1%E0%B2%BF%E0%B2%AF"
@@ -1801,7 +1801,7 @@
    "lang": "tg",
    "language": "Tajik",
    "protection": null,
-   "readers": 225,
+   "readers": 88,
    "revid": null,
    "title": "Википедия",
    "url": "https://tg.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
@@ -1812,7 +1812,7 @@
    "lang": "sah",
    "language": "sah",
    "protection": null,
-   "readers": 127,
+   "readers": 48,
    "revid": null,
    "title": "Бикипиэдьийэ",
    "url": "https://sah.wikipedia.org/wiki/%D0%91%D0%B8%D0%BA%D0%B8%D0%BF%D0%B8%D1%8D%D0%B4%D1%8C%D0%B8%D0%B9%D1%8D"
@@ -1823,10 +1823,21 @@
    "lang": "is",
    "language": "Icelandic",
    "protection": null,
-   "readers": 236,
+   "readers": 106,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://is.wikipedia.org/wiki/Wikipedia"
+  },
+  {
+   "characters": 6997,
+   "citations": 17,
+   "lang": "mni",
+   "language": "Manipuri",
+   "protection": null,
+   "readers": 89,
+   "revid": null,
+   "title": "ꯋꯤꯀꯤꯄꯦꯗꯤꯌꯥ",
+   "url": "https://mni.wikipedia.org/wiki/%EA%AF%8B%EA%AF%A4%EA%AF%80%EA%AF%A4%EA%AF%84%EA%AF%A6%EA%AF%97%EA%AF%A4%EA%AF%8C%EA%AF%A5"
   },
   {
    "characters": 6934,
@@ -1834,7 +1845,7 @@
    "lang": "shi",
    "language": "shi",
    "protection": null,
-   "readers": 83,
+   "readers": 54,
    "revid": null,
    "title": "Wikipidya",
    "url": "https://shi.wikipedia.org/wiki/Wikipidya"
@@ -1845,21 +1856,10 @@
    "lang": "tpi",
    "language": "tpi",
    "protection": null,
-   "readers": 214,
+   "readers": 85,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://tpi.wikipedia.org/wiki/Wikipedia"
-  },
-  {
-   "characters": 6804,
-   "citations": 17,
-   "lang": "mni",
-   "language": "Manipuri",
-   "protection": null,
-   "readers": 159,
-   "revid": null,
-   "title": "ꯋꯤꯀꯤꯄꯦꯗꯤꯌꯥ",
-   "url": "https://mni.wikipedia.org/wiki/%EA%AF%8B%EA%AF%A4%EA%AF%80%EA%AF%A4%EA%AF%84%EA%AF%A6%EA%AF%97%EA%AF%A4%EA%AF%8C%EA%AF%A5"
   },
   {
    "characters": 6654,
@@ -1867,7 +1867,7 @@
    "lang": "ga",
    "language": "Irish",
    "protection": null,
-   "readers": 156,
+   "readers": 75,
    "revid": null,
    "title": "An Vicipéid",
    "url": "https://ga.wikipedia.org/wiki/An_Vicip%C3%A9id"
@@ -1878,18 +1878,18 @@
    "lang": "blk",
    "language": "Pa'O",
    "protection": null,
-   "readers": 214,
+   "readers": 100,
    "revid": null,
    "title": "ဝီခီပီးဒီးယား",
    "url": "https://blk.wikipedia.org/wiki/%E1%80%9D%E1%80%AE%E1%80%81%E1%80%AE%E1%80%95%E1%80%AE%E1%80%B8%E1%80%92%E1%80%AE%E1%80%B8%E1%80%9A%E1%80%AC%E1%80%B8"
   },
   {
-   "characters": 6444,
+   "characters": 6447,
    "citations": 3,
    "lang": "be-tarask",
    "language": "Belarusian (TARASK)",
    "protection": null,
-   "readers": 346,
+   "readers": 116,
    "revid": null,
    "title": "Вікіпэдыя",
    "url": "https://be-tarask.wikipedia.org/wiki/%D0%92%D1%96%D0%BA%D1%96%D0%BF%D1%8D%D0%B4%D1%8B%D1%8F"
@@ -1900,7 +1900,7 @@
    "lang": "ka",
    "language": "Georgian",
    "protection": null,
-   "readers": 936,
+   "readers": 1021,
    "revid": null,
    "title": "ვიკიპედია",
    "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%98%E1%83%99%E1%83%98%E1%83%9E%E1%83%94%E1%83%93%E1%83%98%E1%83%90"
@@ -1911,7 +1911,7 @@
    "lang": "sm",
    "language": "Samoan",
    "protection": null,
-   "readers": 156,
+   "readers": 65,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://sm.wikipedia.org/wiki/Wikipedia"
@@ -1922,7 +1922,7 @@
    "lang": "io",
    "language": "io",
    "protection": null,
-   "readers": 218,
+   "readers": 86,
    "revid": null,
    "title": "Wikipedio",
    "url": "https://io.wikipedia.org/wiki/Wikipedio"
@@ -1933,7 +1933,7 @@
    "lang": "mrj",
    "language": "mrj",
    "protection": null,
-   "readers": 141,
+   "readers": 122,
    "revid": null,
    "title": "Википеди",
    "url": "https://mrj.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8"
@@ -1953,7 +1953,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 518,
+   "readers": 538,
    "revid": null,
    "title": "維基大典",
    "url": "https://zh-classical.wikipedia.org/wiki/%E7%B6%AD%E5%9F%BA%E5%A4%A7%E5%85%B8"
@@ -1964,7 +1964,7 @@
    "lang": "bug",
    "language": "bug",
    "protection": null,
-   "readers": 246,
+   "readers": 101,
    "revid": null,
    "title": "ᨓᨗᨀᨗᨄᨙᨉᨗᨐ",
    "url": "https://bug.wikipedia.org/wiki/%E1%A8%93%E1%A8%97%E1%A8%80%E1%A8%97%E1%A8%84%E1%A8%99%E1%A8%89%E1%A8%97%E1%A8%90"
@@ -1975,7 +1975,7 @@
    "lang": "gor",
    "language": "gor",
    "protection": null,
-   "readers": 163,
+   "readers": 112,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://gor.wikipedia.org/wiki/Wikipedia"
@@ -1995,7 +1995,7 @@
      "level": "sysop"
     }
    },
-   "readers": 426,
+   "readers": 369,
    "revid": null,
    "title": "ဝီကီပီးဒီးယား",
    "url": "https://my.wikipedia.org/wiki/%E1%80%9D%E1%80%AE%E1%80%80%E1%80%AE%E1%80%95%E1%80%AE%E1%80%B8%E1%80%92%E1%80%AE%E1%80%B8%E1%80%9A%E1%80%AC%E1%80%B8"
@@ -2006,7 +2006,7 @@
    "lang": "rue",
    "language": "rue",
    "protection": null,
-   "readers": 174,
+   "readers": 95,
    "revid": null,
    "title": "Вікіпедія",
    "url": "https://rue.wikipedia.org/wiki/%D0%92%D1%96%D0%BA%D1%96%D0%BF%D0%B5%D0%B4%D1%96%D1%8F"
@@ -2017,7 +2017,7 @@
    "lang": "ts",
    "language": "Tsonga",
    "protection": null,
-   "readers": 190,
+   "readers": 69,
    "revid": null,
    "title": "Wikipediya",
    "url": "https://ts.wikipedia.org/wiki/Wikipediya"
@@ -2028,7 +2028,7 @@
    "lang": "zgh",
    "language": "zgh",
    "protection": null,
-   "readers": 250,
+   "readers": 105,
    "revid": null,
    "title": "ⵡⵉⴽⵉⴱⵉⴷⵢⴰ",
    "url": "https://zgh.wikipedia.org/wiki/%E2%B5%A1%E2%B5%89%E2%B4%BD%E2%B5%89%E2%B4%B1%E2%B5%89%E2%B4%B7%E2%B5%A2%E2%B4%B0"
@@ -2039,21 +2039,10 @@
    "lang": "te",
    "language": "Telugu",
    "protection": null,
-   "readers": 339,
+   "readers": 212,
    "revid": null,
    "title": "వికీపీడియా",
    "url": "https://te.wikipedia.org/wiki/%E0%B0%B5%E0%B0%BF%E0%B0%95%E0%B1%80%E0%B0%AA%E0%B1%80%E0%B0%A1%E0%B0%BF%E0%B0%AF%E0%B0%BE"
-  },
-  {
-   "characters": 5383,
-   "citations": 0,
-   "lang": "qu",
-   "language": "Quechua",
-   "protection": null,
-   "readers": 153,
-   "revid": null,
-   "title": "Wikipidiya",
-   "url": "https://qu.wikipedia.org/wiki/Wikipidiya"
   },
   {
    "characters": 5364,
@@ -2061,10 +2050,21 @@
    "lang": "gn",
    "language": "Guarani",
    "protection": null,
-   "readers": 205,
+   "readers": 87,
    "revid": null,
    "title": "Vikipetã",
    "url": "https://gn.wikipedia.org/wiki/Vikipet%C3%A3"
+  },
+  {
+   "characters": 5351,
+   "citations": 0,
+   "lang": "qu",
+   "language": "Quechua",
+   "protection": null,
+   "readers": 50,
+   "revid": null,
+   "title": "Wikipidiya",
+   "url": "https://qu.wikipedia.org/wiki/Wikipidiya"
   },
   {
    "characters": 5342,
@@ -2072,7 +2072,7 @@
    "lang": "mnw",
    "language": "Mon",
    "protection": null,
-   "readers": 197,
+   "readers": 107,
    "revid": null,
    "title": "ဝဳကဳပဳဒဳယာ",
    "url": "https://mnw.wikipedia.org/wiki/%E1%80%9D%E1%80%B3%E1%80%80%E1%80%B3%E1%80%95%E1%80%B3%E1%80%92%E1%80%B3%E1%80%9A%E1%80%AC"
@@ -2092,7 +2092,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 1310,
+   "readers": 2101,
    "revid": null,
    "title": "Vikipediya",
    "url": "https://uz.wikipedia.org/wiki/Vikipediya"
@@ -2103,7 +2103,7 @@
    "lang": "iba",
    "language": "iba",
    "protection": null,
-   "readers": 125,
+   "readers": 54,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://iba.wikipedia.org/wiki/Wikipedia"
@@ -2114,7 +2114,7 @@
    "lang": "krc",
    "language": "krc",
    "protection": null,
-   "readers": 196,
+   "readers": 71,
    "revid": null,
    "title": "Википедия",
    "url": "https://krc.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
@@ -2125,7 +2125,7 @@
    "lang": "nn",
    "language": "Norwegian Nynorsk",
    "protection": null,
-   "readers": 288,
+   "readers": 119,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://nn.wikipedia.org/wiki/Wikipedia"
@@ -2145,7 +2145,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 303,
+   "readers": 170,
    "revid": null,
    "title": "Уикипедия",
    "url": "https://kk.wikipedia.org/wiki/%D0%A3%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
@@ -2156,7 +2156,7 @@
    "lang": "vec",
    "language": "vec",
    "protection": null,
-   "readers": 191,
+   "readers": 62,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://vec.wikipedia.org/wiki/Wikipedia"
@@ -2167,18 +2167,18 @@
    "lang": "tdd",
    "language": "tdd",
    "protection": null,
-   "readers": 226,
+   "readers": 65,
    "revid": null,
    "title": "ᥝᥤᥱ ᥑᥤᥱ ᥚᥤᥱ ᥖᥤᥱ ᥕᥣᥱ",
    "url": "https://tdd.wikipedia.org/wiki/%E1%A5%9D%E1%A5%A4%E1%A5%B1_%E1%A5%91%E1%A5%A4%E1%A5%B1_%E1%A5%9A%E1%A5%A4%E1%A5%B1_%E1%A5%96%E1%A5%A4%E1%A5%B1_%E1%A5%95%E1%A5%A3%E1%A5%B1"
   },
   {
-   "characters": 4589,
+   "characters": 4592,
    "citations": 0,
    "lang": "xmf",
    "language": "xmf",
    "protection": null,
-   "readers": 204,
+   "readers": 85,
    "revid": null,
    "title": "ვიკიპედია",
    "url": "https://xmf.wikipedia.org/wiki/%E1%83%95%E1%83%98%E1%83%99%E1%83%98%E1%83%9E%E1%83%94%E1%83%93%E1%83%98%E1%83%90"
@@ -2200,7 +2200,7 @@
    "lang": "ltg",
    "language": "ltg",
    "protection": null,
-   "readers": 175,
+   "readers": 35,
    "revid": null,
    "title": "Vikipedeja",
    "url": "https://ltg.wikipedia.org/wiki/Vikipedeja"
@@ -2211,7 +2211,7 @@
    "lang": "tok",
    "language": "tok",
    "protection": null,
-   "readers": 342,
+   "readers": 236,
    "revid": null,
    "title": "lipu Wikipesija",
    "url": "https://tok.wikipedia.org/wiki/lipu_Wikipesija"
@@ -2222,10 +2222,21 @@
    "lang": "ha",
    "language": "Hausa",
    "protection": null,
-   "readers": 143,
+   "readers": 86,
    "revid": null,
    "title": "Wikipidiya",
    "url": "https://ha.wikipedia.org/wiki/Wikipidiya"
+  },
+  {
+   "characters": 4279,
+   "citations": 0,
+   "lang": "crh",
+   "language": "crh",
+   "protection": null,
+   "readers": 66,
+   "revid": null,
+   "title": "Vikipediya",
+   "url": "https://crh.wikipedia.org/wiki/Vikipediya"
   },
   {
    "characters": 4218,
@@ -2233,7 +2244,7 @@
    "lang": "kaa",
    "language": "kaa",
    "protection": null,
-   "readers": 222,
+   "readers": 136,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://kaa.wikipedia.org/wiki/Wikipedia"
@@ -2244,18 +2255,18 @@
    "lang": "ng",
    "language": "ng",
    "protection": null,
-   "readers": 115,
+   "readers": 66,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://ng.wikipedia.org/wiki/Wikipedia"
   },
   {
-   "characters": 4144,
+   "characters": 4147,
    "citations": 3,
    "lang": "mzn",
    "language": "mzn",
    "protection": null,
-   "readers": 192,
+   "readers": 56,
    "revid": null,
    "title": "ویکی‌پدیا",
    "url": "https://mzn.wikipedia.org/wiki/%D9%88%DB%8C%DA%A9%DB%8C%E2%80%8C%D9%BE%D8%AF%DB%8C%D8%A7"
@@ -2266,7 +2277,7 @@
    "lang": "la",
    "language": "Latin",
    "protection": null,
-   "readers": 235,
+   "readers": 145,
    "revid": null,
    "title": "Vicipaedia",
    "url": "https://la.wikipedia.org/wiki/Vicipaedia"
@@ -2277,7 +2288,7 @@
    "lang": "ku",
    "language": "Kurdish",
    "protection": null,
-   "readers": 274,
+   "readers": 127,
    "revid": null,
    "title": "Wîkîpediya",
    "url": "https://ku.wikipedia.org/wiki/W%C3%AEk%C3%AEpediya"
@@ -2288,18 +2299,18 @@
    "lang": "wo",
    "language": "Wolof",
    "protection": null,
-   "readers": 225,
+   "readers": 86,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://wo.wikipedia.org/wiki/Wikipedia"
   },
   {
-   "characters": 4027,
+   "characters": 4030,
    "citations": 6,
    "lang": "bbc",
    "language": "bbc",
    "protection": null,
-   "readers": 170,
+   "readers": 38,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://bbc.wikipedia.org/wiki/Wikipedia"
@@ -2310,7 +2321,7 @@
    "lang": "lbe",
    "language": "lbe",
    "protection": null,
-   "readers": 186,
+   "readers": 71,
    "revid": null,
    "title": "Википедия",
    "url": "https://lbe.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
@@ -2321,18 +2332,18 @@
    "lang": "zh-min-nan",
    "language": "zh-min-nan",
    "protection": null,
-   "readers": 9656,
+   "readers": 2352,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://zh-min-nan.wikipedia.org/wiki/Wikipedia"
   },
   {
-   "characters": 3702,
+   "characters": 3705,
    "citations": 2,
    "lang": "frp",
    "language": "frp",
    "protection": null,
-   "readers": 225,
+   "readers": 76,
    "revid": null,
    "title": "Vouiquipèdia",
    "url": "https://frp.wikipedia.org/wiki/Vouiquip%C3%A8dia"
@@ -2343,7 +2354,7 @@
    "lang": "mk",
    "language": "Macedonian",
    "protection": null,
-   "readers": 222,
+   "readers": 98,
    "revid": null,
    "title": "Википедија",
    "url": "https://mk.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%98%D0%B0"
@@ -2354,7 +2365,7 @@
    "lang": "ext",
    "language": "ext",
    "protection": null,
-   "readers": 139,
+   "readers": 70,
    "revid": null,
    "title": "Güiquipedia",
    "url": "https://ext.wikipedia.org/wiki/G%C3%BCiquipedia"
@@ -2365,7 +2376,7 @@
    "lang": "fj",
    "language": "fj",
    "protection": null,
-   "readers": 188,
+   "readers": 52,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://fj.wikipedia.org/wiki/Wikipedia"
@@ -2376,7 +2387,7 @@
    "lang": "bar",
    "language": "bar",
    "protection": null,
-   "readers": 226,
+   "readers": 109,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://bar.wikipedia.org/wiki/Wikipedia"
@@ -2387,18 +2398,18 @@
    "lang": "rki",
    "language": "rki",
    "protection": null,
-   "readers": 252,
+   "readers": 83,
    "revid": null,
    "title": "ဝီကီးပီးဒီးယား",
    "url": "https://rki.wikipedia.org/wiki/%E1%80%9D%E1%80%AE%E1%80%80%E1%80%AE%E1%80%B8%E1%80%95%E1%80%AE%E1%80%B8%E1%80%92%E1%80%AE%E1%80%B8%E1%80%9A%E1%80%AC%E1%80%B8"
   },
   {
-   "characters": 3431,
+   "characters": 3434,
    "citations": 7,
    "lang": "ban",
    "language": "ban",
    "protection": null,
-   "readers": 208,
+   "readers": 68,
    "revid": null,
    "title": "Wikipédia",
    "url": "https://ban.wikipedia.org/wiki/Wikip%C3%A9dia"
@@ -2418,18 +2429,18 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 68809,
+   "readers": 34383,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://gpe.wikipedia.org/wiki/Wikipedia"
   },
   {
-   "characters": 3419,
+   "characters": 3422,
    "citations": 1,
    "lang": "wuu",
    "language": "wuu",
    "protection": null,
-   "readers": 248,
+   "readers": 134,
    "revid": null,
    "title": "维基百科",
    "url": "https://wuu.wikipedia.org/wiki/%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91"
@@ -2440,7 +2451,7 @@
    "lang": "szl",
    "language": "szl",
    "protection": null,
-   "readers": 319,
+   "readers": 230,
    "revid": null,
    "title": "Wikipedyjo",
    "url": "https://szl.wikipedia.org/wiki/Wikipedyjo"
@@ -2451,7 +2462,7 @@
    "lang": "sat",
    "language": "sat",
    "protection": null,
-   "readers": 170,
+   "readers": 106,
    "revid": null,
    "title": "ᱣᱤᱠᱤᱯᱤᱰᱤᱭᱟ",
    "url": "https://sat.wikipedia.org/wiki/%E1%B1%A3%E1%B1%A4%E1%B1%A0%E1%B1%A4%E1%B1%AF%E1%B1%A4%E1%B1%B0%E1%B1%A4%E1%B1%AD%E1%B1%9F"
@@ -2462,7 +2473,7 @@
    "lang": "pms",
    "language": "pms",
    "protection": null,
-   "readers": 134,
+   "readers": 51,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://pms.wikipedia.org/wiki/Wikipedia"
@@ -2473,7 +2484,7 @@
    "lang": "glk",
    "language": "glk",
    "protection": null,
-   "readers": 103,
+   "readers": 29,
    "revid": null,
    "title": "ويکيپديا",
    "url": "https://glk.wikipedia.org/wiki/%D9%88%D9%8A%DA%A9%D9%8A%D9%BE%D8%AF%D9%8A%D8%A7"
@@ -2484,7 +2495,7 @@
    "lang": "mdf",
    "language": "mdf",
    "protection": null,
-   "readers": 128,
+   "readers": 28,
    "revid": null,
    "title": "Википедиесь",
    "url": "https://mdf.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D0%B5%D1%81%D1%8C"
@@ -2495,7 +2506,7 @@
    "lang": "pap",
    "language": "pap",
    "protection": null,
-   "readers": 129,
+   "readers": 48,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://pap.wikipedia.org/wiki/Wikipedia"
@@ -2515,7 +2526,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 321,
+   "readers": 123,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://sw.wikipedia.org/wiki/Wikipedia"
@@ -2526,7 +2537,7 @@
    "lang": "csb",
    "language": "csb",
    "protection": null,
-   "readers": 194,
+   "readers": 90,
    "revid": null,
    "title": "Wikipediô",
    "url": "https://csb.wikipedia.org/wiki/Wikipedi%C3%B4"
@@ -2537,7 +2548,7 @@
    "lang": "pfl",
    "language": "pfl",
    "protection": null,
-   "readers": 134,
+   "readers": 55,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://pfl.wikipedia.org/wiki/Wikipedia"
@@ -2557,7 +2568,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 184,
+   "readers": 77,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://gv.wikipedia.org/wiki/Wikipedia"
@@ -2568,7 +2579,7 @@
    "lang": "mad",
    "language": "mad",
    "protection": null,
-   "readers": 134,
+   "readers": 53,
    "revid": null,
    "title": "Wikipèḍia",
    "url": "https://mad.wikipedia.org/wiki/Wikip%C3%A8%E1%B8%8Dia"
@@ -2588,7 +2599,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 144,
+   "readers": 36,
    "revid": null,
    "title": "Uicchipèdie",
    "url": "https://roa-tara.wikipedia.org/wiki/Uicchip%C3%A8die"
@@ -2599,7 +2610,7 @@
    "lang": "lad",
    "language": "lad",
    "protection": null,
-   "readers": 234,
+   "readers": 60,
    "revid": null,
    "title": "Vikipedya",
    "url": "https://lad.wikipedia.org/wiki/Vikipedya"
@@ -2610,7 +2621,7 @@
    "lang": "bol",
    "language": "bol",
    "protection": null,
-   "readers": 214,
+   "readers": 79,
    "revid": null,
    "title": "Wikipidiya",
    "url": "https://bol.wikipedia.org/wiki/Wikipidiya"
@@ -2621,7 +2632,7 @@
    "lang": "mwl",
    "language": "mwl",
    "protection": null,
-   "readers": 109,
+   "readers": 53,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://mwl.wikipedia.org/wiki/Wikipedia"
@@ -2632,18 +2643,18 @@
    "lang": "tcy",
    "language": "tcy",
    "protection": null,
-   "readers": 189,
+   "readers": 56,
    "revid": null,
    "title": "ವಿಕಿಪೀಡಿಯ",
    "url": "https://tcy.wikipedia.org/wiki/%E0%B2%B5%E0%B2%BF%E0%B2%95%E0%B2%BF%E0%B2%AA%E0%B3%80%E0%B2%A1%E0%B2%BF%E0%B2%AF"
   },
   {
-   "characters": 2816,
+   "characters": 2819,
    "citations": 3,
    "lang": "mag",
    "language": "mag",
    "protection": null,
-   "readers": 154,
+   "readers": 50,
    "revid": null,
    "title": "विकिपीडिया",
    "url": "https://mag.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BF%E0%A4%AA%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE"
@@ -2663,7 +2674,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 163,
+   "readers": 48,
    "revid": null,
    "title": "Vichipedie",
    "url": "https://fur.wikipedia.org/wiki/Vichipedie"
@@ -2674,7 +2685,7 @@
    "lang": "lg",
    "language": "Ganda",
    "protection": null,
-   "readers": 199,
+   "readers": 88,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://lg.wikipedia.org/wiki/Wikipedia"
@@ -2685,7 +2696,7 @@
    "lang": "pcd",
    "language": "pcd",
    "protection": null,
-   "readers": 103,
+   "readers": 48,
    "revid": null,
    "title": "Wikipédia",
    "url": "https://pcd.wikipedia.org/wiki/Wikip%C3%A9dia"
@@ -2696,7 +2707,7 @@
    "lang": "tk",
    "language": "Turkmen",
    "protection": null,
-   "readers": 219,
+   "readers": 110,
    "revid": null,
    "title": "Wikipediýa",
    "url": "https://tk.wikipedia.org/wiki/Wikipedi%C3%BDa"
@@ -2707,7 +2718,7 @@
    "lang": "pag",
    "language": "pag",
    "protection": null,
-   "readers": 177,
+   "readers": 66,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://pag.wikipedia.org/wiki/Wikipedia"
@@ -2718,7 +2729,7 @@
    "lang": "bm",
    "language": "Bambara",
    "protection": null,
-   "readers": 197,
+   "readers": 74,
    "revid": null,
    "title": "Wikipedi",
    "url": "https://bm.wikipedia.org/wiki/Wikipedi"
@@ -2729,7 +2740,7 @@
    "lang": "kbp",
    "language": "Kabiye",
    "protection": null,
-   "readers": 178,
+   "readers": 73,
    "revid": null,
    "title": "Wikipediya",
    "url": "https://kbp.wikipedia.org/wiki/Wikipediya"
@@ -2740,18 +2751,29 @@
    "lang": "nds-nl",
    "language": "nds (Netherlands)",
    "protection": null,
-   "readers": 285,
+   "readers": 108,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://nds-nl.wikipedia.org/wiki/Wikipedia"
   },
   {
-   "characters": 2439,
+   "characters": 2460,
+   "citations": 1,
+   "lang": "pdc",
+   "language": "pdc",
+   "protection": null,
+   "readers": 82,
+   "revid": null,
+   "title": "Wikipedia",
+   "url": "https://pdc.wikipedia.org/wiki/Wikipedia"
+  },
+  {
+   "characters": 2451,
    "citations": 0,
    "lang": "isv",
    "language": "Interslavic",
    "protection": null,
-   "readers": 206,
+   "readers": 80,
    "revid": null,
    "title": "Vikipedija",
    "url": "https://isv.wikipedia.org/wiki/Vikipedija"
@@ -2762,7 +2784,7 @@
    "lang": "nr",
    "language": "nr",
    "protection": null,
-   "readers": 161,
+   "readers": 77,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://nr.wikipedia.org/wiki/Wikipedia"
@@ -2773,7 +2795,7 @@
    "lang": "fo",
    "language": "Faroese",
    "protection": null,
-   "readers": 177,
+   "readers": 79,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://fo.wikipedia.org/wiki/Wikipedia"
@@ -2784,7 +2806,7 @@
    "lang": "ny",
    "language": "Nyanja",
    "protection": null,
-   "readers": 163,
+   "readers": 55,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://ny.wikipedia.org/wiki/Wikipedia"
@@ -2795,18 +2817,18 @@
    "lang": "ia",
    "language": "Interlingua",
    "protection": null,
-   "readers": 234,
+   "readers": 77,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://ia.wikipedia.org/wiki/Wikipedia"
   },
   {
-   "characters": 2241,
+   "characters": 2244,
    "citations": 0,
    "lang": "guc",
    "language": "guc",
    "protection": null,
-   "readers": 119,
+   "readers": 25,
    "revid": null,
    "title": "Wikiakuaipa",
    "url": "https://guc.wikipedia.org/wiki/Wikiakuaipa"
@@ -2817,7 +2839,7 @@
    "lang": "knc",
    "language": "kr",
    "protection": null,
-   "readers": 138,
+   "readers": 70,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://knc.wikipedia.org/wiki/Wikipedia"
@@ -2828,7 +2850,7 @@
    "lang": "bew",
    "language": "bew",
    "protection": null,
-   "readers": 142,
+   "readers": 51,
    "revid": null,
    "title": "Wikipédi",
    "url": "https://bew.wikipedia.org/wiki/Wikip%C3%A9di"
@@ -2839,7 +2861,7 @@
    "lang": "li",
    "language": "li",
    "protection": null,
-   "readers": 176,
+   "readers": 78,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://li.wikipedia.org/wiki/Wikipedia"
@@ -2859,7 +2881,7 @@
      "level": "sysop"
     }
    },
-   "readers": 352,
+   "readers": 177,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://an.wikipedia.org/wiki/Wikipedia"
@@ -2870,7 +2892,7 @@
    "lang": "lij",
    "language": "lij",
    "protection": null,
-   "readers": 118,
+   "readers": 51,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://lij.wikipedia.org/wiki/Wikipedia"
@@ -2881,21 +2903,41 @@
    "lang": "ann",
    "language": "ann",
    "protection": null,
-   "readers": 262,
+   "readers": 88,
    "revid": null,
    "title": "Wìkìpedia",
    "url": "https://ann.wikipedia.org/wiki/W%C3%ACk%C3%ACpedia"
   },
   {
-   "characters": 2080,
+   "characters": 2083,
    "citations": 2,
    "lang": "yo",
    "language": "Yoruba",
    "protection": null,
-   "readers": 199,
+   "readers": 99,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://yo.wikipedia.org/wiki/Wikipedia"
+  },
+  {
+   "characters": 2081,
+   "citations": 3,
+   "lang": "scn",
+   "language": "scn",
+   "protection": {
+    "edit": {
+     "expiry": "infinity",
+     "level": "autoconfirmed"
+    },
+    "move": {
+     "expiry": "infinity",
+     "level": "autoconfirmed"
+    }
+   },
+   "readers": 72,
+   "revid": null,
+   "title": "Wikipedia",
+   "url": "https://scn.wikipedia.org/wiki/Wikipedia"
   },
   {
    "characters": 2071,
@@ -2903,7 +2945,7 @@
    "lang": "ang",
    "language": "ang",
    "protection": null,
-   "readers": 587,
+   "readers": 340,
    "revid": null,
    "title": "Wikipǣdia",
    "url": "https://ang.wikipedia.org/wiki/Wikip%C7%A3dia"
@@ -2914,7 +2956,7 @@
    "lang": "kcg",
    "language": "kcg",
    "protection": null,
-   "readers": 164,
+   "readers": 39,
    "revid": null,
    "title": "Wukipedia",
    "url": "https://kcg.wikipedia.org/wiki/Wukipedia"
@@ -2934,7 +2976,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 161,
+   "readers": 98,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://smn.wikipedia.org/wiki/Wikipedia"
@@ -2945,30 +2987,10 @@
    "lang": "vep",
    "language": "vep",
    "protection": null,
-   "readers": 219,
+   "readers": 34,
    "revid": null,
    "title": "Vikipedii",
    "url": "https://vep.wikipedia.org/wiki/Vikipedii"
-  },
-  {
-   "characters": 2039,
-   "citations": 3,
-   "lang": "scn",
-   "language": "scn",
-   "protection": {
-    "edit": {
-     "expiry": "infinity",
-     "level": "autoconfirmed"
-    },
-    "move": {
-     "expiry": "infinity",
-     "level": "autoconfirmed"
-    }
-   },
-   "readers": 130,
-   "revid": null,
-   "title": "Wikipedia",
-   "url": "https://scn.wikipedia.org/wiki/Wikipedia"
   },
   {
    "characters": 1928,
@@ -2976,7 +2998,7 @@
    "lang": "vls",
    "language": "vls",
    "protection": null,
-   "readers": 160,
+   "readers": 64,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://vls.wikipedia.org/wiki/Wikipedia"
@@ -2987,7 +3009,7 @@
    "lang": "bcl",
    "language": "bik",
    "protection": null,
-   "readers": 195,
+   "readers": 58,
    "revid": null,
    "title": "Wikipedya",
    "url": "https://bcl.wikipedia.org/wiki/Wikipedya"
@@ -3007,7 +3029,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 193,
+   "readers": 101,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://lmo.wikipedia.org/wiki/Wikipedia"
@@ -3018,18 +3040,18 @@
    "lang": "ki",
    "language": "ki",
    "protection": null,
-   "readers": 137,
+   "readers": 55,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://ki.wikipedia.org/wiki/Wikipedia"
   },
   {
-   "characters": 1873,
+   "characters": 1876,
    "citations": 0,
    "lang": "nah",
    "language": "nah",
    "protection": null,
-   "readers": 149,
+   "readers": 46,
    "revid": null,
    "title": "Huiquipedia",
    "url": "https://nah.wikipedia.org/wiki/Huiquipedia"
@@ -3045,7 +3067,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 158,
+   "readers": 45,
    "revid": null,
    "title": "Uicipeid",
    "url": "https://gd.wikipedia.org/wiki/Uicipeid"
@@ -3056,18 +3078,18 @@
    "lang": "inh",
    "language": "inh",
    "protection": null,
-   "readers": 152,
+   "readers": 64,
    "revid": null,
    "title": "Википеди",
    "url": "https://inh.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8"
   },
   {
-   "characters": 1856,
+   "characters": 1858,
    "citations": 0,
    "lang": "gcr",
    "language": "Guianan Creole",
    "protection": null,
-   "readers": 198,
+   "readers": 45,
    "revid": null,
    "title": "Wikipédja",
    "url": "https://gcr.wikipedia.org/wiki/Wikip%C3%A9dja"
@@ -3087,10 +3109,21 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 397,
+   "readers": 256,
    "revid": null,
    "title": "Wikipaedia",
    "url": "https://sco.wikipedia.org/wiki/Wikipaedia"
+  },
+  {
+   "characters": 1779,
+   "citations": 0,
+   "lang": "nso",
+   "language": "Northern Sotho",
+   "protection": null,
+   "readers": 36,
+   "revid": null,
+   "title": "Wikipedia",
+   "url": "https://nso.wikipedia.org/wiki/Wikipedia"
   },
   {
    "characters": 1735,
@@ -3098,7 +3131,7 @@
    "lang": "nds",
    "language": "nds",
    "protection": null,
-   "readers": 138,
+   "readers": 91,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://nds.wikipedia.org/wiki/Wikipedia"
@@ -3109,7 +3142,7 @@
    "lang": "bo",
    "language": "bo",
    "protection": null,
-   "readers": 166,
+   "readers": 57,
    "revid": null,
    "title": "ལྦེ་ཁེ་རིག་མཛོད",
    "url": "https://bo.wikipedia.org/wiki/%E0%BD%A3%E0%BE%A6%E0%BD%BA%E0%BC%8B%E0%BD%81%E0%BD%BA%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%98%E0%BD%9B%E0%BD%BC%E0%BD%91"
@@ -3120,7 +3153,7 @@
    "lang": "hsb",
    "language": "hsb",
    "protection": null,
-   "readers": 119,
+   "readers": 43,
    "revid": null,
    "title": "Wikipedija",
    "url": "https://hsb.wikipedia.org/wiki/Wikipedija"
@@ -3131,21 +3164,10 @@
    "lang": "ug",
    "language": "Uyghur",
    "protection": null,
-   "readers": 157,
+   "readers": 45,
    "revid": null,
    "title": "ۋىكىپېدىيە",
    "url": "https://ug.wikipedia.org/wiki/%DB%8B%D9%89%D9%83%D9%89%D9%BE%DB%90%D8%AF%D9%89%D9%8A%DB%95"
-  },
-  {
-   "characters": 1627,
-   "citations": 0,
-   "lang": "nso",
-   "language": "Northern Sotho",
-   "protection": null,
-   "readers": 95,
-   "revid": null,
-   "title": "Wikipedia",
-   "url": "https://nso.wikipedia.org/wiki/Wikipedia"
   },
   {
    "characters": 1613,
@@ -3153,7 +3175,7 @@
    "lang": "tyv",
    "language": "tyv",
    "protection": null,
-   "readers": 156,
+   "readers": 49,
    "revid": null,
    "title": "Википедия",
    "url": "https://tyv.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
@@ -3164,7 +3186,7 @@
    "lang": "ppl",
    "language": "ppl",
    "protection": null,
-   "readers": 74,
+   "readers": 51,
    "revid": null,
    "title": "Wikipediaj",
    "url": "https://ppl.wikipedia.org/wiki/Wikipediaj"
@@ -3175,7 +3197,7 @@
    "lang": "ve",
    "language": "ve",
    "protection": null,
-   "readers": 144,
+   "readers": 48,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://ve.wikipedia.org/wiki/Wikipedia"
@@ -3186,7 +3208,7 @@
    "lang": "diq",
    "language": "zza",
    "protection": null,
-   "readers": 212,
+   "readers": 63,
    "revid": null,
    "title": "Wikipediya",
    "url": "https://diq.wikipedia.org/wiki/Wikipediya"
@@ -3197,7 +3219,7 @@
    "lang": "av",
    "language": "av",
    "protection": null,
-   "readers": 222,
+   "readers": 95,
    "revid": null,
    "title": "Википедия",
    "url": "https://av.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
@@ -3208,7 +3230,7 @@
    "lang": "guw",
    "language": "guw",
    "protection": null,
-   "readers": 158,
+   "readers": 52,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://guw.wikipedia.org/wiki/Wikipedia"
@@ -3219,7 +3241,7 @@
    "lang": "cu",
    "language": "cu",
    "protection": null,
-   "readers": 435,
+   "readers": 161,
    "revid": null,
    "title": "Википєдїꙗ",
    "url": "https://cu.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D1%94%D0%B4%D1%97%EA%99%97"
@@ -3230,7 +3252,7 @@
    "lang": "zea",
    "language": "zea",
    "protection": null,
-   "readers": 522,
+   "readers": 189,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://zea.wikipedia.org/wiki/Wikipedia"
@@ -3241,7 +3263,7 @@
    "lang": "ln",
    "language": "Lingala",
    "protection": null,
-   "readers": 167,
+   "readers": 59,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://ln.wikipedia.org/wiki/Wikipedia"
@@ -3252,7 +3274,7 @@
    "lang": "mi",
    "language": "Māori",
    "protection": null,
-   "readers": 178,
+   "readers": 101,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://mi.wikipedia.org/wiki/Wikipedia"
@@ -3263,7 +3285,7 @@
    "lang": "tw",
    "language": "Akan",
    "protection": null,
-   "readers": 119,
+   "readers": 61,
    "revid": null,
    "title": "Wikipidia",
    "url": "https://tw.wikipedia.org/wiki/Wikipidia"
@@ -3274,7 +3296,7 @@
    "lang": "dz",
    "language": "dz",
    "protection": null,
-   "readers": 133,
+   "readers": 43,
    "revid": null,
    "title": "ཝི་ཀི་པི་ཌི་ཡ།",
    "url": "https://dz.wikipedia.org/wiki/%E0%BD%9D%E0%BD%B2%E0%BC%8B%E0%BD%80%E0%BD%B2%E0%BC%8B%E0%BD%94%E0%BD%B2%E0%BC%8B%E0%BD%8C%E0%BD%B2%E0%BC%8B%E0%BD%A1%E0%BC%8D"
@@ -3285,7 +3307,7 @@
    "lang": "ast",
    "language": "Asturian",
    "protection": null,
-   "readers": 293,
+   "readers": 140,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://ast.wikipedia.org/wiki/Wikipedia"
@@ -3296,7 +3318,7 @@
    "lang": "nrm",
    "language": "Norman",
    "protection": null,
-   "readers": 96,
+   "readers": 21,
    "revid": null,
    "title": "Viqùipédie",
    "url": "https://nrm.wikipedia.org/wiki/Viq%C3%B9ip%C3%A9die"
@@ -3316,10 +3338,21 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 123,
+   "readers": 45,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://frr.wikipedia.org/wiki/Wikipedia"
+  },
+  {
+   "characters": 1362,
+   "citations": 0,
+   "lang": "ie",
+   "language": "ie",
+   "protection": null,
+   "readers": 71,
+   "revid": null,
+   "title": "Wikipedia",
+   "url": "https://ie.wikipedia.org/wiki/Wikipedia"
   },
   {
    "characters": 1322,
@@ -3327,7 +3360,7 @@
    "lang": "co",
    "language": "Corsican",
    "protection": null,
-   "readers": 171,
+   "readers": 62,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://co.wikipedia.org/wiki/Wikipedia"
@@ -3338,18 +3371,18 @@
    "lang": "hak",
    "language": "hak",
    "protection": null,
-   "readers": 174,
+   "readers": 109,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://hak.wikipedia.org/wiki/Wikipedia"
   },
   {
-   "characters": 1286,
+   "characters": 1289,
    "citations": 0,
    "lang": "ksh",
    "language": "ksh",
    "protection": null,
-   "readers": 358,
+   "readers": 92,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://ksh.wikipedia.org/wiki/Wikipedia"
@@ -3360,7 +3393,7 @@
    "lang": "cdo",
    "language": "cdo",
    "protection": null,
-   "readers": 538,
+   "readers": 142,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://cdo.wikipedia.org/wiki/Wikipedia"
@@ -3371,7 +3404,7 @@
    "lang": "stq",
    "language": "stq",
    "protection": null,
-   "readers": 204,
+   "readers": 85,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://stq.wikipedia.org/wiki/Wikipedia"
@@ -3382,7 +3415,7 @@
    "lang": "kab",
    "language": "kab",
    "protection": null,
-   "readers": 178,
+   "readers": 89,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://kab.wikipedia.org/wiki/Wikipedia"
@@ -3393,7 +3426,7 @@
    "lang": "ik",
    "language": "ik",
    "protection": null,
-   "readers": 105,
+   "readers": 43,
    "revid": null,
    "title": "Uiqipitia",
    "url": "https://ik.wikipedia.org/wiki/Uiqipitia"
@@ -3404,7 +3437,7 @@
    "lang": "chr",
    "language": "Cherokee",
    "protection": null,
-   "readers": 343,
+   "readers": 113,
    "revid": null,
    "title": "ᏫᎩᏇᏗᏯ",
    "url": "https://chr.wikipedia.org/wiki/%E1%8F%AB%E1%8E%A9%E1%8F%87%E1%8F%97%E1%8F%AF"
@@ -3415,7 +3448,7 @@
    "lang": "fy",
    "language": "Western Frisian",
    "protection": null,
-   "readers": 148,
+   "readers": 52,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://fy.wikipedia.org/wiki/Wikipedia"
@@ -3426,7 +3459,7 @@
    "lang": "ff",
    "language": "ff",
    "protection": null,
-   "readers": 165,
+   "readers": 64,
    "revid": null,
    "title": "Wikipeediya",
    "url": "https://ff.wikipedia.org/wiki/Wikipeediya"
@@ -3437,7 +3470,7 @@
    "lang": "sg",
    "language": "sg",
    "protection": null,
-   "readers": 158,
+   "readers": 52,
    "revid": null,
    "title": "Wïkïpêdïyäa",
    "url": "https://sg.wikipedia.org/wiki/W%C3%AFk%C3%AFp%C3%AAd%C3%AFy%C3%A4a"
@@ -3448,7 +3481,7 @@
    "lang": "igl",
    "language": "igl",
    "protection": null,
-   "readers": 141,
+   "readers": 62,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://igl.wikipedia.org/wiki/Wikipedia"
@@ -3459,7 +3492,7 @@
    "lang": "su",
    "language": "Sundanese",
    "protection": null,
-   "readers": 179,
+   "readers": 92,
    "revid": null,
    "title": "Wikipédia",
    "url": "https://su.wikipedia.org/wiki/Wikip%C3%A9dia"
@@ -3470,18 +3503,18 @@
    "lang": "gom",
    "language": "Konkani",
    "protection": null,
-   "readers": 205,
+   "readers": 164,
    "revid": null,
    "title": "विकिपीडिया",
    "url": "https://gom.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BF%E0%A4%AA%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE"
   },
   {
-   "characters": 996,
+   "characters": 999,
    "citations": 0,
    "lang": "fiu-vro",
    "language": "fiu-vro",
    "protection": null,
-   "readers": 243,
+   "readers": 114,
    "revid": null,
    "title": "Vikipeediä",
    "url": "https://fiu-vro.wikipedia.org/wiki/Vikipeedi%C3%A4"
@@ -3492,7 +3525,7 @@
    "lang": "ilo",
    "language": "Iloko",
    "protection": null,
-   "readers": 179,
+   "readers": 109,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://ilo.wikipedia.org/wiki/Wikipedia"
@@ -3503,7 +3536,7 @@
    "lang": "ti",
    "language": "Tigrinya",
    "protection": null,
-   "readers": 614,
+   "readers": 88,
    "revid": null,
    "title": "ዊኪፐድያ",
    "url": "https://ti.wikipedia.org/wiki/%E1%8B%8A%E1%8A%AA%E1%8D%90%E1%8B%B5%E1%8B%AB"
@@ -3514,7 +3547,7 @@
    "lang": "dsb",
    "language": "dsb",
    "protection": null,
-   "readers": 178,
+   "readers": 64,
    "revid": null,
    "title": "Wikipedija",
    "url": "https://dsb.wikipedia.org/wiki/Wikipedija"
@@ -3525,7 +3558,7 @@
    "lang": "arc",
    "language": "arc",
    "protection": null,
-   "readers": 347,
+   "readers": 87,
    "revid": null,
    "title": "ܘܝܩܝܦܕܝܐ",
    "url": "https://arc.wikipedia.org/wiki/%DC%98%DC%9D%DC%A9%DC%9D%DC%A6%DC%95%DC%9D%DC%90"
@@ -3536,7 +3569,7 @@
    "lang": "szy",
    "language": "szy",
    "protection": null,
-   "readers": 144,
+   "readers": 23,
    "revid": null,
    "title": "u holic hananay",
    "url": "https://szy.wikipedia.org/wiki/u_holic_hananay"
@@ -3547,21 +3580,10 @@
    "lang": "bpy",
    "language": "bpy",
    "protection": null,
-   "readers": 193,
+   "readers": 40,
    "revid": null,
    "title": "উইকিপিডিয়া",
    "url": "https://bpy.wikipedia.org/wiki/%E0%A6%89%E0%A6%87%E0%A6%95%E0%A6%BF%E0%A6%AA%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE"
-  },
-  {
-   "characters": 854,
-   "citations": 0,
-   "lang": "crh",
-   "language": "crh",
-   "protection": null,
-   "readers": 176,
-   "revid": null,
-   "title": "Vikipediya",
-   "url": "https://crh.wikipedia.org/wiki/Vikipediya"
   },
   {
    "characters": 828,
@@ -3569,18 +3591,18 @@
    "lang": "mhr",
    "language": "chm",
    "protection": null,
-   "readers": 149,
+   "readers": 37,
    "revid": null,
    "title": "Википедий",
    "url": "https://mhr.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D0%B9"
   },
   {
-   "characters": 789,
+   "characters": 806,
    "citations": 0,
    "lang": "pcm",
    "language": "pcm",
    "protection": null,
-   "readers": 168,
+   "readers": 122,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://pcm.wikipedia.org/wiki/Wikipedia"
@@ -3591,7 +3613,7 @@
    "lang": "kw",
    "language": "kw",
    "protection": null,
-   "readers": 418,
+   "readers": 106,
    "revid": null,
    "title": "Wikipedya",
    "url": "https://kw.wikipedia.org/wiki/Wikipedya"
@@ -3602,7 +3624,7 @@
    "lang": "srn",
    "language": "srn",
    "protection": null,
-   "readers": 218,
+   "readers": 65,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://srn.wikipedia.org/wiki/Wikipedia"
@@ -3613,7 +3635,7 @@
    "lang": "nup",
    "language": "nup",
    "protection": null,
-   "readers": 88,
+   "readers": 48,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://nup.wikipedia.org/wiki/Wikipedia"
@@ -3624,7 +3646,7 @@
    "lang": "rmy",
    "language": "rom",
    "protection": null,
-   "readers": 170,
+   "readers": 65,
    "revid": null,
    "title": "Vikipidiya",
    "url": "https://rmy.wikipedia.org/wiki/Vikipidiya"
@@ -3635,7 +3657,7 @@
    "lang": "kge",
    "language": "kge",
    "protection": null,
-   "readers": 160,
+   "readers": 45,
    "revid": null,
    "title": "Wikipidiya",
    "url": "https://kge.wikipedia.org/wiki/Wikipidiya"
@@ -3646,7 +3668,7 @@
    "lang": "lez",
    "language": "lez",
    "protection": null,
-   "readers": 127,
+   "readers": 68,
    "revid": null,
    "title": "Википедия",
    "url": "https://lez.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
@@ -3657,7 +3679,7 @@
    "lang": "om",
    "language": "Oromo",
    "protection": null,
-   "readers": 85,
+   "readers": 38,
    "revid": null,
    "title": "Wiikiipiidiyaa",
    "url": "https://om.wikipedia.org/wiki/Wiikiipiidiyaa"
@@ -3677,7 +3699,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 364,
+   "readers": 46,
    "revid": null,
    "title": "Vikipediya",
    "url": "https://gag.wikipedia.org/wiki/Vikipediya"
@@ -3688,7 +3710,7 @@
    "lang": "myv",
    "language": "myv",
    "protection": null,
-   "readers": 233,
+   "readers": 67,
    "revid": null,
    "title": "Википедиясь",
    "url": "https://myv.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F%D1%81%D1%8C"
@@ -3699,7 +3721,7 @@
    "lang": "iu",
    "language": "iu",
    "protection": null,
-   "readers": 316,
+   "readers": 203,
    "revid": null,
    "title": "ᐅᐃᑭᐱᑎᐊ",
    "url": "https://iu.wikipedia.org/wiki/%E1%90%85%E1%90%83%E1%91%AD%E1%90%B1%E1%91%8E%E1%90%8A"
@@ -3710,21 +3732,10 @@
    "lang": "os",
    "language": "os",
    "protection": null,
-   "readers": 147,
+   "readers": 58,
    "revid": null,
    "title": "Википеди",
    "url": "https://os.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8"
-  },
-  {
-   "characters": 637,
-   "citations": 0,
-   "lang": "ie",
-   "language": "ie",
-   "protection": null,
-   "readers": 106,
-   "revid": null,
-   "title": "Wikipedia",
-   "url": "https://ie.wikipedia.org/wiki/Wikipedia"
   },
   {
    "characters": 636,
@@ -3732,21 +3743,10 @@
    "lang": "st",
    "language": "Southern Sotho",
    "protection": null,
-   "readers": 140,
+   "readers": 51,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://st.wikipedia.org/wiki/Wikipedia"
-  },
-  {
-   "characters": 630,
-   "citations": 0,
-   "lang": "udm",
-   "language": "udm",
-   "protection": null,
-   "readers": 112,
-   "revid": null,
-   "title": "Википедия",
-   "url": "https://udm.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
   },
   {
    "characters": 592,
@@ -3754,7 +3754,7 @@
    "lang": "ss",
    "language": "ss",
    "protection": null,
-   "readers": 214,
+   "readers": 47,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://ss.wikipedia.org/wiki/Wikipedia"
@@ -3765,7 +3765,7 @@
    "lang": "bat-smg",
    "language": "bat-smg",
    "protection": null,
-   "readers": 171,
+   "readers": 38,
    "revid": null,
    "title": "Vikipedėjė",
    "url": "https://bat-smg.wikipedia.org/wiki/Vikiped%C4%97j%C4%97"
@@ -3776,7 +3776,7 @@
    "lang": "atj",
    "language": "atj",
    "protection": null,
-   "readers": 201,
+   "readers": 85,
    "revid": null,
    "title": "Wikipetcia",
    "url": "https://atj.wikipedia.org/wiki/Wikipetcia"
@@ -3787,7 +3787,7 @@
    "lang": "xal",
    "language": "xal",
    "protection": null,
-   "readers": 156,
+   "readers": 58,
    "revid": null,
    "title": "Википеди",
    "url": "https://xal.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8"
@@ -3798,18 +3798,18 @@
    "lang": "za",
    "language": "za",
    "protection": null,
-   "readers": 163,
+   "readers": 46,
    "revid": null,
    "title": "Veizgiek Bakgoh",
    "url": "https://za.wikipedia.org/wiki/Veizgiek_Bakgoh"
   },
   {
-   "characters": 511,
+   "characters": 514,
    "citations": 1,
    "lang": "gan",
    "language": "gan",
    "protection": null,
-   "readers": 14209,
+   "readers": 11880,
    "revid": null,
    "title": "維基百科",
    "url": "https://gan.wikipedia.org/wiki/%E7%B6%AD%E5%9F%BA%E7%99%BE%E7%A7%91"
@@ -3820,7 +3820,7 @@
    "lang": "war",
    "language": "war",
    "protection": null,
-   "readers": 163,
+   "readers": 70,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://war.wikipedia.org/wiki/Wikipedia"
@@ -3831,7 +3831,7 @@
    "lang": "koi",
    "language": "koi",
    "protection": null,
-   "readers": 146,
+   "readers": 82,
    "revid": null,
    "title": "Википедия",
    "url": "https://koi.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
@@ -3842,7 +3842,7 @@
    "lang": "lfn",
    "language": "lfn",
    "protection": null,
-   "readers": 116,
+   "readers": 62,
    "revid": null,
    "title": "Vicipedia",
    "url": "https://lfn.wikipedia.org/wiki/Vicipedia"
@@ -3853,7 +3853,7 @@
    "lang": "jam",
    "language": "jam",
    "protection": null,
-   "readers": 165,
+   "readers": 113,
    "revid": null,
    "title": "Wikipidia",
    "url": "https://jam.wikipedia.org/wiki/Wikipidia"
@@ -3864,10 +3864,21 @@
    "lang": "jbo",
    "language": "jbo",
    "protection": null,
-   "readers": 139,
+   "readers": 42,
    "revid": null,
    "title": "la .uikipedi'as.",
    "url": "https://jbo.wikipedia.org/wiki/la_.uikipedi%27as."
+  },
+  {
+   "characters": 385,
+   "citations": 0,
+   "lang": "udm",
+   "language": "udm",
+   "protection": null,
+   "readers": 105,
+   "revid": null,
+   "title": "Википедия",
+   "url": "https://udm.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F"
   },
   {
    "characters": 371,
@@ -3884,7 +3895,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 164,
+   "readers": 95,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://bi.wikipedia.org/wiki/Wikipedia"
@@ -3895,7 +3906,7 @@
    "lang": "ay",
    "language": "Aymara",
    "protection": null,
-   "readers": 184,
+   "readers": 56,
    "revid": null,
    "title": "Wikipidiya",
    "url": "https://ay.wikipedia.org/wiki/Wikipidiya"
@@ -3906,7 +3917,7 @@
    "lang": "lld",
    "language": "lld",
    "protection": null,
-   "readers": 81,
+   "readers": 46,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://lld.wikipedia.org/wiki/Wikipedia"
@@ -3917,7 +3928,7 @@
    "lang": "nov",
    "language": "nov",
    "protection": null,
-   "readers": 128,
+   "readers": 63,
    "revid": null,
    "title": "Wikipedie",
    "url": "https://nov.wikipedia.org/wiki/Wikipedie"
@@ -3937,18 +3948,18 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 89,
+   "readers": 67,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://se.wikipedia.org/wiki/Wikipedia"
   },
   {
-   "characters": 326,
+   "characters": 329,
    "citations": 0,
    "lang": "ch",
    "language": "ch",
    "protection": null,
-   "readers": 205,
+   "readers": 92,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://ch.wikipedia.org/wiki/Wikipedia"
@@ -3959,7 +3970,7 @@
    "lang": "mt",
    "language": "Maltese",
    "protection": null,
-   "readers": 249,
+   "readers": 66,
    "revid": null,
    "title": "Wikipedija",
    "url": "https://mt.wikipedia.org/wiki/Wikipedija"
@@ -3979,7 +3990,7 @@
      "level": "sysop"
     }
    },
-   "readers": 312,
+   "readers": 154,
    "revid": null,
    "title": "Авикипедиа",
    "url": "https://ab.wikipedia.org/wiki/%D0%90%D0%B2%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D0%B0"
@@ -3990,7 +4001,7 @@
    "lang": "roa-rup",
    "language": "roa-rup",
    "protection": null,
-   "readers": 143,
+   "readers": 65,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://roa-rup.wikipedia.org/wiki/Wikipedia"
@@ -4001,7 +4012,7 @@
    "lang": "vo",
    "language": "vo",
    "protection": null,
-   "readers": 125,
+   "readers": 27,
    "revid": null,
    "title": "Vükiped",
    "url": "https://vo.wikipedia.org/wiki/V%C3%BCkiped"
@@ -4012,7 +4023,7 @@
    "lang": "ace",
    "language": "ace",
    "protection": null,
-   "readers": 502,
+   "readers": 342,
    "revid": null,
    "title": "Wikipèdia",
    "url": "https://ace.wikipedia.org/wiki/Wikip%C3%A8dia"
@@ -4023,7 +4034,7 @@
    "lang": "din",
    "language": "din",
    "protection": null,
-   "readers": 133,
+   "readers": 50,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://din.wikipedia.org/wiki/Wikipedia"
@@ -4034,7 +4045,7 @@
    "lang": "olo",
    "language": "Livvi-Karelian",
    "protection": null,
-   "readers": 113,
+   "readers": 60,
    "revid": null,
    "title": "Wikipedii",
    "url": "https://olo.wikipedia.org/wiki/Wikipedii"
@@ -4045,7 +4056,7 @@
    "lang": "ty",
    "language": "ty",
    "protection": null,
-   "readers": 146,
+   "readers": 34,
    "revid": null,
    "title": "Vitipetia",
    "url": "https://ty.wikipedia.org/wiki/Vitipetia"
@@ -4056,7 +4067,7 @@
    "lang": "tet",
    "language": "tet",
    "protection": null,
-   "readers": 153,
+   "readers": 65,
    "revid": null,
    "title": "Wikipédia",
    "url": "https://tet.wikipedia.org/wiki/Wikip%C3%A9dia"
@@ -4067,7 +4078,7 @@
    "lang": "ady",
    "language": "ady",
    "protection": null,
-   "readers": 288,
+   "readers": 75,
    "revid": null,
    "title": "Википедие",
    "url": "https://ady.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D0%B5"
@@ -4078,7 +4089,7 @@
    "lang": "kbd",
    "language": "kbd",
    "protection": null,
-   "readers": 83,
+   "readers": 27,
    "revid": null,
    "title": "Уикипедиэ",
    "url": "https://kbd.wikipedia.org/wiki/%D0%A3%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8D"
@@ -4089,7 +4100,7 @@
    "lang": "rn",
    "language": "rn",
    "protection": null,
-   "readers": 67,
+   "readers": 40,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://rn.wikipedia.org/wiki/Wikipedia"
@@ -4100,7 +4111,7 @@
    "lang": "chy",
    "language": "chy",
    "protection": null,
-   "readers": 118,
+   "readers": 29,
    "revid": null,
    "title": "Vekepete'a",
    "url": "https://chy.wikipedia.org/wiki/Vekepete%27a"
@@ -4111,7 +4122,7 @@
    "lang": "rm",
    "language": "Romansh",
    "protection": null,
-   "readers": 88,
+   "readers": 37,
    "revid": null,
    "title": "Vichipedia",
    "url": "https://rm.wikipedia.org/wiki/Vichipedia"
@@ -4122,7 +4133,7 @@
    "lang": "awa",
    "language": "awa",
    "protection": null,
-   "readers": 145,
+   "readers": 40,
    "revid": null,
    "title": "विकिपीडिया",
    "url": "https://awa.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BF%E0%A4%AA%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE"
@@ -4133,21 +4144,10 @@
    "lang": "eml",
    "language": "Emilian-Romagnol",
    "protection": null,
-   "readers": 136,
+   "readers": 64,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://eml.wikipedia.org/wiki/Wikipedia"
-  },
-  {
-   "characters": 126,
-   "citations": 0,
-   "lang": "pdc",
-   "language": "pdc",
-   "protection": null,
-   "readers": 107,
-   "revid": null,
-   "title": "Wikipedia",
-   "url": "https://pdc.wikipedia.org/wiki/Wikipedia"
   },
   {
    "characters": 124,
@@ -4155,7 +4155,7 @@
    "lang": "sn",
    "language": "Shona",
    "protection": null,
-   "readers": 76,
+   "readers": 22,
    "revid": null,
    "title": "Wikipidhiya",
    "url": "https://sn.wikipedia.org/wiki/Wikipidhiya"
@@ -4166,7 +4166,7 @@
    "lang": "fat",
    "language": "Akan",
    "protection": null,
-   "readers": 125,
+   "readers": 64,
    "revid": null,
    "title": "Wikipedia",
    "url": "https://fat.wikipedia.org/wiki/Wikipedia"
@@ -4186,7 +4186,7 @@
      "level": "autoconfirmed"
     }
    },
-   "readers": 133,
+   "readers": 82,
    "revid": null,
    "title": "𐍅𐌹𐌺𐌹𐍀𐌰𐌹𐌳𐌾𐌰",
    "url": "https://got.wikipedia.org/wiki/%F0%90%8D%85%F0%90%8C%B9%F0%90%8C%BA%F0%90%8C%B9%F0%90%8D%80%F0%90%8C%B0%F0%90%8C%B9%F0%90%8C%B3%F0%90%8C%BE%F0%90%8C%B0"
@@ -4197,7 +4197,7 @@
    "lang": "bh",
    "language": "Bhojpuri",
    "protection": null,
-   "readers": 163,
+   "readers": 24,
    "revid": null,
    "title": "विकिपीडिया",
    "url": "https://bh.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BF%E0%A4%AA%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE"
@@ -4208,7 +4208,7 @@
    "lang": "gu",
    "language": "Gujarati",
    "protection": null,
-   "readers": 219,
+   "readers": 148,
    "revid": null,
    "title": "વિકિપીડિયા",
    "url": "https://gu.wikipedia.org/wiki/%E0%AA%B5%E0%AA%BF%E0%AA%95%E0%AA%BF%E0%AA%AA%E0%AB%80%E0%AA%A1%E0%AA%BF%E0%AA%AF%E0%AA%BE"
