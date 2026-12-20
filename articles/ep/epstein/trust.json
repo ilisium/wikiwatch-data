@@ -64,17 +64,21 @@
       {
        "kind": "war",
        "text": "2026-12-10: 5 reverts by Montgomery, B.J, 5ergiu1211, ~2026-64426-51"
+      },
+      {
+       "kind": "war",
+       "text": "2026-12-14: 6 reverts by Nuria, the witch, Casisgaal, VietwaveTo9791"
       }
      ],
      "group": "history",
      "points": 16,
-     "text": "2 edit wars in the last year (three reverts or more within a day)."
+     "text": "3 edit wars in the last year (three reverts or more within a day)."
     },
     {
      "evidence": [],
      "group": "history",
      "points": 8,
-     "text": "19% of its latest 250 edits undo others."
+     "text": "18% of its latest 250 edits undo others."
     },
     {
      "evidence": [
@@ -179,44 +183,6 @@
   },
   {
    "historyRead": true,
-   "lang": "en",
-   "language": "English",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1348342821&oldid=1348318002",
-       "kind": "diff",
-       "text": "2026-04-12, Zenomonoz, 2 references: Restored revision 1348305375 by Guest2625 (talk): Rv, this is not a WP:BLP, primary sources are fine, and Dershowitz in WSJ is absolutely fine"
-      },
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1348199793&oldid=1348137800",
-       "kind": "diff",
-       "text": "2026-04-11, Guest2625, 1 references: Undid revision 1347162936 by Zenomonoz (talk) paragraph is about the cameras/surveillance systems on his properties as noted in the intro sentence."
-      },
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1348100922&oldid=1348042487",
-       "kind": "diff",
-       "text": "2026-04-10, MyGosh789, 2 references: /* J. Epstein & Company (1988–2019) */"
-      }
-     ],
-     "group": "history",
-     "points": 15,
-     "text": "Sourced additions turned away: 3 edits adding references, reverted."
-    },
-    {
-     "evidence": [],
-     "group": "omission",
-     "points": 6,
-     "text": "Leaves out Prince Andrew and Virginia Giuffre, which 7 of the 8 other full versions give."
-    }
-   ],
-   "score": 21,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
    "lang": "fr",
    "language": "French",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -274,9 +240,21 @@
      "group": "omission",
      "points": 6,
      "text": "Leaves out the 'client list' and official findings on it, which 8 of the 8 other full versions give."
+    },
+    {
+     "evidence": [
+      {
+       "href": "https://ar.wikipedia.org/w/index.php?diff=73290611&oldid=73290063",
+       "kind": "diff",
+       "text": "2026-02-01, كانون101, 1 references: إضافة إلى قسم وفاته"
+      }
+     ],
+     "group": "history",
+     "points": 5,
+     "text": "Sourced additions turned away: 1 edit adding references, reverted."
     }
    ],
-   "score": 14,
+   "score": 19,
    "tier": "calm"
   },
   {
@@ -331,6 +309,22 @@
     }
    ],
    "score": 8,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
+   "lang": "en",
+   "language": "English",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [],
+     "group": "omission",
+     "points": 6,
+     "text": "Leaves out Prince Andrew and Virginia Giuffre, which 7 of the 8 other full versions give."
+    }
+   ],
+   "score": 6,
    "tier": "calm"
   }
  ]

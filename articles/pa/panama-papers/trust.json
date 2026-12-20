@@ -39,6 +39,43 @@
   },
   {
    "historyRead": true,
+   "lang": "de",
+   "language": "German",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://de.wikipedia.org/w/index.php?diff=265026313&oldid=265025853",
+       "kind": "diff",
+       "text": "2026-03-08, KurtR, 2 references: /* Weitere Reaktionen */ WP:Q privater blog"
+      }
+     ],
+     "group": "history",
+     "points": 8,
+     "text": "Sourced material removed and not restored: 1 removal taking out 2 references."
+    },
+    {
+     "evidence": [
+      {
+       "kind": "quote",
+       "text": "Für ihre Recherchen zu dieser Affäre erhielt das ICIJ 2017 den renommierten Pulitzer-Preis."
+      },
+      {
+       "kind": "quote",
+       "text": "Für ihre Recherchen zu dieser Affäre erhielt das ICIJ 2017 den renommierten Pulitzer-Preis."
+      }
+     ],
+     "group": "tone",
+     "points": 6,
+     "text": "Portrays journalists more favourably than the other versions (1.7 against a median of 0.7, on a scale of −2 to +2, read alike by 6 runs)."
+    }
+   ],
+   "score": 14,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
    "lang": "ar",
    "language": "Arabic",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -79,31 +116,6 @@
     }
    ],
    "score": 12,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
-   "lang": "de",
-   "language": "German",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "kind": "quote",
-       "text": "Für ihre Recherchen zu dieser Affäre erhielt das ICIJ 2017 den renommierten Pulitzer-Preis."
-      },
-      {
-       "kind": "quote",
-       "text": "Für ihre Recherchen zu dieser Affäre erhielt das ICIJ 2017 den renommierten Pulitzer-Preis."
-      }
-     ],
-     "group": "tone",
-     "points": 6,
-     "text": "Portrays journalists more favourably than the other versions (1.7 against a median of 0.7, on a scale of −2 to +2, read alike by 6 runs)."
-    }
-   ],
-   "score": 6,
    "tier": "calm"
   },
   {
