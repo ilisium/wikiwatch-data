@@ -2,55 +2,6 @@
  "versions": [
   {
    "historyRead": true,
-   "lang": "en",
-   "language": "English",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1374868338&oldid=1373873245",
-       "kind": "diff",
-       "text": "2026-09-14, Binksternet, 9 references: revert... rolling back the lead section to three months ago before the series of redefinitions was attempted"
-      },
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1364756459&oldid=1364673480",
-       "kind": "diff",
-       "text": "2026-07-18, ~2026-40288-74, 3 references: The editor who added it should be the one to get others approval when opposed, not the opposite."
-      }
-     ],
-     "group": "history",
-     "points": 16,
-     "text": "Sourced material removed and not restored: 2 removals taking out 12 references."
-    },
-    {
-     "evidence": [
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1377293335&oldid=1377070325",
-       "kind": "diff",
-       "text": "2026-09-28, ~2026-52399-58, 5 references: Added missing details which adds Mossadegh going against the constitution. Majlis voted to approve the creation of the Constituent Assembly, and that Constituent Assembly officially made the changes. It is very convenient to leave these things out. One of the sources is the law in the constitution i"
-      },
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1363688744&oldid=1363677135",
-       "kind": "diff",
-       "text": "2026-07-11, ~2026-39133-68, 3 references: Undid revision 1363677135 by ~2026-29254-13 (talk)"
-      },
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1353446429&oldid=1352878646",
-       "kind": "diff",
-       "text": "2026-05-10, Gojkira, 3 references: Provides important context for the build up of the coup. Further details are already provided in the linked Wikipedia page and throughout this very article."
-      }
-     ],
-     "group": "history",
-     "points": 15,
-     "text": "Sourced additions turned away: 3 edits adding references, reverted."
-    }
-   ],
-   "score": 31,
-   "tier": "watch"
-  },
-  {
-   "historyRead": true,
    "lang": "de",
    "language": "German",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -139,6 +90,45 @@
     }
    ],
    "score": 24,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
+   "lang": "en",
+   "language": "English",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1374868338&oldid=1373873245",
+       "kind": "diff",
+       "text": "2026-09-14, Binksternet, 9 references: revert... rolling back the lead section to three months ago before the series of redefinitions was attempted"
+      },
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1364756459&oldid=1364673480",
+       "kind": "diff",
+       "text": "2026-07-18, ~2026-40288-74, 3 references: The editor who added it should be the one to get others approval when opposed, not the opposite."
+      }
+     ],
+     "group": "history",
+     "points": 16,
+     "text": "Sourced material removed and not restored: 2 removals taking out 12 references."
+    },
+    {
+     "evidence": [
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1377293335&oldid=1377070325",
+       "kind": "diff",
+       "text": "2026-09-28, ~2026-52399-58, 5 references: Added missing details which adds Mossadegh going against the constitution. Majlis voted to approve the creation of the Constituent Assembly, and that Constituent Assembly officially made the changes. It is very convenient to leave these things out. One of the sources is the law in the constitution i"
+      }
+     ],
+     "group": "history",
+     "points": 5,
+     "text": "Sourced additions turned away: 1 edit adding references, reverted."
+    }
+   ],
+   "score": 21,
    "tier": "calm"
   },
   {

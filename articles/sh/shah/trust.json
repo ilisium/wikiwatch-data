@@ -26,6 +26,18 @@
     {
      "evidence": [
       {
+       "href": "https://de.wikipedia.org/w/index.php?diff=273317181&oldid=272442619",
+       "kind": "diff",
+       "text": "2026-12-23, Alois D. Senn, 2 references: /* Stationen der Flucht, Krankheit und Tod */ wichtige Details zum letzten Asyl in Ägypten mit Belegen eingefügt."
+      }
+     ],
+     "group": "history",
+     "points": 5,
+     "text": "Sourced additions turned away: 1 edit adding references, reverted."
+    },
+    {
+     "evidence": [
+      {
        "id": "33f6930d-b859-4d21-8b60-04ed6ce29041",
        "kind": "point"
       }
@@ -35,7 +47,7 @@
      "text": "Silent on a point where versions differ: Who helped found SAVAK, the secret police, in 1957?"
     }
    ],
-   "score": 18,
+   "score": 23,
    "tier": "calm"
   },
   {
