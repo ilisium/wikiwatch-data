@@ -272,93 +272,6 @@
   },
   {
    "historyRead": true,
-   "lang": "ar",
-   "language": "Arabic",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "href": "https://ar.wikipedia.org/w/index.php?diff=74262869&oldid=74262080",
-       "kind": "diff",
-       "text": "2026-04-13, إسلام, 50 references: الرجوع عن 19 تعديلا معلقا من Sapientia Sigvísa، Mr.Ibrahembot و ~2026-22758-41 إلى نسخة 74219270 من Serfezi."
-      },
-      {
-       "href": "https://ar.wikipedia.org/w/index.php?diff=78179059&oldid=78178952",
-       "kind": "diff",
-       "text": "2026-11-28, Mohammad Hijjawi, 17 references: حذف الاستدلال المكرر"
-      }
-     ],
-     "group": "history",
-     "points": 16,
-     "text": "Sourced material removed and not restored: 2 removals taking out 67 references."
-    },
-    {
-     "evidence": [
-      {
-       "href": "https://ar.wikipedia.org/w/index.php?diff=77620345&oldid=77421399",
-       "kind": "diff",
-       "text": "2026-11-17, Ghu888, 1 references: /* انظر أيضًا */"
-      },
-      {
-       "href": "https://ar.wikipedia.org/w/index.php?diff=76682815&oldid=76682786",
-       "kind": "diff",
-       "text": "2026-09-23, خالد موسى, 16 references: تنسيق وتوثيق تقني: إصلاح وسوم الاستشهاد المعطوبة برمجياً في القسم العلوي والمقدمة (Dartmouth workshop ،Succ1 ،Tools of AI) لضمان اتساق المراجع مع دليل الأسلوب."
-      }
-     ],
-     "group": "history",
-     "points": 10,
-     "text": "Sourced additions turned away: 2 edits adding references, reverted."
-    }
-   ],
-   "score": 26,
-   "tier": "watch"
-  },
-  {
-   "historyRead": true,
-   "lang": "ru",
-   "language": "Russian",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "href": "https://ru.wikipedia.org/w/index.php?diff=156600446&oldid=156484503",
-       "kind": "diff",
-       "text": "2026-12-10, ~2026-64206-60, 1 references: Дополнение раздела «Образование» информацией о рекомендациях ЮНЕСКО по использованию искусственного интеллекта."
-      },
-      {
-       "href": "https://ru.wikipedia.org/w/index.php?diff=153883556&oldid=153654048",
-       "kind": "diff",
-       "text": "2026-07-09, P.crafter, 1 references: /* Правовые вопросы */ дополнение, источники"
-      },
-      {
-       "href": "https://ru.wikipedia.org/w/index.php?diff=152814897&oldid=152696507",
-       "kind": "diff",
-       "text": "2026-04-21, Site.lighting, 1 references: Добавлен академический источник о культурно-философском анализе ИИ, включая проект «Анжела Богданова» и эксперимент «Яндекса» как публичные кейсы обсуждения субъектности искусственного интеллекта"
-      },
-      {
-       "href": "https://ru.wikipedia.org/w/index.php?diff=152262041&oldid=152202204",
-       "kind": "diff",
-       "text": "2026-03-16, 176.195.90.185, 1 references: /* СССР */"
-      }
-     ],
-     "group": "history",
-     "points": 15,
-     "text": "Sourced additions turned away: 4 edits adding references, reverted."
-    },
-    {
-     "evidence": [],
-     "group": "history",
-     "points": 8,
-     "text": "16% of its latest 250 edits undo others."
-    }
-   ],
-   "score": 23,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
    "lang": "ja",
    "language": "Japanese",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -488,6 +401,44 @@
      "group": "history",
      "points": 8,
      "text": "28% of its latest 250 edits undo others."
+    }
+   ],
+   "score": 8,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
+   "lang": "ru",
+   "language": "Russian",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [],
+     "group": "history",
+     "points": 8,
+     "text": "16% of its latest 250 edits undo others."
+    }
+   ],
+   "score": 8,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
+   "lang": "ar",
+   "language": "Arabic",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://ar.wikipedia.org/w/index.php?diff=74262869&oldid=74262080",
+       "kind": "diff",
+       "text": "2026-04-13, إسلام, 50 references: الرجوع عن 19 تعديلا معلقا من Sapientia Sigvísa، Mr.Ibrahembot و ~2026-22758-41 إلى نسخة 74219270 من Serfezi."
+      }
+     ],
+     "group": "history",
+     "points": 8,
+     "text": "Sourced material removed and not restored: 1 removal taking out 50 references."
     }
    ],
    "score": 8,

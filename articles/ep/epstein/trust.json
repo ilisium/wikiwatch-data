@@ -51,43 +51,6 @@
   },
   {
    "historyRead": true,
-   "lang": "ru",
-   "language": "Russian",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "kind": "war",
-       "text": "2025-12-25: 4 reverts by Skazi, EyeBot, Dexleri"
-      },
-      {
-       "kind": "war",
-       "text": "2025-12-28: 4 reverts by Sigwald, EyeBot, This is Andy, Alex NB IT"
-      }
-     ],
-     "group": "history",
-     "points": 16,
-     "text": "2 edit wars in the last year (three reverts or more within a day)."
-    },
-    {
-     "evidence": [],
-     "group": "history",
-     "points": 8,
-     "text": "18% of its latest 250 edits undo others."
-    },
-    {
-     "evidence": [],
-     "group": "omission",
-     "points": 6,
-     "text": "Leaves out claims of ties to an intelligence service, which 7 of the 8 other full versions give."
-    }
-   ],
-   "score": 30,
-   "tier": "watch"
-  },
-  {
-   "historyRead": true,
    "lang": "es",
    "language": "Spanish",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -116,10 +79,22 @@
      "group": "history",
      "points": 8,
      "text": "18% of its latest 250 edits undo others."
+    },
+    {
+     "evidence": [
+      {
+       "href": "https://es.wikipedia.org/w/index.php?diff=172543854&oldid=172430640",
+       "kind": "diff",
+       "text": "2026-03-17, Californipedia, 17 references: no summary"
+      }
+     ],
+     "group": "history",
+     "points": 8,
+     "text": "Sourced material removed and not restored: 1 removal taking out 17 references."
     }
    ],
-   "score": 24,
-   "tier": "calm"
+   "score": 32,
+   "tier": "watch"
   },
   {
    "historyRead": true,
@@ -167,6 +142,39 @@
     }
    ],
    "score": 23,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
+   "lang": "ru",
+   "language": "Russian",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "kind": "war",
+       "text": "2025-12-28: 4 reverts by Sigwald, EyeBot, This is Andy, Alex NB IT"
+      }
+     ],
+     "group": "history",
+     "points": 8,
+     "text": "1 edit war in the last year (three reverts or more within a day)."
+    },
+    {
+     "evidence": [],
+     "group": "history",
+     "points": 8,
+     "text": "18% of its latest 250 edits undo others."
+    },
+    {
+     "evidence": [],
+     "group": "omission",
+     "points": 6,
+     "text": "Leaves out claims of ties to an intelligence service, which 7 of the 8 other full versions give."
+    }
+   ],
+   "score": 22,
    "tier": "calm"
   },
   {
