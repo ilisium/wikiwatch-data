@@ -43,10 +43,6 @@
      "evidence": [
       {
        "kind": "war",
-       "text": "2025-12-27: 3 reverts by Mannivu"
-      },
-      {
-       "kind": "war",
        "text": "2026-06-20: 3 reverts by Quinlan83"
       },
       {
@@ -56,7 +52,7 @@
      ],
      "group": "history",
      "points": 16,
-     "text": "3 edit wars in the last year (three reverts or more within a day)."
+     "text": "2 edit wars in the last year (three reverts or more within a day)."
     }
    ],
    "score": 16,
