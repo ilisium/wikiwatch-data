@@ -2,6 +2,50 @@
  "versions": [
   {
    "historyRead": true,
+   "lang": "zh",
+   "language": "Chinese",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://zh.wikipedia.org/w/index.php?diff=96249233&oldid=96249220",
+       "kind": "diff",
+       "text": "2026-12-27, Willwongprd, 9 references: no summary"
+      },
+      {
+       "href": "https://zh.wikipedia.org/w/index.php?diff=92661030&oldid=92649898",
+       "kind": "diff",
+       "text": "2026-05-15, Kanshui0943, 2 references: 調整參考來源"
+      }
+     ],
+     "group": "history",
+     "points": 16,
+     "text": "Sourced material removed and not restored: 2 removals taking out 11 references."
+    },
+    {
+     "evidence": [
+      {
+       "href": "https://zh.wikipedia.org/w/index.php?diff=96235137&oldid=96234477",
+       "kind": "diff",
+       "text": "2026-12-26, Because love you, 2 references: /* 流行文化 */"
+      },
+      {
+       "href": "https://zh.wikipedia.org/w/index.php?diff=92808028&oldid=92792259",
+       "kind": "diff",
+       "text": "2026-05-26, ZH-Fishp666, 1 references: /* 官方称法 */ 增加或调整参考来源"
+      }
+     ],
+     "group": "history",
+     "points": 10,
+     "text": "Sourced additions turned away: 2 edits adding references, reverted."
+    }
+   ],
+   "score": 26,
+   "tier": "watch"
+  },
+  {
+   "historyRead": true,
    "lang": "vi",
    "language": "Vietnamese",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -75,40 +119,6 @@
     }
    ],
    "score": 14,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
-   "lang": "zh",
-   "language": "Chinese",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "href": "https://zh.wikipedia.org/w/index.php?diff=92661030&oldid=92649898",
-       "kind": "diff",
-       "text": "2026-05-15, Kanshui0943, 2 references: 調整參考來源"
-      }
-     ],
-     "group": "history",
-     "points": 8,
-     "text": "Sourced material removed and not restored: 1 removal taking out 2 references."
-    },
-    {
-     "evidence": [
-      {
-       "href": "https://zh.wikipedia.org/w/index.php?diff=92808028&oldid=92792259",
-       "kind": "diff",
-       "text": "2026-05-26, ZH-Fishp666, 1 references: /* 官方称法 */ 增加或调整参考来源"
-      }
-     ],
-     "group": "history",
-     "points": 5,
-     "text": "Sourced additions turned away: 1 edit adding references, reverted."
-    }
-   ],
-   "score": 13,
    "tier": "calm"
   },
   {

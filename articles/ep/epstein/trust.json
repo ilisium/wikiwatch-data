@@ -146,39 +146,6 @@
   },
   {
    "historyRead": true,
-   "lang": "ru",
-   "language": "Russian",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "kind": "war",
-       "text": "2025-12-28: 4 reverts by Sigwald, EyeBot, This is Andy, Alex NB IT"
-      }
-     ],
-     "group": "history",
-     "points": 8,
-     "text": "1 edit war in the last year (three reverts or more within a day)."
-    },
-    {
-     "evidence": [],
-     "group": "history",
-     "points": 8,
-     "text": "18% of its latest 250 edits undo others."
-    },
-    {
-     "evidence": [],
-     "group": "omission",
-     "points": 6,
-     "text": "Leaves out claims of ties to an intelligence service, which 7 of the 8 other full versions give."
-    }
-   ],
-   "score": 22,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
    "lang": "fr",
    "language": "French",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -284,6 +251,28 @@
     }
    ],
    "score": 16,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
+   "lang": "ru",
+   "language": "Russian",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [],
+     "group": "history",
+     "points": 8,
+     "text": "18% of its latest 250 edits undo others."
+    },
+    {
+     "evidence": [],
+     "group": "omission",
+     "points": 6,
+     "text": "Leaves out claims of ties to an intelligence service, which 7 of the 8 other full versions give."
+    }
+   ],
+   "score": 14,
    "tier": "calm"
   },
   {
