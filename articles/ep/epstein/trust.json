@@ -146,6 +146,59 @@
   },
   {
    "historyRead": true,
+   "lang": "en",
+   "language": "English",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1393502378&oldid=1393350323",
+       "kind": "diff",
+       "text": "2026-12-27, Emperorpenguinn, 1 references: /* Epstein files releases */"
+      },
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1393350323&oldid=1393341435",
+       "kind": "diff",
+       "text": "2026-12-26, Gravelove, 1 references: /* Alleged forced pregnancies and stolen babies */"
+      },
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1392839131&oldid=1392838859",
+       "kind": "diff",
+       "text": "2026-12-22, Gravelove, 2 references: /* Alleged forced pregnancies and stolen babies */"
+      },
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1392838859&oldid=1392837248",
+       "kind": "diff",
+       "text": "2026-12-22, Gravelove, 1 references: /* Alleged forced pregnancies and stolen babies */"
+      },
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1392836615&oldid=1392836454",
+       "kind": "diff",
+       "text": "2026-12-22, Gravelove, 1 references: /* Alleged forced pregnancies and stolen babies */"
+      },
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1348342821&oldid=1348318002",
+       "kind": "diff",
+       "text": "2026-04-12, Zenomonoz, 2 references: Restored revision 1348305375 by Guest2625 (talk): Rv, this is not a WP:BLP, primary sources are fine, and Dershowitz in WSJ is absolutely fine"
+      }
+     ],
+     "group": "history",
+     "points": 15,
+     "text": "Sourced additions turned away: 6 edits adding references, reverted."
+    },
+    {
+     "evidence": [],
+     "group": "omission",
+     "points": 6,
+     "text": "Leaves out Prince Andrew and Virginia Giuffre, which 7 of the 8 other full versions give."
+    }
+   ],
+   "score": 21,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
    "lang": "fr",
    "language": "French",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -218,39 +271,6 @@
     }
    ],
    "score": 19,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
-   "lang": "en",
-   "language": "English",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1348342821&oldid=1348318002",
-       "kind": "diff",
-       "text": "2026-04-12, Zenomonoz, 2 references: Restored revision 1348305375 by Guest2625 (talk): Rv, this is not a WP:BLP, primary sources are fine, and Dershowitz in WSJ is absolutely fine"
-      },
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1348199793&oldid=1348137800",
-       "kind": "diff",
-       "text": "2026-04-11, Guest2625, 1 references: Undid revision 1347162936 by Zenomonoz (talk) paragraph is about the cameras/surveillance systems on his properties as noted in the intro sentence."
-      }
-     ],
-     "group": "history",
-     "points": 10,
-     "text": "Sourced additions turned away: 2 edits adding references, reverted."
-    },
-    {
-     "evidence": [],
-     "group": "omission",
-     "points": 6,
-     "text": "Leaves out Prince Andrew and Virginia Giuffre, which 7 of the 8 other full versions give."
-    }
-   ],
-   "score": 16,
    "tier": "calm"
   },
   {
