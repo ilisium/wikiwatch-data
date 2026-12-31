@@ -71,6 +71,61 @@
   },
   {
    "historyRead": true,
+   "lang": "en",
+   "language": "English",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1382961533&oldid=1382941215",
+       "kind": "diff",
+       "text": "2026-10-31, Alenoach, 3 references: /* Regulation */ I don't find a secondary source for this, it looks too niche for an article as broad as the one on AI"
+      },
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1375948970&oldid=1375947937",
+       "kind": "diff",
+       "text": "2026-09-21, Alenoach, 2 references: /* In fiction */ moving the content on Doraemon to Artificial intelligence in fiction"
+      }
+     ],
+     "group": "history",
+     "points": 16,
+     "text": "Sourced material removed and not restored: 2 removals taking out 5 references."
+    },
+    {
+     "evidence": [
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1382686376&oldid=1382685861",
+       "kind": "diff",
+       "text": "2026-10-29, Noailles, 4 references: added 2 paragraphs and references"
+      },
+      {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1382685861&oldid=1382684438",
+       "kind": "diff",
+       "text": "2026-10-29, Noailles, 2 references: added 2 paragraphs with refereinces"
+      }
+     ],
+     "group": "history",
+     "points": 10,
+     "text": "Sourced additions turned away: 2 edits adding references, reverted."
+    },
+    {
+     "evidence": [
+      {
+       "kind": "war",
+       "text": "2026-09-22: 4 reverts by ApLundell, Grayfell, Fram, Belbury"
+      }
+     ],
+     "group": "history",
+     "points": 8,
+     "text": "1 edit war in the last year (three reverts or more within a day)."
+    }
+   ],
+   "score": 34,
+   "tier": "watch"
+  },
+  {
+   "historyRead": true,
    "lang": "fa",
    "language": "Persian",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -175,53 +230,6 @@
   },
   {
    "historyRead": true,
-   "lang": "es",
-   "language": "Spanish",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "kind": "war",
-       "text": "2026-06-03: 6 reverts by SeroBOT, Leoncastro, Alainpepri, Renamed user 792640219528496a9159cdde15306982"
-      },
-      {
-       "kind": "war",
-       "text": "2026-07-17: 7 reverts by Christii, Dinamino, Leoncastro, Der-Wir-Ing, SeroBOT"
-      },
-      {
-       "kind": "war",
-       "text": "2026-07-21: 4 reverts by Automoderador, SeroBOT, Nuria, the witch, Jh38"
-      }
-     ],
-     "group": "history",
-     "points": 16,
-     "text": "8 edit wars in the last year (three reverts or more within a day)."
-    },
-    {
-     "evidence": [],
-     "group": "history",
-     "points": 8,
-     "text": "34% of its latest 250 edits undo others."
-    },
-    {
-     "evidence": [
-      {
-       "href": "https://es.wikipedia.org/w/index.php?diff=174752405&oldid=174746548",
-       "kind": "diff",
-       "text": "2026-08-08, ~2026-43551-88, 2 references: /* Críticas */"
-      }
-     ],
-     "group": "history",
-     "points": 5,
-     "text": "Sourced additions turned away: 1 edit adding references, reverted."
-    }
-   ],
-   "score": 29,
-   "tier": "watch"
-  },
-  {
-   "historyRead": true,
    "lang": "ar",
    "language": "Arabic",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -263,6 +271,41 @@
    ],
    "score": 26,
    "tier": "watch"
+  },
+  {
+   "historyRead": true,
+   "lang": "es",
+   "language": "Spanish",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [
+      {
+       "kind": "war",
+       "text": "2026-06-03: 6 reverts by SeroBOT, Leoncastro, Alainpepri, Renamed user 792640219528496a9159cdde15306982"
+      },
+      {
+       "kind": "war",
+       "text": "2026-07-17: 7 reverts by Christii, Dinamino, Leoncastro, Der-Wir-Ing, SeroBOT"
+      },
+      {
+       "kind": "war",
+       "text": "2026-07-21: 4 reverts by Automoderador, SeroBOT, Nuria, the witch, Jh38"
+      }
+     ],
+     "group": "history",
+     "points": 16,
+     "text": "8 edit wars in the last year (three reverts or more within a day)."
+    },
+    {
+     "evidence": [],
+     "group": "history",
+     "points": 8,
+     "text": "34% of its latest 250 edits undo others."
+    }
+   ],
+   "score": 24,
+   "tier": "calm"
   },
   {
    "historyRead": true,
@@ -360,6 +403,11 @@
     {
      "evidence": [
       {
+       "href": "https://it.wikipedia.org/w/index.php?diff=154030623&oldid=154023536",
+       "kind": "diff",
+       "text": "2026-12-30, Carlo Dani, 32 references: aggiorno la voce con struttura e fonti adeguate, anche accademiche, risolvendo i 3 Template a inizio vocce. Dettagli in Discussione"
+      },
+      {
        "href": "https://it.wikipedia.org/w/index.php?diff=152276530&oldid=152270904",
        "kind": "diff",
        "text": "2026-08-31, Settemagico, 66 references: Riorganizzazione complessiva della voce: rimozione toni non neutrali/sensazionalistici (WP:NPOV) e ricerche originali (WP:RO), accorpamento sezioni ridondanti e normalizzazione gerarchia titoli. Risolti avvisi C, P e Organizzare."
@@ -382,7 +430,7 @@
      ],
      "group": "history",
      "points": 16,
-     "text": "Sourced material removed and not restored: 4 removals taking out 111 references."
+     "text": "Sourced material removed and not restored: 5 removals taking out 143 references."
     },
     {
      "evidence": [
@@ -398,39 +446,6 @@
     }
    ],
    "score": 21,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
-   "lang": "en",
-   "language": "English",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "kind": "war",
-       "text": "2026-09-22: 4 reverts by ApLundell, Grayfell, Fram, Belbury"
-      }
-     ],
-     "group": "history",
-     "points": 8,
-     "text": "1 edit war in the last year (three reverts or more within a day)."
-    },
-    {
-     "evidence": [
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1382961533&oldid=1382941215",
-       "kind": "diff",
-       "text": "2026-10-31, Alenoach, 3 references: /* Regulation */ I don't find a secondary source for this, it looks too niche for an article as broad as the one on AI"
-      }
-     ],
-     "group": "history",
-     "points": 8,
-     "text": "Sourced material removed and not restored: 1 removal taking out 3 references."
-    }
-   ],
-   "score": 16,
    "tier": "calm"
   },
   {
