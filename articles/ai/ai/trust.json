@@ -95,14 +95,14 @@
     {
      "evidence": [
       {
+       "href": "https://en.wikipedia.org/w/index.php?diff=1394219716&oldid=1394104529",
+       "kind": "diff",
+       "text": "2026-12-31, TurakinWiki, 1 references: Very important issue so as not to leave wikipedia behind."
+      },
+      {
        "href": "https://en.wikipedia.org/w/index.php?diff=1382686376&oldid=1382685861",
        "kind": "diff",
        "text": "2026-10-29, Noailles, 4 references: added 2 paragraphs and references"
-      },
-      {
-       "href": "https://en.wikipedia.org/w/index.php?diff=1382685861&oldid=1382684438",
-       "kind": "diff",
-       "text": "2026-10-29, Noailles, 2 references: added 2 paragraphs with refereinces"
       }
      ],
      "group": "history",
@@ -352,50 +352,6 @@
   },
   {
    "historyRead": true,
-   "lang": "ja",
-   "language": "Japanese",
-   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
-   "reasons": [
-    {
-     "evidence": [
-      {
-       "href": "https://ja.wikipedia.org/w/index.php?diff=110610279&oldid=110610215",
-       "kind": "diff",
-       "text": "2026-08-11, 魅魑魎魍, 2 references: /* 反対運動 */"
-      },
-      {
-       "href": "https://ja.wikipedia.org/w/index.php?diff=110610215&oldid=110593102",
-       "kind": "diff",
-       "text": "2026-08-11, 魅魑魎魍, 5 references: まず、meta:包摂主義、meta:削除主義#削除主義への批判をご覧ください。鉄道分野で顕著ですが、日本語版の編集者の多くはmeta:削除主義の考え方を採っていません。"
-      },
-      {
-       "href": "https://ja.wikipedia.org/w/index.php?diff=110529196&oldid=110398830",
-       "kind": "diff",
-       "text": "2026-08-04, 魅魑魎魍, 19 references: /* プライバシー・著作権に関する問題 */"
-      }
-     ],
-     "group": "history",
-     "points": 15,
-     "text": "Sourced additions turned away: 3 edits adding references, reverted."
-    },
-    {
-     "evidence": [
-      {
-       "href": "https://ja.wikipedia.org/w/index.php?diff=110850590&oldid=110829811",
-       "kind": "diff",
-       "text": "2026-08-31, 現金 オワコン, 7 references: /* 未来 */"
-      }
-     ],
-     "group": "history",
-     "points": 8,
-     "text": "Sourced material removed and not restored: 1 removal taking out 7 references."
-    }
-   ],
-   "score": 23,
-   "tier": "calm"
-  },
-  {
-   "historyRead": true,
    "lang": "it",
    "language": "Italian",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -450,6 +406,22 @@
   },
   {
    "historyRead": true,
+   "lang": "tr",
+   "language": "Turkish",
+   "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
+   "reasons": [
+    {
+     "evidence": [],
+     "group": "history",
+     "points": 8,
+     "text": "28% of its latest 250 edits undo others."
+    }
+   ],
+   "score": 8,
+   "tier": "calm"
+  },
+  {
+   "historyRead": true,
    "lang": "fr",
    "language": "French",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
@@ -460,32 +432,33 @@
        "href": "https://fr.wikipedia.org/w/index.php?diff=240524306&oldid=240506311",
        "kind": "diff",
        "text": "2026-10-19, Heimdaller, 9 references: Neutralité et sourçage : retrait de références commerciales peu pertinentes, remplacement par des sources scientifiques et institutionnelles, correction du passage sur l'Estonie concernant \"l'IA capable de rendre des décisions de justice\"(info démentie en 2022 par le ministère estonien de la justice"
-      },
-      {
-       "href": "https://fr.wikipedia.org/w/index.php?diff=240207444&oldid=240197552",
-       "kind": "diff",
-       "text": "2026-10-09, AnnoyedUnicorn, 4 references: Annulation de l'ajout de Utilisateur:WikiBackbone : sources primaires (interview + MinDef), soupçons de rédaction en IAG, et le sujet principal est le rachat d'une boite. À réécrire complètement donc pour parler uniquement de ce qui se fait."
       }
      ],
      "group": "history",
-     "points": 16,
-     "text": "Sourced material removed and not restored: 2 removals taking out 13 references."
+     "points": 8,
+     "text": "Sourced material removed and not restored: 1 removal taking out 9 references."
     }
    ],
-   "score": 16,
+   "score": 8,
    "tier": "calm"
   },
   {
    "historyRead": true,
-   "lang": "tr",
-   "language": "Turkish",
+   "lang": "ja",
+   "language": "Japanese",
    "next": "Distortion needs people to check this version's claims, or a fact it leaves out, against sources.",
    "reasons": [
     {
-     "evidence": [],
+     "evidence": [
+      {
+       "href": "https://ja.wikipedia.org/w/index.php?diff=110850590&oldid=110829811",
+       "kind": "diff",
+       "text": "2026-08-31, 現金 オワコン, 7 references: /* 未来 */"
+      }
+     ],
      "group": "history",
      "points": 8,
-     "text": "28% of its latest 250 edits undo others."
+     "text": "Sourced material removed and not restored: 1 removal taking out 7 references."
     }
    ],
    "score": 8,
